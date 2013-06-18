@@ -29,3 +29,11 @@ gpg --output firstname.lastname.sec.gpg --armor --export-secret-keys 6EE1350B
 gpg --import firstname.lastname.pub.gpg
 gpg --allow-secret-key-import --import firstname.lastname.sec.gpg
 ````
+
+#### Per firmare un tag
+
+`git tag --sign TagName -m "Your Message Here"`
+
+#### Per verificare un tag
+
+`git tag --verify TagName`
