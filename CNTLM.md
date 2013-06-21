@@ -16,3 +16,8 @@ Listen 8099
 * Per lanciare il servizio dalla console, con i log verbosi
 
 `cntlm.exe -v`
+
+* Per utilizzare il proxy con git
+
+`git config --global http.proxy localhost:8099`
+
