@@ -62,3 +62,25 @@ realm.ldap.admins = "@Developer admins"
 ````
 
   * Verifica che gli utenti appartenenti a 'Developer admins' abbiano accesso come admin, quindi elimina l'utente 'admin'
+
+### Logging su LogFaces
+
+* Crea il file `\\server\c$\gitblit\log4j.properties`
+* Copia `lfsappenders-3.2.3.jar` in `\\server\c$\gitblit\ext`
+
+````
+log4j.rootCategory=DEBUG, LFSU
+
+log4j.logger.org.apache.wicket=INFO
+log4j.logger.org.apache.wicket.RequestListenerInterface=WARN
+log4j.logger.org.apache.wicket.protocol.http.HttpSessionStore=WARN
+
+log4j.appender.LFSU=com.moonlit.logfaces.appenders.LFUDPAppender
+log4j.appender.LFSU.remoteHost=logfaces.server.it
+log4j.appender.LFSU.port=55201
+log4j.appender.LFSU.locationInfo=true
+log4j.appender.LFSU.application=GitBlit
+````
+* Lancia `\\server\c$\gitblit\gitblitw.exe` ed aggiungi a Java => Java Options
+
+`-Dlog4j.configuration=file:///C:/gitblit-data/log4j.properties`
