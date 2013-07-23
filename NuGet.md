@@ -10,3 +10,6 @@
 
 `C:\Users\ggherardi\AppData\Roaming\NuGet\NuGet.config`
 
+## Impostare la posizione dei repositories
+
+`nuget config -ConfigFile ConsoleApplication2\NuGet.Config -Set repositoryPath="..\..\lib"`
