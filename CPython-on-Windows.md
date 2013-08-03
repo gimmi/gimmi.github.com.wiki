@@ -13,9 +13,9 @@ NB: problemi ad installare pacchetti nativi
 
 ### Installazione dei pacchetti nativi
 
-Per la compilazione e' necessario lo stesso compilatore utilizzato per buildare Python. Il compilatore viene cercato nel sistema tramite l'environment var icavata da questo script:
+Per la compilazione e' necessario lo stesso compilatore utilizzato per buildare Python. Il compilatore viene cercato nel sistema tramite l'environment var ricavata da questo script:
 
-``` py
+``` python
 import distutils, distutils.log, distutils.msvc9compiler
 
 distutils.log.set_threshold(distutils.log.DEBUG)
@@ -28,10 +28,9 @@ platform = distutils.msvc9compiler.PLAT_TO_VCVARS[distutils.util.get_platform()]
 distutils.msvc9compiler.query_vcvarsall(version, platform)
 ```
 
-[Unofficial Windows Binaries for Python Extension Packages](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
+bisogna installare il compilatore C++ corrispondente, oppure utilizzarne un'altra versione in questo modo:
 
-````
-"C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\vcvarsall.bat"
-SET VS90COMNTOOLS=C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\
-SET VS100COMNTOOLS=C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\
-````
+`SET VS100COMNTOOLS=%VS110COMNTOOLS%`
+
+In alternativa si possono scaricare i pacchetti gia compilati da qua: [Unofficial Windows Binaries for Python Extension Packages](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
+
