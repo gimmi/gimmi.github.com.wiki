@@ -5,12 +5,6 @@
 * Installa pip [guida](http://www.pip-installer.org/en/latest/installing.html)
 * Aggiungere C:\Python27;C:\Python27\Scripts al PATH
 
-NB: problemi ad installare pacchetti nativi
-
-### Versione installata
-
-`python -c "import sys; print(sys.version)"`
-
 ### Installazione dei pacchetti nativi
 
 Per la compilazione e' necessario lo stesso compilatore utilizzato per buildare Python. Il compilatore viene cercato nel sistema tramite l'environment var ricavata da questo script:
