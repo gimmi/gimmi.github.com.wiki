@@ -1,5 +1,3 @@
-## IronPython
-
 ### Impostazioni per REPL
 
 `ipy.exe -X:ColorfulConsole -X:TabCompletion -X:AutoIndent`
