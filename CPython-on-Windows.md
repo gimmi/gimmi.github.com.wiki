@@ -11,4 +11,6 @@ NB: problemi ad installare pacchetti nativi
 
 [Unofficial Windows Binaries for Python Extension Packages](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 
-C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\vcvarsall.bat
+````
+SET VS90COMNTOOLS=C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\
+````
