@@ -1,6 +1,6 @@
-### CPython 2.x
+### CPython
 
-* Installa Python 2.x x64
+* Installa Python
 * Installa distribute [guida](http://packages.python.org/distribute/)
 * Installa pip [guida](http://www.pip-installer.org/en/latest/installing.html)
 * Aggiungere C:\Python27;C:\Python27\Scripts al PATH
@@ -28,3 +28,11 @@ bisogna installare il compilatore C++ corrispondente, oppure utilizzarne un'altr
 
 In alternativa si possono scaricare i pacchetti gia compilati da qua: [Unofficial Windows Binaries for Python Extension Packages](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 
+### Virtualenv in Python 3.3+
+
+```py
+python -m venv myenv
+curl -O http://python-distribute.org/distribute_setup.py
+myenv\Scripts\python distribute_setup.py
+myenv\Scripts\easy_install pip
+```
