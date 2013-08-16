@@ -30,7 +30,7 @@ In alternativa si possono scaricare i pacchetti gia compilati da qua: [Unofficia
 
 ### Virtualenv in Python 3.3+
 
-```
+```bat
 PUSHD %~dp0
 IF EXIST .env GOTO ACTIVATE
 python -mvenv .env
