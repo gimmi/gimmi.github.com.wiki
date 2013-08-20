@@ -10,3 +10,4 @@
   * [ILMerge](http://research.microsoft.com/en-us/people/mbarnett/ilmerge.aspx)
   * [Merging .NET assemblies using ILMerge](http://www.codeproject.com/Articles/9364/Merging-NET-assemblies-using-ILMerge)
   * [Internalizing Assemblies with ILMerge](http://www.blackwasp.co.uk/ILMergeInternalize.aspx)
+  * [How to Shoot Yourself in the Foot With ILMerge](http://www.bjoernrochel.de/2009/07/07/how-to-shoot-yourself-in-the-foot-with-ilmerge/)
