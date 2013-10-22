@@ -1,8 +1,7 @@
 ### CPython
 
 * Installa Python
-* Installa distribute [guida](http://packages.python.org/distribute/)
-* Installa pip [guida](http://www.pip-installer.org/en/latest/installing.html)
+* Installa setuptools e pip [guida](http://www.pip-installer.org/en/latest/installing.html)
 * Aggiungere C:\Python27;C:\Python27\Scripts al PATH
 
 ### Installazione dei pacchetti nativi
