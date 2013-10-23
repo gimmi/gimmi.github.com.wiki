@@ -2,6 +2,12 @@
 
 * Installa Python
 * Installa setuptools e pip [guida](http://www.pip-installer.org/en/latest/installing.html)
+  * Se si usa un proxy e' necessario impostare la variabile di ambiente in questo modo
+
+```
+SET https_proxy=http://ggherardi:secret@proxy.domain.it:8090
+```
+
 * Aggiungere C:\Python27;C:\Python27\Scripts al PATH
 
 ### Installazione dei pacchetti nativi
