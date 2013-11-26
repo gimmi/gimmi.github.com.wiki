@@ -41,13 +41,16 @@ In alternativa si possono scaricare i pacchetti gia compilati da qua: [Unofficia
 
 ```bat
 PUSHD %~dp0
-IF EXIST .env GOTO ACTIVATE
-python -mvenv .env
-curl -o .env\distribute_setup.py http://python-distribute.org/distribute_setup.py
-.env\Scripts\python .env\distribute_setup.py
-.env\Scripts\easy_install pip
-.env\Scripts\pip install -r requirements.txt
+IF EXIST .venv GOTO ACTIVATE
+python -mvenv .venv
+CD .venv
+curl -k -o ez_setup.py https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
+Scripts\python ez_setup.py
+curl -k -o get-pip.py https://raw.github.com/pypa/pip/master/contrib/get-pip.py
+Scripts\python get-pip.py
+Scripts\pip install -r ..\requirements.txt
+CD ..
 :ACTIVATE
-CALL .env\Scripts\activate.bat
+CALL .venv\Scripts\activate.bat
 POPD
 ```
