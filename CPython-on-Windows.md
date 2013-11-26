@@ -2,10 +2,14 @@
 
 * Installa Python
 * Installa setuptools e pip [guida](http://www.pip-installer.org/en/latest/installing.html)
-  * Se si usa un proxy e' necessario impostare la variabile di ambiente in questo modo
+  * Se si usa un proxy e' installare utilizzando la seguente procedura
 
 ```
 SET https_proxy=http://ggherardi:secret@proxy.domain.it:8090
+curl -k -o ez_setup.py https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
+python ez_setup.py --insecure
+curl -k -o get-pip.py https://raw.github.com/pypa/pip/master/contrib/get-pip.py
+python get-pip.py
 ```
 
 * Aggiungere C:\Python27;C:\Python27\Scripts al PATH
