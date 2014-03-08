@@ -54,3 +54,7 @@ CD ..
 CALL .venv\Scripts\activate.bat
 POPD
 ```
+
+### Installazione pacchetti locali senza virtualenv
+
+`pip install -r requirements.txt -t lib/`
