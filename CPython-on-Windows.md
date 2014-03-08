@@ -12,7 +12,7 @@ curl -k -o get-pip.py https://raw.github.com/pypa/pip/master/contrib/get-pip.py
 python get-pip.py
 ```
 
-* Aggiungere C:\Python27;C:\Python27\Scripts al PATH
+* <del>Aggiungere C:\Python27;C:\Python27\Scripts al PATH</del> Non piu necessario, vedi [LINK](http://stackoverflow.com/a/17245543/66629)
 
 ### Installazione dei pacchetti nativi
 
