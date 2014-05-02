@@ -12,3 +12,15 @@
   * `commitlog_directory: commitlog`
 * Run `bin\cassandra -f`
 * Run `py -2 bin\cqlsh`
+
+````
+cqlsh> create keyspace mykeyspace with replication = { 'class': 'SimpleStrategy', 'replication_factor': 1 };
+cqlsh> use mykeyspace;
+cqlsh:mykeyspace> create table users(user_id int primary key, fname text, lname text);
+cqlsh:mykeyspace> insert into users(user_id, fname, lname) values(1745, 'john', 'smith');
+cqlsh:mykeyspace> insert into users(user_id, fname, lname) values(1744, 'john', 'doe');
+cqlsh:mykeyspace> insert into users(user_id, fname, lname) values(1746, 'john', 'smith');
+cqlsh:mykeyspace> select * from users;
+cqlsh:mykeyspace> create index on users(lname);
+cqlsh:mykeyspace> select * from users where lname = 'smith';
+````
