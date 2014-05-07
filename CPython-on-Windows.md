@@ -6,10 +6,10 @@
 
 ```
 SET https_proxy=http://ggherardi:secret@proxy.domain.it:8090
-curl -k -o ez_setup.py https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
-python ez_setup.py --insecure
-curl -k -o get-pip.py https://raw.github.com/pypa/pip/master/contrib/get-pip.py
-python get-pip.py
+curl -k -o ez_setup.py https://bootstrap.pypa.io/ez_setup.py
+py -3 ez_setup.py --insecure
+curl -k -o get-pip.py https://bootstrap.pypa.io/get-pip.py
+py -3 get-pip.py
 ```
 
 * <del>Aggiungere C:\Python27;C:\Python27\Scripts al PATH</del> Non piu necessario, vedi [LINK](http://stackoverflow.com/a/17245543/66629)
