@@ -45,3 +45,5 @@ SRCSRV: end ------------------------------------------------
 ### Links
 
 * [GitHubLink](https://github.com/geertvanhorrik/githublink)
+* [There is no usable source information stored to a pdb when building a static 
+lib](https://groups.google.com/d/msg/microsoft.public.windbg/WIo0I_f4kHk/QXkkHgKNh7kJ)
