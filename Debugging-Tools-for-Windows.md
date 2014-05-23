@@ -17,6 +17,25 @@ pdbstr.exe -w -s:srcsrv -p:"c:\path\Lib.pdb" -i:"c:\path\Lib.pdb.srcsrv"
 
 `pdbstr.exe -r -s:srcsrv -p:"ADOUtils.pdb"`
 
+### Esempio di un file srcsrv
+
+````
+SRCSRV: ini ------------------------------------------------
+VERSION=2
+SRCSRV: variables ------------------------------------------
+SRCSRVVERCTRL=https
+SRCSRVTRG=https://raw.github.com/gimmi/adoutils/FAKESHA1/%var2%
+SRCSRV: source files ---------------------------------------
+c:\Users\ggherardi\Sources\adoutils\src\ADOUtils\DisconnectedDataRecord.cs*src/ADOUtils/DisconnectedDataRecord.cs
+c:\Users\ggherardi\Sources\adoutils\src\ADOUtils\Command.cs*src/ADOUtils/Command.cs
+c:\Users\ggherardi\Sources\adoutils\src\ADOUtils\Connection.cs*src/ADOUtils/Connection.cs
+c:\Users\ggherardi\Sources\adoutils\src\ADOUtils\Database.cs*src/ADOUtils/Database.cs
+c:\Users\ggherardi\Sources\adoutils\src\ADOUtils\DbFieldConversionUtils.cs*src/ADOUtils/DbFieldConversionUtils.cs
+c:\Users\ggherardi\Sources\adoutils\src\ADOUtils\ExtensionMethods.cs*src/ADOUtils/ExtensionMethods.cs
+c:\Users\ggherardi\Sources\adoutils\src\ADOUtils\Transaction.cs*src/ADOUtils/Transaction.cs
+SRCSRV: end ------------------------------------------------
+````
+
 ### Links
 
 * [GitHubLink](https://github.com/geertvanhorrik/githublink)
