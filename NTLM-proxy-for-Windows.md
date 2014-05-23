@@ -20,4 +20,4 @@ Listen 8099
 
 * Per utilizzare il proxy con git
 
-`git config --global http.proxy localhost:8099`
+`git config --global http.proxy 127.0.0.1:8099`
