@@ -1,21 +1,18 @@
 * Scarica [CNTLM](http://cntlm.sourceforge.net/)
+  * l'MSI di installazione dovrebbe installare in `C:\Program Files (x86)\Cntlm`
+* Esegui `cntlm.exe -H -u ggherardi -d DOMAIN`, inserisci la password e copia i valori
 * Edita `C:\Program Files (x86)\Cntlm\cntlm.ini`
 
 ````
 Username ggherardi
 Domain DOMAIN
-Proxy proxy.domain.it:8090
 # Password xxx
+PassLM XXX
+PassNT XXX
+PassNTLMv2 XXX
+Proxy proxy.domain.it:8090
 Listen 8099
 ````
-
-* Per fare un test
-
-`cntlm.exe -M http://www.google.com`
-
-* Per generare gli hash delle password
-
-`cntlm -H`
 
 * Per lanciare il servizio dalla console, con i log verbosi
 
