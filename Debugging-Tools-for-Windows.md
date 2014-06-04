@@ -10,7 +10,7 @@ Visualizza i path ai sorgenti come erano al momento della compilazione
 srctool -r File.pdb
 ````
 
-Visualizza il mapping tra path del sorgente e path nel symbol server
+Visualizza il mapping tra path di compilazione e path nel symbol server
 
 ````
 srctool -x File.pdb
