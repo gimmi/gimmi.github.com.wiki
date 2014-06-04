@@ -8,6 +8,8 @@ Install just the "Debugging Tools for Windows" from [Microsoft Windows SDK for W
 srctool -r File.pdb
 ````
 
+Questo comando visualizza i paths come erano al momento della compilazione
+
 ### Scrivere lo stream "srcsrv" nel PDB
 
 ````
