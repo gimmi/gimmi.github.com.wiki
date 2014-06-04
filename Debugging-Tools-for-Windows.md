@@ -16,6 +16,10 @@ Visualizza il mapping tra path di compilazione e path nel symbol server
 srctool -x File.pdb
 ````
 
+### Leggere lo stream "srcsrv" dal PDB
+
+`pdbstr.exe -r -s:srcsrv -p:"ADOUtils.pdb"`
+
 ### Scrivere lo stream "srcsrv" nel PDB
 
 ````
@@ -40,9 +44,6 @@ c:\Users\ggherardi\Sources\adoutils\src\ADOUtils\ExtensionMethods.cs*src/ADOUtil
 c:\Users\ggherardi\Sources\adoutils\src\ADOUtils\Transaction.cs*src/ADOUtils/Transaction.cs
 SRCSRV: end ------------------------------------------------
 ````
-### Leggere lo stream "srcsrv" dal PDB
-
-`pdbstr.exe -r -s:srcsrv -p:"ADOUtils.pdb"`
 
 ### Dump delle info in un PDB
 
