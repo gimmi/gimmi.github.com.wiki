@@ -22,16 +22,7 @@ srctool -x File.pdb
 pdbstr.exe -w -s:srcsrv -p:"c:\path\Lib.pdb" -i:"c:\path\Lib.pdb.srcsrv"
 ````
 
-### Leggere lo stream "srcsrv" dal PDB
-
-`pdbstr.exe -r -s:srcsrv -p:"ADOUtils.pdb"`
-
-### Dump delle info in un PDB
-
-* Compila `C:\Program Files (x86)\Microsoft Visual Studio 11.0\DIA SDK\Samples\DIA2Dump\dia2dump.sln`
-
-Info: [Dia2dump Sample](http://msdn.microsoft.com/en-us/library/b5ke49f5.aspx). Nota che [Per VS2013 il percorso e' sbagliato](http://connect.microsoft.com/VisualStudio/feedback/details/814147/dia-sdk-installed-into-wrong-directory)
-### Esempio di un file srcsrv
+Lib.pdb.srcsrv
 
 ````
 SRCSRV: ini ------------------------------------------------
@@ -49,6 +40,15 @@ c:\Users\ggherardi\Sources\adoutils\src\ADOUtils\ExtensionMethods.cs*src/ADOUtil
 c:\Users\ggherardi\Sources\adoutils\src\ADOUtils\Transaction.cs*src/ADOUtils/Transaction.cs
 SRCSRV: end ------------------------------------------------
 ````
+### Leggere lo stream "srcsrv" dal PDB
+
+`pdbstr.exe -r -s:srcsrv -p:"ADOUtils.pdb"`
+
+### Dump delle info in un PDB
+
+* Compila `C:\Program Files (x86)\Microsoft Visual Studio 11.0\DIA SDK\Samples\DIA2Dump\dia2dump.sln`
+
+Info: [Dia2dump Sample](http://msdn.microsoft.com/en-us/library/b5ke49f5.aspx). Nota che [Per VS2013 il percorso e' sbagliato](http://connect.microsoft.com/VisualStudio/feedback/details/814147/dia-sdk-installed-into-wrong-directory)
 
 ### Links
 
