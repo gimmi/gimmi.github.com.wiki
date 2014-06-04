@@ -4,11 +4,17 @@ Install just the "Debugging Tools for Windows" from [Microsoft Windows SDK for W
 
 ### Visualizzare i file sorgente referenziati in un PDB
 
+Visualizza i path ai sorgenti come erano al momento della compilazione
+
 ````
 srctool -r File.pdb
 ````
 
-Questo comando visualizza i paths come erano al momento della compilazione
+Visualizza il mapping tra path del sorgente e path nel symbol server
+
+````
+srctool -x File.pdb
+````
 
 ### Scrivere lo stream "srcsrv" nel PDB
 
