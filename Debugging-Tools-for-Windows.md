@@ -18,7 +18,9 @@ srctool -x File.pdb
 
 ### Leggere lo stream "srcsrv" dal PDB
 
-`pdbstr.exe -r -s:srcsrv -p:"ADOUtils.pdb"`
+```
+pdbstr.exe -r -s:srcsrv -p:"ADOUtils.pdb"
+```
 
 ### Scrivere lo stream "srcsrv" nel PDB
 
