@@ -62,3 +62,4 @@ Info: [Dia2dump Sample](http://msdn.microsoft.com/en-us/library/b5ke49f5.aspx). 
 * [GitHubLink](https://github.com/geertvanhorrik/githublink)
 * [There is no usable source information stored to a pdb when building a static 
 lib](https://groups.google.com/d/msg/microsoft.public.windbg/WIo0I_f4kHk/QXkkHgKNh7kJ)
+* [PROGET FAIL TO INDEX SYMBOL ON A CPP DLL/PDB](http://inedo.com/support/questions/1885)
