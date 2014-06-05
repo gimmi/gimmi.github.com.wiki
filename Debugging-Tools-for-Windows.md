@@ -2,6 +2,10 @@ Install just the "Debugging Tools for Windows" from [Microsoft Windows SDK for W
 
 [Srcsrv](http://msdn.microsoft.com/en-us/library/windows/hardware/ff558791(v=vs.85).aspx) related tools are located in `C:\Program Files\Debugging Tools for Windows (x64)\srcsrv`
 
+```
+SET PATH=%PATH%;C:\Program Files\Debugging Tools for Windows (x64)\srcsrv
+```
+
 ### Visualizzare i file sorgente referenziati in un PDB
 
 Visualizza i path ai sorgenti come erano al momento della compilazione
