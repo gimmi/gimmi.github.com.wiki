@@ -61,6 +61,8 @@ POPD
 
 ### Accesso a SQLServer
 
+[pypyodbc](https://code.google.com/p/pypyodbc/)
+
 ```
 pip install pypyodbc
 ```
