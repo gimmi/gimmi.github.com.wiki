@@ -65,7 +65,7 @@ POPD
 pip install pypyodbc
 ```
 
-```
+```py
 import pypyodbc
 conn_str = 'Driver={SQL Server Native Client 11.0};Server=.\\SQLEXPRESS;Database=LogFaces;Trusted_Connection=yes'
 
