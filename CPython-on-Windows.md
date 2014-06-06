@@ -58,3 +58,20 @@ POPD
 ### Installazione pacchetti locali senza virtualenv
 
 `pip install -r requirements.txt -t lib/`
+
+### Accesso a SQLServer
+
+```
+pip install pypyodbc
+```
+
+```
+import pypyodbc
+conn_str = 'Driver={SQL Server Native Client 11.0};Server=.\\SQLEXPRESS;Database=LogFaces;Trusted_Connection=yes'
+
+with pypyodbc.connect(conn_str) as conn:
+    with conn.cursor() as cur:
+        for row in cur.execute("select top 10 * from lfs_log (nolock)").fetchall():
+            for field in row:
+                print(field, end=' ')
+```
