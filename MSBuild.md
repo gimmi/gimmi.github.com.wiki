@@ -1,0 +1,12 @@
+### PostBuild events moderni
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Target Name="CopyFilesToOutputDirectory_MyLib" BeforeTargets="CopyFilesToOutputDirectory">
+    <Copy SourceFiles="$(MSBuildThisFileDirectory)lib\$(PlatformToolset)\$(Platform)\$(Configuration)\ltcg\cdecl\MyLib.dll" DestinationFolder="$(OutDir)" />
+  </Target>
+</Project>
+```
+
+[MSBuild 4.0 BeforeTargets and AfterTargets](http://mikefourie.wordpress.com/2009/06/24/msbuild-4-0-beforetargets-and-aftertargets/)
