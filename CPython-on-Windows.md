@@ -59,6 +59,15 @@ POPD
 
 `pip install -r requirements.txt -t lib/`
 
+Per vedere le librerie nel programma
+
+```py
+if __name__ == '__main__':
+    import sys
+    import os.path
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'lib'))
+```
+
 ### Accesso a SQLServer
 
 [pypyodbc](https://code.google.com/p/pypyodbc/)
