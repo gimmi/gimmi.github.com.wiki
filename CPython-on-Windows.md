@@ -42,11 +42,11 @@ In alternativa si possono scaricare i pacchetti gia compilati da qua: [Unofficia
 ```bat
 PUSHD %~dp0
 IF EXIST .venv GOTO ACTIVATE
-python -mvenv .venv
+py -3 -mvenv .venv
 CD .venv
-curl -k -o ez_setup.py https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
+curl -k -o ez_setup.py https://bootstrap.pypa.io/ez_setup.py
 Scripts\python ez_setup.py
-curl -k -o get-pip.py https://raw.github.com/pypa/pip/master/contrib/get-pip.py
+curl -k -o get-pip.py https://bootstrap.pypa.io/get-pip.py
 Scripts\python get-pip.py
 Scripts\pip install -r ..\requirements.txt
 CD ..
