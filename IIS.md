@@ -9,3 +9,5 @@
   </system.webServer>
 </configuration>
 ```
+
+[LINK](http://www.iis.net/configreference/system.webserver/staticcontent/clientcache)
