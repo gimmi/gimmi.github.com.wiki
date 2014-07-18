@@ -21,3 +21,11 @@ Listen 8099
 * Per utilizzare il proxy con git
 
 `git config --global http.proxy 127.0.0.1:8099`
+
+* Per utilizzare il proxy con applicazioni unix style
+
+```
+SET HTTP_PROXY=http://127.0.0.1:8099
+SET HTTPS_PROXY=http://127.0.0.1:8099
+```
+
