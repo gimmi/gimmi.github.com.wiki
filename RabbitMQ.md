@@ -1,0 +1,22 @@
+Installa ErLang ([Quale?](https://www.rabbitmq.com/which-erlang.html))
+
+### Configurazione
+
+[LINK](http://www.rabbitmq.com/configure.html)
+
+Log, dati e configurazione vengono presi da `%APPDATA%\RabbitMQ\`
+
+
+### Web Admin
+
+[LINK](http://www.rabbitmq.com/management.html)
+
+```
+"C:\Program Files (x86)\RabbitMQ Server\rabbitmq_server-3.3.5\sbin\rabbitmq-plugins.bat" enable rabbitmq_management
+sc \\localhost stop rabbitmq
+sc \\localhost start rabbitmq
+```
+
+http://localhost:15672/
+usr: guest
+pwd: guest
