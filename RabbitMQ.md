@@ -17,6 +17,4 @@ sc \\localhost stop rabbitmq
 sc \\localhost start rabbitmq
 ```
 
-http://localhost:15672/
-usr: guest
-pwd: guest
+[Admin ui on localhost](http://localhost:15672/) (usr: guest, pwd: guest)
