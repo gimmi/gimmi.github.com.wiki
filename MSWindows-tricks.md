@@ -11,3 +11,9 @@ netsh interface portproxy delete v4tov4 listenaddress=10.100.32.35 listenport=33
 ```
 netstat -ano | find "12345"
 ```
+
+### Vedere le ACL per gli URL di HTTP.SYS
+
+```
+netsh http show urlacl
+```
