@@ -17,3 +17,5 @@ netstat -ano | find "12345"
 ```
 netsh http show urlacl
 ```
+
+Oppure scarica [QUESTO](http://httpsysmanager.codeplex.com/)
