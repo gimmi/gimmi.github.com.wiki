@@ -3,10 +3,8 @@
 Install just the "Debugging Tools for Windows" from [Microsoft Windows SDK for Windows 7 and .NET Framework 4](http://www.microsoft.com/en-us/download/details.aspx?id=8279)
 
 ```
-SET PATH=%PATH%;C:\Program Files\Debugging Tools for Windows (x64)\srcsrv
+SET PATH=%PATH%;C:\Program Files\Debugging Tools for Windows (x64);C:\Program Files\Debugging Tools for Windows (x64)\srcsrv
 ```
-
-### Tools disponibili
 
 #### Srcsrv
 
