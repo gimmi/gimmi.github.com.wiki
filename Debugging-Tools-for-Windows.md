@@ -75,9 +75,56 @@ Debug Directories
 
 ```
 
+### Setup symbol server
+
+* Crea la dir `C:\SymSrv`
+* Condividi la dir come `\\localhost\SymSrv`
+* Assicurati che lo share sia scrivibile dall'utente che esegue la build
+* Stora i simboli
+
+```
+"C:\Program Files\Debugging Tools for Windows (x64)\symstore.exe" add /r /f "C:\App\*.pdb" /s "\\localhost\SymSrv" /t "Product name"
+```
+
+* Crea un nuovo Sito IIS che punta a `C:\SymSrv`
+* Crea il file `C:\Temp\SymSrv\web.config`
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <system.webServer>
+        <staticContent>
+            <clear />
+            <mimeMap fileExtension=".*" mimeType="application/octet-stream" />
+        </staticContent>
+    </system.webServer>
+</configuration>
+```
+
+### Verificare (e scaricare) i simboli
+
+You can use the SymChk.exe utility to verify symbols and to build a local symbol cache in a convenient, noninvasive way.
+
+```
+"C:\Program Files\Debugging Tools for Windows (x64)\symchk.exe" /r "C:\Temp\App" /s SRV*C:\Temp\SymCache*\\localhost\SymSrv
+```
+
+### Verificare il download dei simboli con WinDbg
+
+```
+"C:\Program Files\Debugging Tools for Windows (x64)\windbg.exe" "C:\Temp\App\App.exe"
+```
+
+* `.cls` cancella la schermata
+* `!sym noisy` imposta il log verboso relativo al symbol server
+* `.sympath SRV*C:\Temp\SymCache*http://localhost` imposta il symbol server, e la relativa cache locale
+* `lm` List Loaded Modules
+* `!lmi module` detailed info about a module (including exact symbol info)
+* `ld module` loads symbols for the specified module and updates all module information.
 
 ### Links
 
+* [Symbol Stores and Symbol Servers](http://msdn.microsoft.com/en-us/library/windows/hardware/ff558840.aspx)
 * [PDB Files: What Every Developer Must Know](http://www.wintellect.com/blogs/jrobbins/pdb-files-what-every-developer-must-know)
 * [GitHubLink](https://github.com/geertvanhorrik/githublink)
 * [There is no usable source information stored to a pdb when building a static 
