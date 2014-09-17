@@ -57,8 +57,23 @@ SRCSRV: end ------------------------------------------------
 
 Info: [Dia2dump Sample](http://msdn.microsoft.com/en-us/library/b5ke49f5.aspx). Nota che [Per VS2013 il percorso e' sbagliato](http://connect.microsoft.com/VisualStudio/feedback/details/814147/dia-sdk-installed-into-wrong-directory)
 
+### Visualizzare PATH e GUID del .PDB associato ad un compilato (.EXE o .DLL)
+
+```
+C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\dumpbin.exe /HEADERS File.exe
+
+Debug Directories
+
+    Time Type       Size      RVA  Pointer
+-------- ------ -------- -------- --------
+54188330 cv           58 003F85A8   3F6DA8    Format: RSDS, {4FB02490-E32E-41FB-B6A5-8A68F8A830BA}, 1, C:\BuildAgent\work\d625d6d842014a3c\File.pdb
+
+```
+
+
 ### Links
 
+* [PDB Files: What Every Developer Must Know](http://www.wintellect.com/blogs/jrobbins/pdb-files-what-every-developer-must-know)
 * [GitHubLink](https://github.com/geertvanhorrik/githublink)
 * [There is no usable source information stored to a pdb when building a static 
 lib](https://groups.google.com/d/msg/microsoft.public.windbg/WIo0I_f4kHk/QXkkHgKNh7kJ)
