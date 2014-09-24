@@ -36,4 +36,12 @@ sc.exe create MongoDB binPath= "\"C:\mongodb\bin\mongod.exe\" --service --config
 ```js
 db.currentOp(); // visualizza le operazioni in esecuzione
 db.killOp(opId); // killa l'operazione
+
+// Creazione index
+
+// foreground index (default) blocks all other operations on a database.
+db.collection.ensureIndex( { a: 1 }, { background: false } );
+
+// Background index construction allows read and write operations to continue while building the index.
+db.collection.ensureIndex( { a: 1 }, { background: true } );
 ```
