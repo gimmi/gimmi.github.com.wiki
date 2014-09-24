@@ -27,4 +27,4 @@ sc.exe create MongoDB binPath= "\"C:\mongodb\bin\mongod.exe\" --service --config
 
 ## Visualizzare lo status
 
-MongoDB status
+http://localhost:28017
