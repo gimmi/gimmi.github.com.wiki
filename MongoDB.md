@@ -24,3 +24,7 @@ sc.exe create MongoDB binPath= "\"C:\mongodb\bin\mongod.exe\" --service --config
 ```
 
 [Manually Create a Windows Service for MongoDB](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/#manually-create-windows-service)
+
+## Visualizzare lo status
+
+MongoDB status
