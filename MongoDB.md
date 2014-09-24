@@ -33,3 +33,7 @@ sc.exe create MongoDB binPath= "\"C:\mongodb\bin\mongod.exe\" --service --config
 
 `C:\mongodb\bin\mongo.exe localhost/db`
 
+```js
+db.currentOp(); // visualizza le operazioni in esecuzione
+db.killOp(opId); // killa la operazione
+```
