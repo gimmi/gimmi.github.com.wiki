@@ -1,0 +1,26 @@
+## Installazione in Windows
+
+* Scarica `mongodb-win32-x86_64-2008plus-2.6.4.zip`
+* Unzip in `C:\mongodb`
+* `mkdir d:\data\db`
+* `mkdir d:\data\log`
+* Crea `c:\mongodb\mongodb.conf`
+
+```
+storage:
+  dbPath: "d:\\data\\db"
+systemLog:
+  destination: file
+  path: "d:\\data\\log\\mongo.log"
+net:
+  http:
+    enabled: true
+```
+
+* Installa il servizio
+
+```
+sc.exe create MongoDB binPath= "\"C:\mongodb\bin\mongod.exe\" --service --config=\"C:\mongodb\mongodb.conf\"" DisplayName= "MongoDB" start= "demand"
+```
+
+[Manually Create a Windows Service for MongoDB](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/#manually-create-windows-service)
