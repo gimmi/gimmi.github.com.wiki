@@ -42,4 +42,9 @@ db.killOp(opId); // killa l'operazione
 // background=false index (default) blocks all other operations on a database.
 // background=true index construction allows read and write operations to continue while building the index.
 db.collection.ensureIndex( { a: 1 }, { background: false }, { name: "inventory" } );
+
+// Profiling query
+db.setProfilingLevel(2);
+db.system.profile.find({ op: 'query', ns: 'logfaces.log' }).limit(1).sort( { ts : -1 } ).pretty();
+db.setProfilingLevel(0);
 ```
