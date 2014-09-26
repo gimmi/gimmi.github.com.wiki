@@ -43,7 +43,7 @@ db.collection.getIndexes(); // Indici definiti sulla collection
 
 // background=false index (default) blocks all other operations on a database.
 // background=true index construction allows read and write operations to continue while building the index.
-db.collection.ensureIndex( { a: 1 }, { background: false }, { name: "inventory" } );
+db.collection.ensureIndex( { a: 1 }, { name: "inventory", background: false });
 
 // Profiling query
 db.setProfilingLevel(2);
