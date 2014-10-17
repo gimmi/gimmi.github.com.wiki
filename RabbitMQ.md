@@ -9,6 +9,12 @@
 SET RABBITMQ_BASE=C:\rabbitmq-data
 C:\rabbitmq\sbin\rabbitmq-service.bat install
 ```
+Questi comandi creano la configurazione del servizio nelle seguenti chiavi di registry
+
+```
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\services\RabbitMQ
+HKEY_LOCAL_MACHINE\SOFTWARE\Ericsson\Erlang\ErlSrv\1.1\RabbitMQ
+```
 
 ### Configurazione
 
