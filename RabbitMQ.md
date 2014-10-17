@@ -1,4 +1,6 @@
-Installa ErLang ([Quale?](https://www.rabbitmq.com/which-erlang.html))
+### Installazione
+
+Installa ErLang `otp_win64_17.3.exe` ([Quale?](https://www.rabbitmq.com/which-erlang.html))
 
 ### Configurazione
 
