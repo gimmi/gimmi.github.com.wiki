@@ -7,6 +7,8 @@
 ```
 SET ERLANG_HOME=C:\Program Files\erl6.2
 SET RABBITMQ_BASE=C:\rabbitmq-data
+MD C:\rabbitmq-data
+TYPE "[]." > C:\rabbitmq-data\rabbitmq.config
 C:\rabbitmq\sbin\rabbitmq-service.bat install
 ```
 Questi comandi creano la configurazione del servizio nelle seguenti chiavi di registry
