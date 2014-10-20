@@ -54,7 +54,7 @@ C:\rabbitmq\sbin\rabbitmqctl set_permissions -p / MyUser "^$" ".*" ".*"
 
 ### Web API
 
-dump della configurazione in JSON
+dump della configurazione in JSON, la documentazione sta [QUI](http://localhost:15672/api/)
 
 ```
 curl -i -u admin:secret http://localhost:15672/api/definitions
