@@ -1,3 +1,11 @@
+### Installazione della server JRE
+
+* Scarica `server-jre-7u67-windows-x64.gz`
+* Rinomina in .tar.gz
+* Unzippa jdk1.7.0_67\jre in C:\jre
+* SET JAVA_HOME=C:\jre
+* SET PATH=%PATH%;C:\jre\bin
+
 ### Aggiungere un certificato HTTPS al keystore di default
 
 * Naviga sul sito https
