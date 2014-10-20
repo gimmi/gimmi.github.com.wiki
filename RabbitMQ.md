@@ -47,5 +47,6 @@ copy /Y %WINDIR%\.erlang.cookie %USERPROFILE%
 A questo punto e' possibile invocare il comando:
 
 ```
-C:\rabbitmq\sbin\rabbitmqctl
+C:\rabbitmq\sbin\rabbitmqctl add_user MyUser MyPassword
+C:\rabbitmq\sbin\rabbitmqctl set_permissions -p / MyUser "^$" ".*" ".*"
 ```
