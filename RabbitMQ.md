@@ -24,7 +24,6 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Ericsson\Erlang\ErlSrv\1.1\RabbitMQ
 
 Log, dati e configurazione vengono presi da `%APPDATA%\RabbitMQ\`
 
-
 ### Web Admin
 
 [LINK](http://www.rabbitmq.com/management.html)
@@ -36,3 +35,17 @@ C:\rabbitmq\sbin\rabbitmq-service.bat start
 ```
 
 [Admin ui on localhost](http://localhost:15672/) (usr: guest, pwd: guest)
+
+### rabbitmqctl
+
+Per usare il comando e' necessario che l'utente abbia i `cookie` allineati:
+
+```
+copy /Y %WINDIR%\.erlang.cookie %USERPROFILE%
+```
+
+A questo punto e' possibile invocare il comando:
+
+```
+C:\rabbitmq\sbin\rabbitmqctl
+```
