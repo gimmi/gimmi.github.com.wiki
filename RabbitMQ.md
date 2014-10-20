@@ -30,9 +30,9 @@ Log, dati e configurazione vengono presi da `%APPDATA%\RabbitMQ\`
 [LINK](http://www.rabbitmq.com/management.html)
 
 ```
-"C:\Program Files (x86)\RabbitMQ Server\rabbitmq_server-3.3.5\sbin\rabbitmq-plugins.bat" enable rabbitmq_management
-sc \\localhost stop rabbitmq
-sc \\localhost start rabbitmq
+C:\rabbitmq\sbin\rabbitmq-plugins.bat enable rabbitmq_management
+C:\rabbitmq\sbin\rabbitmq-service.bat stop
+C:\rabbitmq\sbin\rabbitmq-service.bat start
 ```
 
 [Admin ui on localhost](http://localhost:15672/) (usr: guest, pwd: guest)
