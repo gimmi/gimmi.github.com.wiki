@@ -51,3 +51,11 @@ Creare un nuovo utente con permessi R/W sul vhost /
 C:\rabbitmq\sbin\rabbitmqctl add_user MyUser MyPassword
 C:\rabbitmq\sbin\rabbitmqctl set_permissions -p / MyUser "^$" ".*" ".*"
 ```
+
+### Web API
+
+dump della configurazione in JSON
+
+```
+curl -i -u admin:secret http://localhost:15672/api/definitions
+```
