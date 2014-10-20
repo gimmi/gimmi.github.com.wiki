@@ -18,12 +18,6 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\services\RabbitMQ
 HKEY_LOCAL_MACHINE\SOFTWARE\Ericsson\Erlang\ErlSrv\1.1\RabbitMQ
 ```
 
-### Configurazione
-
-[LINK](http://www.rabbitmq.com/configure.html)
-
-Log, dati e configurazione vengono presi da `%APPDATA%\RabbitMQ\`
-
 ### Web Admin
 
 [LINK](http://www.rabbitmq.com/management.html)
