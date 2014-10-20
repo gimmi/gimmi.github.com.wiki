@@ -44,7 +44,7 @@ Per usare il comando e' necessario che l'utente abbia i `cookie` allineati:
 copy /Y %WINDIR%\.erlang.cookie %USERPROFILE%
 ```
 
-A questo punto e' possibile invocare il comando:
+Creare un nuovo utente con permessi R/W sul vhost /
 
 ```
 C:\rabbitmq\sbin\rabbitmqctl add_user MyUser MyPassword
