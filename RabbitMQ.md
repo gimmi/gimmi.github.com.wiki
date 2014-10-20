@@ -38,6 +38,13 @@ Per usare il comando e' necessario che l'utente abbia i 'cookie' allineati:
 copy /Y %WINDIR%\.erlang.cookie %USERPROFILE%
 ```
 
+Creare un nuovo utente admin che puo accedere da remoto
+
+```
+C:\rabbitmq\sbin\rabbitmqctl add_user admin secret
+C:\rabbitmq\sbin\rabbitmqctl set_permissions -p / admin ".*" ".*" ".*"
+C:\rabbitmq\sbin\rabbitmqctl set_user_tags admin administrator
+```
 Creare un nuovo utente con permessi R/W sul vhost /
 
 ```
