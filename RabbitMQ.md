@@ -22,17 +22,15 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Ericsson\Erlang\ErlSrv\1.1\RabbitMQ
 
 _Nota_: l'interfaccia web di amministrazione e' disponibile all'indirizzo `http://guest:guest@localhost:15672/`
 
-### Web Admin
+### Esecuzione da console (per sviluppo)
 
-[LINK](http://www.rabbitmq.com/management.html)
+Crea il file `rabbitmq.cmd` con il seguente contenuto
 
 ```
-C:\rabbitmq\sbin\rabbitmq-plugins.bat enable rabbitmq_management
-C:\rabbitmq\sbin\rabbitmq-service.bat stop
-C:\rabbitmq\sbin\rabbitmq-service.bat start
+SET ERLANG_HOME=C:\Program Files\erl6.2
+SET RABBITMQ_BASE=%~dp0rabbitmq-data
+%~dp0rabbitmq\sbin\rabbitmq-server.bat
 ```
-
-[Admin ui on localhost](http://localhost:15672/) (usr: guest, pwd: guest)
 
 ### rabbitmqctl
 
