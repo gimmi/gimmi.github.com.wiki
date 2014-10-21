@@ -1,4 +1,4 @@
-### Installazione
+### Installazione server
 
 * Installa ErLang `otp_win64_17.3.exe` ([Quale?](https://www.rabbitmq.com/which-erlang.html))
 * Unzip `rabbitmq-server-windows-3.4.0.zip` in `C:\rabbitmq`
