@@ -1,7 +1,7 @@
 ### Installazione
 
 * Installa ErLang `otp_win64_17.3.exe` ([Quale?](https://www.rabbitmq.com/which-erlang.html))
-* Unzip `rabbitmq-server-windows-3.3.5.zip` in `C:\rabbitmq`
+* Unzip `rabbitmq-server-windows-3.4.0.zip` in `C:\rabbitmq`
 * Installa Rabbit come servizio, configurando la directory dati ([docs](http://www.rabbitmq.com/man/rabbitmq-service.man.html))
 
 ```
