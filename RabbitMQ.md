@@ -10,13 +10,17 @@ SET RABBITMQ_BASE=C:\rabbitmq-data
 MD C:\rabbitmq-data
 ECHO []. > C:\rabbitmq-data\rabbitmq.config
 C:\rabbitmq\sbin\rabbitmq-service.bat install
+C:\rabbitmq\sbin\rabbitmq-plugins.bat enable rabbitmq_management
+C:\rabbitmq\sbin\rabbitmq-service.bat start
 ```
-Questi comandi creano la configurazione del servizio nelle seguenti chiavi di registry
+_Nota_: la configurazione del servizio windows risiede nelle seguenti chiavi di registry
 
 ```
 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\services\RabbitMQ
 HKEY_LOCAL_MACHINE\SOFTWARE\Ericsson\Erlang\ErlSrv\1.1\RabbitMQ
 ```
+
+_Nota_: l'interfaccia web di amministrazione e' disponibile all'indirizzo `http://guest:guest@localhost:15672/`
 
 ### Web Admin
 
@@ -59,3 +63,4 @@ dump della configurazione in JSON, la documentazione sta [QUI](http://localhost:
 ```
 curl -i -u admin:secret http://localhost:15672/api/definitions
 ```
+***
