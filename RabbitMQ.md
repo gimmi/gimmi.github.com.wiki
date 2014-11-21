@@ -70,3 +70,24 @@ Attivazione
 C:\rabbitmq\sbin\rabbitmq-plugins.bat enable rabbitmq_shovel
 C:\rabbitmq\sbin\rabbitmq-plugins.bat enable rabbitmq_shovel_management
 ```
+
+Configurazione shovel dinamico
+
+```json
+{
+    "vhost": "/",
+    "component": "shovel",
+    "name": "test-shovel",
+    "value": {
+        "src-uri": "amqp://shovel@",
+        "src-queue": "shovel.src-queue",
+        "dest-uri": "amqp://shovel:secret@dest-rabbitmq-host",
+        "dest-exchange": "dest-exchange",
+        "ack-mode": "on-confirm",
+        "add-forward-headers": false,
+        "delete-after": "never",
+        "prefetch-count": 100,
+        "reconnect-delay": 60
+    }
+}
+```
