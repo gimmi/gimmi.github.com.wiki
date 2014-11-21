@@ -61,4 +61,12 @@ dump della configurazione in JSON, la documentazione sta [QUI](http://localhost:
 ```
 curl -i -u admin:secret http://localhost:15672/api/definitions
 ```
-***
+
+### Shovel
+
+Attivazione
+
+```
+C:\rabbitmq\sbin\rabbitmq-plugins.bat enable rabbitmq_shovel
+C:\rabbitmq\sbin\rabbitmq-plugins.bat enable rabbitmq_shovel_management
+```
