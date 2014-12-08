@@ -4,12 +4,12 @@
 using System.Runtime.InteropServices;
 
 [assembly: ComVisible(false)]
-[assembly: Guid("135f12cf-825a-486d-8962-336f10ea49e9")]
+[assembly: Guid("NEW-GUID")]
 
 namespace ComInterop
 {
     [ComVisible(true)]
-    [Guid("5A7B746F-8426-455C-83D9-CF4CC7B5DB11")]
+    [Guid("NEW-GUID")]
     public interface IServer
     {
         string Echo(string value);
@@ -17,7 +17,7 @@ namespace ComInterop
     }
     
     [ComVisible(true)]
-    [Guid("B82F308A-4B93-43E4-9D4C-5E5F04B47BD5")]
+    [Guid("NEW-GUID")]
     [ClassInterface(ClassInterfaceType.None)]
     public class Server : IServer
     {
