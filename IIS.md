@@ -11,3 +11,23 @@
 ```
 
 [LINK](http://www.iis.net/configreference/system.webserver/staticcontent/clientcache)
+
+### Windows authentication in IIS Express
+
+Edita il file `%UserProfile%\Documents\IISExpress\config\applicationhost.config`
+
+```xml
+<system.webServer>
+  ...
+  <security>
+    ...
+    <authentication>
+      <windowsAuthentication enabled="true" />
+    </authentication>
+    ...
+  </security>
+  ...
+</system.webServer>
+```
+
+[LINK](http://stackoverflow.com/a/4813716/66629)
