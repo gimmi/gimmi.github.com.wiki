@@ -21,6 +21,7 @@ Edita il file `%UserProfile%\Documents\IISExpress\config\applicationhost.config`
   ...
   <security>
     ...
+    <anonymousAuthentication enabled="false" userName="" />
     <authentication>
       <windowsAuthentication enabled="true" />
     </authentication>
