@@ -43,6 +43,14 @@ py -3 -mvenv "%~dp0venv"
 CALL "%~dp0venv\Scripts\activate.bat"
 ```
 
+### Installazione pacchetti precompilati
+
+```cmd
+easy_install binary_installer_built_with_distutils.exe
+```
+
+[LINK](http://stackoverflow.com/a/5442340/66629)
+
 ### Installazione pacchetti locali senza virtualenv
 
 `pip install -r requirements.txt -t lib/`
