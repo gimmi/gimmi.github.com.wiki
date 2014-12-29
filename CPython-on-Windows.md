@@ -1,18 +1,14 @@
 ### CPython
 
 * Installa Python
-* Installa setuptools e pip [guida](http://www.pip-installer.org/en/latest/installing.html)
-  * Se si usa un proxy e' installare utilizzando la seguente procedura
+* <del>Installa setuptools e pip [guida](http://www.pip-installer.org/en/latest/installing.html)</del> Non piu necessario da Python 3.4+ o 2.7.9+
+* <del>Aggiungere C:\Python27;C:\Python27\Scripts al PATH</del> Non piu necessario, vedi [LINK](http://stackoverflow.com/a/17245543/66629)
+
+### Utilizzo di PIP dietro ad un proxy
 
 ```
 SET https_proxy=http://ggherardi:secret@proxy.domain.it:8090
-curl -k -o ez_setup.py https://bootstrap.pypa.io/ez_setup.py
-py -3 ez_setup.py --insecure
-curl -k -o get-pip.py https://bootstrap.pypa.io/get-pip.py
-py -3 get-pip.py
 ```
-
-* <del>Aggiungere C:\Python27;C:\Python27\Scripts al PATH</del> Non piu necessario, vedi [LINK](http://stackoverflow.com/a/17245543/66629)
 
 ### Installazione dei pacchetti nativi
 
@@ -37,22 +33,14 @@ bisogna installare il compilatore C++ corrispondente, oppure utilizzarne un'altr
 
 In alternativa si possono scaricare i pacchetti gia compilati da qua: [Unofficial Windows Binaries for Python Extension Packages](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 
-### Virtualenv in Python 3.3+
+### Virtualenv in Python 3.4+
 
 ```bat
-PUSHD %~dp0
-IF EXIST .venv GOTO ACTIVATE
-py -3 -mvenv .venv
-CD .venv
-curl -k -o ez_setup.py https://bootstrap.pypa.io/ez_setup.py
-Scripts\python ez_setup.py
-curl -k -o get-pip.py https://bootstrap.pypa.io/get-pip.py
-Scripts\python get-pip.py
-Scripts\pip install -r ..\requirements.txt
-CD ..
+IF EXIST "%~dp0venv" GOTO ACTIVATE
+py -3 -mvenv "%~dp0venv"
+"%~dp0venv\Scripts\pip.exe" install -r "%~dp0requirements.txt"
 :ACTIVATE
-CALL .venv\Scripts\activate.bat
-POPD
+CALL "%~dp0venv\Scripts\activate.bat"
 ```
 
 ### Installazione pacchetti locali senza virtualenv
