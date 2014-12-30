@@ -70,6 +70,13 @@ if __name__ == '__main__':
 (venv) C:\> easy_install psycopg2-2.5.4.win32-py2.7-pg9.3.5-release.exe
 ```
 
+```py
+conn = psycopg2.connect('host=localhost port=5432 dbname=prova user=postgres password=postgres')
+cur = conn.cursor()
+cur.execute("SELECT * FROM prova_table")
+print(cur.fetchone())
+```
+
 [LINK](http://www.stickpeople.com/projects/python/win-psycopg/)
 
 ### Accesso a SQLServer
