@@ -67,10 +67,10 @@ if __name__ == '__main__':
 ### Accesso a PostgreSQL
 
 ```
-pip install git+https://github.com/nwcell/psycopg2-windows.git@win32-py34#egg=psycopg2
+(venv) C:\> easy_install psycopg2-2.5.4.win32-py2.7-pg9.3.5-release.exe
 ```
 
-[LINK](https://github.com/nwcell/psycopg2-windows)
+[LINK](http://www.stickpeople.com/projects/python/win-psycopg/)
 
 ### Accesso a SQLServer
 
