@@ -64,6 +64,14 @@ if __name__ == '__main__':
     sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'lib'))
 ```
 
+### Accesso a PostgreSQL
+
+```
+pip install git+https://github.com/nwcell/psycopg2-windows.git@win32-py34#egg=psycopg2
+```
+
+[LINK](https://github.com/nwcell/psycopg2-windows)
+
 ### Accesso a SQLServer
 
 [pypyodbc](https://code.google.com/p/pypyodbc/)
