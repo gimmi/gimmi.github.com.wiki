@@ -12,6 +12,12 @@ IF EXIST "%~dp0data" GOTO INITIALIZED
 "%~dp0bin\postgres" -D "%~dp0data"
 ```
 
+* Aggiungi i tools postgres al path
+
+```
+SET PATH=%PATH%;C:\Users\gimmi\Tools\pgsql\bin
+```
+
 Per resettare la configurazione e' sufficiente eliminare la directory `%~dp0\data`. In alternativa a `--no-locale` si puo usare `--locale=us`. I valori di locale disponibili in Windows sono [QUI](http://msdn.microsoft.com/en-us/library/39cwe7zf.aspx)
 
 [LINK](http://www.postgresonline.com/journal/archives/172-Starting-PostgreSQL-in-windows-without-install.html), [LINK](http://www.g-loaded.eu/2011/02/27/locale-windows/)
