@@ -25,4 +25,7 @@ Per resettare la configurazione e' sufficiente eliminare la directory `%~dp0\dat
 ### Heroku PostgreSQL
 
 ```
+heroku config
 ```
+
+[LINK](https://devcenter.heroku.com/articles/heroku-postgresql)
