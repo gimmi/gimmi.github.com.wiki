@@ -4,10 +4,10 @@
 heroku config
 ```
 
-### Visualizzare i logs in tempo reale
+### Visualizzare i log applicativi in tempo reale
 
 ```
-heroku logs --tail
+heroku logs --source app --tail
 ```
 
 ### Links
