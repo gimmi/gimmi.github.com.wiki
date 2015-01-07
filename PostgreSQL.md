@@ -9,7 +9,9 @@
 IF EXIST "%~dp0data" GOTO INITIALIZED
 "%~dp0bin\initdb" --pgdata="%~dp0data" --encoding=UTF8 --no-locale --username=postgres --auth=trust
 :INITIALIZED
-"%~dp0bin\postgres" -D "%~dp0data"
+"%~dp0bin\pg_ctl" -D "%~dp0data" -l "%~dp0log.txt" start
+PAUSE
+"%~dp0bin\pg_ctl" -D "%~dp0data" stop
 ```
 
 * Aggiungi i tools postgres al path
