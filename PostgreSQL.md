@@ -10,7 +10,7 @@ IF EXIST "%~dp0data" GOTO INITIALIZED
 "%~dp0bin\initdb" --pgdata="%~dp0data" --encoding=UTF8 --no-locale --username=postgres --auth=trust
 :INITIALIZED
 "%~dp0bin\pg_ctl" -D "%~dp0data" -l "%~dp0log.txt" start
-PAUSE
+"%~dp0bin\pgAdmin3.exe" --server=localhost:5432
 "%~dp0bin\pg_ctl" -D "%~dp0data" stop
 ```
 
