@@ -1,4 +1,4 @@
-### Installazione in windows
+### Installazione  di sviluppo in windows
 
 * scarica l'archivio zip
 * Unzip in `C:\Users\gimmi\Tools`
