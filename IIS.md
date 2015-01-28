@@ -32,3 +32,16 @@ Edita il file `%UserProfile%\Documents\IISExpress\config\applicationhost.config`
 ```
 
 [LINK](http://stackoverflow.com/a/4813716/66629)
+
+### Aggiungere mime types
+
+```xml
+
+<configuration>
+  ...
+  <system.webServer>
+    ...
+    <staticContent>
+      ...
+      <mimeMap fileExtension=".woff2" mimeType="application/font-woff2" />
+```
