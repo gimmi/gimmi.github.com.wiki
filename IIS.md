@@ -33,6 +33,25 @@ Edita il file `%UserProfile%\Documents\IISExpress\config\applicationhost.config`
 
 [LINK](http://stackoverflow.com/a/4813716/66629)
 
+### Impostare l'authorization in IIS/Web.Config
+
+```xml
+<system.webServer>
+  ...
+  <security>
+    ...
+    <authorization>
+      <clear />
+      <add accessType="Allow" roles="DOMAIN\Group"/>
+    </authorization>
+    ...
+  </security>
+  ...
+</system.webServer>
+```
+
+[LINK](http://www.iis.net/configreference/system.webserver/security/authorization)
+
 ### Aggiungere mime types
 
 ```xml
