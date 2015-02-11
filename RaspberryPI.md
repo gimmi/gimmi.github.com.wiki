@@ -1,3 +1,7 @@
+### DynDNS
+
+* [GoDaddy DynDNS for the poor](https://saschpe.wordpress.com/2013/11/12/godaddy-dyndns-for-the-poor)
+
 ### SSH
 
 * shellinabox
