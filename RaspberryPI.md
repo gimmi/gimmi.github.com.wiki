@@ -10,4 +10,5 @@
 ### Random links
 
 [Emulating a Raspberry Pi in Windows](http://techny.tumblr.com/post/36589722093/quick-guide-on-emulating-a-raspberry-pi-in-windows)
+
 [Getting started with the Raspberry Pi 2, for .NET developers](http://j.tlns.be/2015/02/getting-started-with-the-raspberry-pi-2-for-net-developers/)
