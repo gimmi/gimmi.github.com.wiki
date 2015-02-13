@@ -48,7 +48,8 @@ Riavvia con `sudo reboot` e quindi connettiti con SSH ad `address`
 
 ### Installazione Python 3.4
 
-```curl -O https://www.python.org/ftp/python/3.4.2/Python-3.4.2.tgz
+```
+curl -O https://www.python.org/ftp/python/3.4.2/Python-3.4.2.tgz
 tar -zxvf Python-3.4.2.tgz
 cd Python-3.4.2
 ./configure
