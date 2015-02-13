@@ -46,6 +46,14 @@ Riavvia con `sudo reboot` e quindi connettiti con SSH ad `address`
 
 [LINK](https://www.modmypi.com/blog/tutorial-how-to-give-your-raspberry-pi-a-static-ip-address)
 
+### Setup Python 2.7
+
+Python 2.7 e' la versione di default.
+
+```
+apt-get install python-virtualenv
+```
+
 ### *WIP* Installazione Python 3.4 
 
 ```
