@@ -5,6 +5,12 @@ La scheda di rete e' impostata per utilizzare il DHCP, connettersi via SSH con P
 * Username: pi
 * Password: raspberry
 
+```
+sudo raspi-config
+```
+
+Selezionare `Expand Filesystem` e `Change User Password`. Riavvia con `sudo reboot`
+
 ### Assegnazione IP statico
 
 Sostituisci
