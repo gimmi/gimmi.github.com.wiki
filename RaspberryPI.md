@@ -46,7 +46,7 @@ Riavvia con `sudo reboot` e quindi connettiti con SSH ad `address`
 
 [LINK](https://www.modmypi.com/blog/tutorial-how-to-give-your-raspberry-pi-a-static-ip-address)
 
-### Installazione Python 3.4
+### *WIP* Installazione Python 3.4 
 
 ```
 curl -O https://www.python.org/ftp/python/3.4.2/Python-3.4.2.tgz
