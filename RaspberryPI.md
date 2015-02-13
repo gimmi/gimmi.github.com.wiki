@@ -46,6 +46,17 @@ Riavvia con `sudo reboot` e quindi connettiti con SSH ad `address`
 
 [LINK](https://www.modmypi.com/blog/tutorial-how-to-give-your-raspberry-pi-a-static-ip-address)
 
+### Installazione Python 3.4
+
+```curl -O https://www.python.org/ftp/python/3.4.2/Python-3.4.2.tgz
+tar -zxvf Python-3.4.2.tgz
+cd Python-3.4.2
+./configure
+make
+make test
+sudo make install
+```
+
 ### DynDNS
 
 * [GoDaddy DynDNS for the poor](https://saschpe.wordpress.com/2013/11/12/godaddy-dyndns-for-the-poor)
