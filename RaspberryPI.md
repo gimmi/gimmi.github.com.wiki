@@ -1,3 +1,33 @@
+### Prima connesione
+
+La scheda di rete e' impostata per utilizzare il DHCP, connettersi via SSH con PuTTY. Per identificare l'indirizzo assegnato dalla interfaccia di amministrazione del router: 192.168.1.1 => Status => Local Network => DHCP Client Table => raspberrypi
+
+* Username: pi
+* Password: raspberry
+
+### Assegnazione IP statico
+
+Sostituisci
+
+```
+iface eth0 inet dhcp
+```
+
+con
+
+```
+iface eth0 inet static
+address 192.168.1.2
+netmask 255.255.255.0
+network 192.168.1.0
+broadcast 192.168.1.255
+gateway 192.168.1.1
+```
+
+Riavvia con `sudo reboot` e quindi connettiti con SSH ad `address`
+
+[LINK](https://www.modmypi.com/blog/tutorial-how-to-give-your-raspberry-pi-a-static-ip-address)
+
 ### DynDNS
 
 * [GoDaddy DynDNS for the poor](https://saschpe.wordpress.com/2013/11/12/godaddy-dyndns-for-the-poor)
