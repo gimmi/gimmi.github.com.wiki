@@ -11,6 +11,17 @@ sudo raspi-config
 
 Selezionare `Expand Filesystem` e `Change User Password`. Riavvia con `sudo reboot`
 
+### Aggiornamento OS/FW
+
+```
+sudo apt-get update
+sudo apt-get upgrade
+sudo rpi-update
+sudo reboot
+```
+
+[LINK](http://www.raspberrypi.org/documentation/raspbian/updating.md)
+
 ### Assegnazione IP statico
 
 Sostituisci
