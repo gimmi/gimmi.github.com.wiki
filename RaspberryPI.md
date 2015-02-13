@@ -16,6 +16,7 @@ Selezionare `Expand Filesystem` e `Change User Password`. Riavvia con `sudo rebo
 ```
 sudo apt-get update
 sudo apt-get upgrade
+sudo apt-get dist-upgrade
 sudo rpi-update
 sudo reboot
 ```
