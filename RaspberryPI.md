@@ -62,7 +62,7 @@ modifica
   read only = no
 ```
 
-la directory `/home/pi` sara disponibile all'indirizzo `\\192.168.1.2\pi`
+riavvia il servizio con `sudo service samba restart`. La directory `/home/pi` sara disponibile all'indirizzo `\\192.168.1.2\pi`
 
 ### Setup Python 2.7
 
