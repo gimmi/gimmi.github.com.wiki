@@ -46,6 +46,24 @@ Riavvia con `sudo reboot` e quindi connettiti con SSH ad `address`
 
 [LINK](https://www.modmypi.com/blog/tutorial-how-to-give-your-raspberry-pi-a-static-ip-address)
 
+### Setup share di rete
+
+```
+sudo apt-get install samba samba-common-bin
+sudo smbpasswd -a pi
+sudo nano /etc/samba/smb.conf
+```
+
+modifica
+
+```
+[homes]
+  browseable = yes
+  read only = no
+```
+
+la directory `/home/pi` sara disponibile all'indirizzo `\\192.168.1.2\pi`
+
 ### Setup Python 2.7
 
 Python 2.7 e' la versione di default.
