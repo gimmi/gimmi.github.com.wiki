@@ -58,7 +58,6 @@ modifica
 
 ```
 [homes]
-  browseable = yes
   read only = no
 ```
 
