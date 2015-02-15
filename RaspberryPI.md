@@ -71,18 +71,6 @@ Python 2.7 e' la versione di default.
 apt-get install python-virtualenv
 ```
 
-### *WIP* Installazione Python 3.4 
-
-```
-curl -O https://www.python.org/ftp/python/3.4.2/Python-3.4.2.tgz
-tar -zxvf Python-3.4.2.tgz
-cd Python-3.4.2
-./configure
-make
-make test
-sudo make install
-```
-
 ### DynDNS
 
 Crea un virtualenv per il programma
@@ -103,8 +91,19 @@ aggiungi la riga:
 0 * * * * env GODADDY_PASSWORD=secret LIBERO_PASSWORD=secret LIBERO_EMAIL=me@libero.it FATAL_EMAIL=me@gmail.com /home/pi/ddns/bin/python /home/pi/ddns/sync.py
 ```
 
+[LINK](https://saschpe.wordpress.com/2013/11/12/godaddy-dyndns-for-the-poor)
 
-* [GoDaddy DynDNS for the poor](https://saschpe.wordpress.com/2013/11/12/godaddy-dyndns-for-the-poor)
+### *WIP* Installazione Python 3.4 
+
+```
+curl -O https://www.python.org/ftp/python/3.4.2/Python-3.4.2.tgz
+tar -zxvf Python-3.4.2.tgz
+cd Python-3.4.2
+./configure
+make
+make test
+sudo make install
+```
 
 ### SSH
 
