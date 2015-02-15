@@ -85,6 +85,25 @@ sudo make install
 
 ### DynDNS
 
+Crea un virtualenv per il programma
+
+```
+virtualenv ddns
+```
+
+scarica [questo gist](https://gist.github.com/gimmi/a30ae1b5737ee86523cc). Aggiungi l'esecuzione ogni ora:
+
+```
+crontab -e
+```
+
+aggiungi la riga:
+
+```
+0 * * * * env GODADDY_PASSWORD=secret LIBERO_PASSWORD=secret LIBERO_EMAIL=me@libero.it FATAL_EMAIL=me@gmail.com /home/pi/ddns/bin/python /home/pi/ddns/sync.py
+```
+
+
 * [GoDaddy DynDNS for the poor](https://saschpe.wordpress.com/2013/11/12/godaddy-dyndns-for-the-poor)
 
 ### SSH
