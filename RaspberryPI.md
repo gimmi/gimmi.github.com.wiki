@@ -93,6 +93,10 @@ aggiungi la riga:
 
 [LINK](https://saschpe.wordpress.com/2013/11/12/godaddy-dyndns-for-the-poor)
 
+### Webserver
+
+Apache dovrebbe essere gia installato, se non lo e' segui [questa](http://www.raspberrypi.org/documentation/remote-access/web-server/apache.md) guida.
+
 ### *WIP* Installazione Python 3.4 
 
 ```
