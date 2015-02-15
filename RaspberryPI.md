@@ -97,6 +97,31 @@ aggiungi la riga:
 
 Apache dovrebbe essere gia installato, se non lo e' segui [questa](http://www.raspberrypi.org/documentation/remote-access/web-server/apache.md) guida. e' necessario impostare un "port forward" sul router per la porta 80.
 
+### Shell via webserver
+```
+sudo apt-get install shellinabox
+sudo nano /etc/default/shellinabox
+	SHELLINABOX_ARGS="--localhost-only --disable-ssl"
+sudo a2enmod proxy
+sudo a2enmod proxy_http
+sudo nano /etc/apache2/sites-available/default
+	<Location /shell>
+	ProxyPass http://localhost:4200/
+	</Location>
+sudo service shellinabox restart
+sudo service apache2 restart
+```
+
+La shell dovrebbe essere disponibile all'indirizzo http://192.168.1.2/shell
+
+Riferimenti:
+
+* https://scottlinux.com/2010/12/15/shellinabox-with-apache-authentication-over-https-443/
+* http://blog.remibergsma.com/2013/03/15/always-available-linux-terminal-shell-in-a-box-on-raspberry-pi/
+* http://www.microhowto.info/howto/configure_apache_as_a_reverse_proxy.html
+* https://www.digitalocean.com/community/tutorials/how-to-use-apache-http-server-as-reverse-proxy-using-mod_proxy-extension
+* http://www.onlamp.com/2008/03/04/step-by-step-configuring-ssl-under-apache.html
+
 ### *WIP* Installazione Python 3.4 
 
 ```
