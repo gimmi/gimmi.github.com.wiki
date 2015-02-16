@@ -101,32 +101,46 @@ aggiungi la riga:
 
 ### Webserver
 
-Apache dovrebbe essere gia installato, se non lo e' segui [questa](http://www.raspberrypi.org/documentation/remote-access/web-server/apache.md) guida. e' necessario impostare un "port forward" sul router per la porta 80.
+Apache dovrebbe essere gia installato, se non lo e' segui [questa](http://www.raspberrypi.org/documentation/remote-access/web-server/apache.md) guida. e' necessario impostare un "port forward" sul router per la porta 80 e 443
 
 ### Shell via webserver
+
+Installazione e configurazione shellinabox:
+
 ```
 sudo apt-get install shellinabox
 sudo nano /etc/default/shellinabox
 	SHELLINABOX_ARGS="--localhost-only --disable-ssl"
+sudo service shellinabox restart
+```
+
+configurazione apache:
+
+```
+sudo mkdir /etc/apache2/ssl
+sudo openssl req  -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/apache2/ssl/apache.key -out /etc/apache2/ssl/apache.crt
+
+sudo nano /etc/apache2/sites-available/default-ssl
+    <VirtualHost *:443>
+        SSLEngine on
+        SSLCertificateFile /etc/apache2/ssl/apache.crt
+        SSLCertificateKeyFile /etc/apache2/ssl/apache.key
+
+        <Location /shell>
+            ProxyPass http://localhost:4200/
+        </Location>
+    </VirtualHost>
+
 sudo a2enmod proxy
 sudo a2enmod proxy_http
-sudo nano /etc/apache2/sites-available/default
-	<Location /shell>
-	ProxyPass http://localhost:4200/
-	</Location>
-sudo service shellinabox restart
+sudo a2enmod ssl
+sudo a2ensite default-ssl
 sudo service apache2 restart
 ```
 
-La shell dovrebbe essere disponibile all'indirizzo http://192.168.1.2/shell
+La shell dovrebbe essere disponibile all'indirizzo https://192.168.1.2/shell
 
-Riferimenti:
-
-* https://scottlinux.com/2010/12/15/shellinabox-with-apache-authentication-over-https-443/
-* http://blog.remibergsma.com/2013/03/15/always-available-linux-terminal-shell-in-a-box-on-raspberry-pi/
-* http://www.microhowto.info/howto/configure_apache_as_a_reverse_proxy.html
-* https://www.digitalocean.com/community/tutorials/how-to-use-apache-http-server-as-reverse-proxy-using-mod_proxy-extension
-* http://www.onlamp.com/2008/03/04/step-by-step-configuring-ssl-under-apache.html
+[LINK](https://www.digitalocean.com/community/tutorials/how-to-create-a-ssl-certificate-on-apache-for-debian-7), [LINK](http://serverfault.com/questions/567320), [LINK](https://scottlinux.com/2010/12/15/shellinabox-with-apache-authentication-over-https-443/), [LINK](http://blog.remibergsma.com/2013/03/15/always-available-linux-terminal-shell-in-a-box-on-raspberry-pi/), [LINK](http://www.microhowto.info/howto/configure_apache_as_a_reverse_proxy.html), [LINK](https://www.digitalocean.com/community/tutorials/how-to-use-apache-http-server-as-reverse-proxy-using-mod_proxy-extension), [LINK](http://www.onlamp.com/2008/03/04/step-by-step-configuring-ssl-under-apache.html)
 
 ### *WIP* Installazione Python 3.4 
 
