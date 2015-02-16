@@ -11,6 +11,12 @@ sudo raspi-config
 
 Selezionare `Expand Filesystem` e `Change User Password`. Riavvia con `sudo reboot`
 
+### Impostazione timezone
+
+```
+sudo dpkg-reconfigure tzdata
+```
+
 ### Aggiornamento OS/FW
 
 ```
