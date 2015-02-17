@@ -117,13 +117,18 @@ sudo service shellinabox restart
 Opzione 1: creazione di un certificato self-signed:
 
 ```
-sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/gherardi.me.key -out /etc/ssl/certs/gherardi.me.pem
+sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 \
+-keyout /etc/ssl/private/gherardi.me.key \
+-out /etc/ssl/certs/gherardi.me.pem
 ```
 
 Opzione 2: creazione di un certificato:
 
 ```
-sudo openssl req -new -sha1 -newkey rsa:2048 -nodes -keyout /etc/ssl/private/gherardi.me.key -out ~/gherardi.me.csr -subj '/O=Gherardi/OU=Gian Marco/CN=gherardi.me'
+sudo openssl req -new -sha1 -newkey rsa:2048 -nodes \
+-subj '/O=Gherardi/OU=Gian Marco/CN=gherardi.me' \
+-keyout /etc/ssl/private/gherardi.me.key \
+-out ~/gherardi.me.csr
 ```
 
 Registra su [StartSSL](https://www.startssl.com/) il file `~/gherardi.me.csr`, e genera il file `/etc/ssl/certs/gherardi.me.pem`
