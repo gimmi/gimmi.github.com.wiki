@@ -9,7 +9,14 @@ La scheda di rete e' impostata per utilizzare il DHCP, connettersi via SSH con P
 sudo raspi-config
 ```
 
-Selezionare `Expand Filesystem` e `Change User Password`. Riavvia con `sudo reboot`
+Eseguire i seguenti settaggi:
+* Expand Filesystem
+* Change User Password
+* Change locale to en_US.UTF8
+* Change timezone to Europe/Rome
+* Advanced Options -> Memory Split -> 16
+
+Riavvia con `sudo reboot`
 
 ### Impostazione timezone
 
