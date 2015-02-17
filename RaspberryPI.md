@@ -114,17 +114,31 @@ sudo nano /etc/default/shellinabox
 sudo service shellinabox restart
 ```
 
+Opzione 1: creazione di un certificato self-signed:
+
+```
+sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/gherardi.me.key -out /etc/ssl/certs/gherardi.me.pem
+```
+
+Opzione 2: creazione di un certificato:
+
+```
+sudo openssl req -new -sha1 -newkey rsa:2048 -nodes -keyout /etc/ssl/private/gherardi.me.key -out ~/gherardi.me.csr -subj '/O=Gherardi/OU=Gian Marco/CN=gherardi.me'
+```
+
+Registra su [StartSSL](https://www.startssl.com/) il file `~/gherardi.me.csr`, e genera il file `/etc/ssl/certs/gherardi.me.pem`
+
 configurazione apache:
 
 ```
 sudo mkdir /etc/apache2/ssl
-sudo openssl req  -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/apache2/ssl/apache.key -out /etc/apache2/ssl/apache.crt
+sudo openssl req  -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/apache2/ssl/gherardi.me.key -out /etc/apache2/ssl/gherardi.me.crt
 
 sudo nano /etc/apache2/sites-available/default-ssl
     <VirtualHost *:443>
         SSLEngine on
-        SSLCertificateFile /etc/apache2/ssl/apache.crt
-        SSLCertificateKeyFile /etc/apache2/ssl/apache.key
+        SSLCertificateFile /etc/ssl/certs/gherardi.me.pem
+        SSLCertificateKeyFile /etc/ssl/private/gherardi.me.key
 
         <Location /shell>
             ProxyPass http://localhost:4200/
