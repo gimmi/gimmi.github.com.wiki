@@ -138,7 +138,7 @@ sudo openssl req -new -sha1 -newkey rsa:2048 -nodes \
 -out ~/gherardi.me.csr
 ```
 
-Registra su [StartSSL](https://www.startssl.com/) il file `~/gherardi.me.csr`, e genera il file `/etc/ssl/certs/gherardi.me.pem`
+Registra su [StartSSL](https://www.startssl.com/) il file `~/gherardi.me.csr`, e genera il file `/etc/ssl/certs/gherardi.me.pem`. Non tutti i browser hanno il certificato intermedio StartCom (per esempio Firefox o Chrome Android), quindi e' consigliabile scaricare il file ed includerlo con il settaggio `SSLCertificateChainFile`
 
 configurazione apache:
 
@@ -151,6 +151,7 @@ sudo nano /etc/apache2/sites-available/default-ssl
         SSLEngine on
         SSLCertificateFile /etc/ssl/certs/gherardi.me.pem
         SSLCertificateKeyFile /etc/ssl/private/gherardi.me.key
+        SSLCertificateChainFile /etc/ssl/certs/StartCom_Class_1_Primary_Intermediate_Server_CA.pem
 
         <Location /shell>
             ProxyPass http://localhost:4200/
@@ -163,6 +164,8 @@ sudo a2enmod ssl
 sudo a2ensite default-ssl
 sudo service apache2 restart
 ```
+
+Verificare la configurazione SSL tramite [questo sito](http://www.networking4all.com/en/support/tools/site+check/)
 
 La shell dovrebbe essere disponibile all'indirizzo https://192.168.1.2/shell
 
