@@ -67,3 +67,4 @@ esegui il file
 cscript test.vbs
 ```
 
+[Exposing the indexer / default property via COM Interop](http://stackoverflow.com/questions/299251)
