@@ -13,6 +13,7 @@ namespace ComInterop
     public interface IServer
     {
         string Echo(string value);
+        string EchoVariantTolerant(object value);
         string Prop { get; set; }
     }
     
