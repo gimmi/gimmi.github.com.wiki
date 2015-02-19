@@ -52,7 +52,7 @@ File => View TypeLib... => Point to a .tlb file
 Crea il file `test.vbs`
 
 ```vbs
-Dim x
+Dim x ' tutte le variabili in WSH sono di tipo Variant
 Set x = CreateObject("ComInterop.Server")
 MsgBox(x.Echo("ciao"))
 x.Prop = "xxx"
