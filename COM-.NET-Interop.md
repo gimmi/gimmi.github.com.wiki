@@ -22,9 +22,17 @@ namespace ComInterop
     public class Server : IServer
     {
         public string Prop { get; set; }
+
         public string Echo(string value)
         {
             return value;
+        }
+
+        public string EchoVariantTolerant(object value)
+        {
+            // Per supportare il passaggio di valori da variabili 'Variant'
+            // utilizzare parametri di tipo 'object' e comvertirli internamente
+            return Convert.ToString(value);
         }
     }
 }
