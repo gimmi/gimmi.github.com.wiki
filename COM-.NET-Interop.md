@@ -63,9 +63,9 @@ Crea il file `test.vbs`
 ```vbs
 Dim x ' tutte le variabili in WSH sono di tipo Variant
 Set x = CreateObject("ComInterop.Server")
-MsgBox(x.Echo("ciao"))
+Wscript.Echo x.Echo("ciao")
 x.Prop = "xxx"
-MsgBox(x.Prop)
+Wscript.Echo x.Prop
 Set x = Nothing
 
 ```
