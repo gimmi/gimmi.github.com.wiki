@@ -76,4 +76,11 @@ esegui il file
 cscript test.vbs
 ```
 
+### Registration-Free COM Interop
+
+* [Registration-Free COM Interop](https://msdn.microsoft.com/en-us/library/fh1h056h.aspx)
+* [How to: Configure .NET Framework-Based COM Components for Registration-Free Activation](https://msdn.microsoft.com/en-us/library/eew13bza.aspx)
+* [Registration-Free Activation of .NET-Based Components: A Walkthrough](https://msdn.microsoft.com/en-us/library/ms973915.aspx)
+* [Can I use RegFree Com with an application written in Excel VBA?](http://stackoverflow.com/a/765093)
+
 [Exposing the indexer / default property via COM Interop](http://stackoverflow.com/questions/299251)
