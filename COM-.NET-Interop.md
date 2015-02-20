@@ -43,7 +43,6 @@ namespace ComInterop
 
 ```
 C:\Windows\Microsoft.NET\Framework\v4.0.30319\RegAsm.exe /tlb /codebase ComInterop.dll
-C:\Windows\Microsoft.NET\Framework64\v4.0.30319\RegAsm.exe /tlb /codebase ComInterop.dll
 ```
 
 Per vedere le chiavi di registry generate
@@ -51,6 +50,13 @@ Per vedere le chiavi di registry generate
 ```
 C:\Windows\Microsoft.NET\Framework\v4.0.30319\RegAsm.exe /regfile /codebase ComInterop.dll
 ```
+
+per deregistrare
+
+```
+C:\Windows\Microsoft.NET\Framework\v4.0.30319\RegAsm.exe /tlb /codebase /unregister ComInterop.dll
+```
+
 
 [LINK](http://stackoverflow.com/a/6049554/66629)
 
@@ -62,7 +68,11 @@ File => View TypeLib... => Point to a .tlb file
 
 ### Testare tramite WSH
 
-Per creare gli oggetti COM da WSH e' necessario registrarli con il `RegAsm.exe` del `Framework64`
+Per creare gli oggetti COM da WSH e' necessario registrarli con il `RegAsm.exe` del `Framework64`:
+
+```
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\RegAsm.exe /tlb /codebase ComInterop.dll
+```
 
 Crea il file `test.vbs`
 
