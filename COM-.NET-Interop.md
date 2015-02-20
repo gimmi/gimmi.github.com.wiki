@@ -10,6 +10,7 @@ namespace ComInterop
 {
     [ComVisible(true)]
     [Guid("NEW-GUID")]
+    [InterfaceTypeAttribute(ComInterfaceType.InterfaceIsDual)]
     public interface IServer
     {
         string Echo(string value);
