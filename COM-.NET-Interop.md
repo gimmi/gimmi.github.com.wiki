@@ -62,6 +62,8 @@ File => View TypeLib... => Point to a .tlb file
 
 ### Testare tramite WSH
 
+Per creare gli oggetti COM da WSH e' necessario registrarli con il `RegAsm.exe` del `Framework64`
+
 Crea il file `test.vbs`
 
 ```vbs
