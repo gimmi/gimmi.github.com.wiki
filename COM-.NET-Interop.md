@@ -62,7 +62,7 @@ C:\Windows\Microsoft.NET\Framework\v4.0.30319\RegAsm.exe /tlb /codebase /unregis
 
 ### Visualizzare classi e metodi registrati
 
-`C:\Program Files (x86)\Windows Kits\8.1\bin\x64\oleview.exe`
+`C:\Program Files (x86)\Windows Kits\8.1\bin\x86\oleview.exe`
 
 File => View TypeLib... => Point to a .tlb file
 
