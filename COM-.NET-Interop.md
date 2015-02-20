@@ -46,10 +46,11 @@ C:\Windows\Microsoft.NET\Framework\v4.0.30319\RegAsm.exe /tlb /codebase ComInter
 C:\Windows\Microsoft.NET\Framework64\v4.0.30319\RegAsm.exe /tlb /codebase ComInterop.dll
 ```
 
-Questi comandi aggiungono le chiave di registry:
+Per vedere le chiavi di registry generate
 
-* 1 x `HKEY_CLASSES_ROOT\TypeLib\{ASSEMBLY-GUID}`
-* Per ogni classe `HKEY_CLASSES_ROOT\CLSID\{CLASS-GUID}`
+```
+C:\Windows\Microsoft.NET\Framework\v4.0.30319\RegAsm.exe /regfile /codebase ComInterop.dll
+```
 
 [LINK](http://stackoverflow.com/a/6049554/66629)
 
