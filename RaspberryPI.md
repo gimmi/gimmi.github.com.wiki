@@ -171,6 +171,35 @@ La shell dovrebbe essere disponibile all'indirizzo https://192.168.1.2/shell
 
 [LINK](https://www.digitalocean.com/community/tutorials/how-to-create-a-ssl-certificate-on-apache-for-debian-7), [LINK](http://serverfault.com/questions/567320), [LINK](https://scottlinux.com/2010/12/15/shellinabox-with-apache-authentication-over-https-443/), [LINK](http://blog.remibergsma.com/2013/03/15/always-available-linux-terminal-shell-in-a-box-on-raspberry-pi/), [LINK](http://www.microhowto.info/howto/configure_apache_as_a_reverse_proxy.html), [LINK](https://www.digitalocean.com/community/tutorials/how-to-use-apache-http-server-as-reverse-proxy-using-mod_proxy-extension), [LINK](http://www.onlamp.com/2008/03/04/step-by-step-configuring-ssl-under-apache.html)
 
+### WebDav
+
+```
+a2enmod dav_fs
+a2enmod dav
+
+mkdir /home/pi/webdav
+sudo chgrp www-data /home/pi/webdav
+chmod g+w /home/pi/webdav
+
+sudo htpasswd -c /etc/apache2/webdav-passwd pi
+
+sudo nano /etc/apache2/sites-available/default-ssl
+    Alias /webdav /home/pi/webdav
+    <Location /webdav>
+        Dav On
+        AuthType Basic
+        AuthName "WebDav access"
+        AuthUserFile /etc/apache2/webdav-passwd
+        Require valid-user
+    </Location>
+
+sudo service apache2 restart
+```
+
+E' possibile mappare in Windows un nuovo network drive puntando all'indirizzo `https://192.168.1.2/webdav` utilizzando `pi` come utente. Sembra che non sia possibile editare i files in place, deve essere una limitazione di Windows.
+
+[How To Configure WebDAV Access with Apache on Ubuntu 12.04](https://www.digitalocean.com/community/tutorials/how-to-configure-webdav-access-with-apache-on-ubuntu-12-04)
+
 ### *WIP* Installazione Python 3.4 
 
 ```
