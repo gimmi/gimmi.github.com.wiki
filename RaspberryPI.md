@@ -212,11 +212,19 @@ make test
 sudo make install
 ```
 
-### *WIP* PostgreSQL
+### PostgreSQL
 
 ```
 sudo apt-get install postgresql postgresql-client
 sudo -u postgres psql
+sudo -u postgres psql
+    ALTER ROLE postgres WITH ENCRYPTED PASSWORD 'postgres';
+    \q
+sudo nano /etc/postgresql/9.1/main/postgresql.conf
+    listen_addresses = '*'
+sudo nano /etc/postgresql/9.1/main/pg_hba.conf
+    host all all 192.168.1.0/24 md5
+sudo service postgresql restart
 ```
 
 [LINK](http://www.stuartellis.eu/articles/postgresql-setup/)
