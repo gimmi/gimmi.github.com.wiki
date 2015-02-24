@@ -203,14 +203,20 @@ E' possibile mappare in Windows un nuovo network drive puntando all'indirizzo `h
 ### *WIP* Installazione Python 3.4 
 
 ```
+sudo apt-get install libsqlite3-dev
+sudo apt-get install sqlite3 # for the command-line client
+sudo apt-get install bzip2 libbz2-dev
+
 curl -O https://www.python.org/ftp/python/3.4.2/Python-3.4.2.tgz
 tar -zxvf Python-3.4.2.tgz
 cd Python-3.4.2
-./configure
+./configure --prefix=/opt/python34
 make
 make test
 sudo make install
 ```
+
+[LINK](http://askubuntu.com/questions/244544/how-do-i-install-python-3-3)
 
 ### PostgreSQL
 
