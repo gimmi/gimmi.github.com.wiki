@@ -212,6 +212,15 @@ make test
 sudo make install
 ```
 
+### *WIP* PostgreSQL
+
+```
+sudo apt-get install postgresql postgresql-client
+sudo -u postgres psql
+```
+
+[LINK](http://www.stuartellis.eu/articles/postgresql-setup/)
+
 ### Random links
 
 [Emulating a Raspberry Pi in Windows](http://techny.tumblr.com/post/36589722093/quick-guide-on-emulating-a-raspberry-pi-in-windows)
