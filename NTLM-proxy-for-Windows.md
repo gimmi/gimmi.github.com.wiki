@@ -1,12 +1,16 @@
 * Scarica [CNTLM](http://cntlm.sourceforge.net/)
   * l'MSI di installazione dovrebbe installare in `C:\Program Files (x86)\Cntlm`
-* Esegui `"C:\Program Files (x86)\Cntlm\cntlm.exe" -H -u ggherardi -d DOMAIN`, inserisci la password e copia i valori
-* Edita `subl "C:\Program Files (x86)\Cntlm\cntlm.ini"`
+
+```
+"C:\Program Files (x86)\Cntlm\cntlm.exe" -H -u ggherardi -d DOMAIN
+subl "C:\Program Files (x86)\Cntlm\cntlm.ini"
+```
+
+Imposta i valori `PassLM/PassNT/PassNTLMv2`
 
 ````
 Username ggherardi
 Domain DOMAIN
-# Password xxx
 PassLM XXX
 PassNT XXX
 PassNTLMv2 XXX
