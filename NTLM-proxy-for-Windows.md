@@ -1,12 +1,6 @@
 * Scarica [CNTLM](http://cntlm.sourceforge.net/)
   * l'MSI di installazione dovrebbe installare in `C:\Program Files (x86)\Cntlm`
-
-```
-"C:\Program Files (x86)\Cntlm\cntlm.exe" -H -u ggherardi -d DOMAIN
-subl "C:\Program Files (x86)\Cntlm\cntlm.ini"
-```
-
-Imposta i valori `PassLM/PassNT/PassNTLMv2`
+* Imposta i settaggi preliminari
 
 ````
 Username ggherardi
@@ -17,6 +11,16 @@ PassNTLMv2 XXX
 Proxy proxy.domain.it:8090
 Listen 8099
 ````
+
+Imposta l'autenticazione (da fare ogni volta che la pwd cambia)
+
+```
+"C:\Program Files (x86)\Cntlm\cntlm.exe" -H -u ggherardi -d DOMAIN
+subl "C:\Program Files (x86)\Cntlm\cntlm.ini"
+REM Imposta i valori PassLM, PassNT e PassNTLMv2
+sc stop cntlm
+sc start cntlm
+```
 
 * Per lanciare il servizio dalla console, con i log verbosi
 
