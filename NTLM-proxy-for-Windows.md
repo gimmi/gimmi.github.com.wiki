@@ -20,6 +20,7 @@ subl "C:\Program Files (x86)\Cntlm\cntlm.ini"
 REM Imposta i valori PassLM, PassNT e PassNTLMv2
 sc stop cntlm
 sc start cntlm
+curl -v -x localhost:8099 http://www.google.com
 ```
 
 * Per lanciare il servizio dalla console, con i log verbosi
