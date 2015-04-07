@@ -43,7 +43,13 @@ namespace ComInterop
 ### Registrare la DLL nel sistema
 
 ```
-C:\Windows\Microsoft.NET\Framework\v4.0.30319\RegAsm.exe /tlb /codebase ComInterop.dll
+C:\Windows\Microsoft.NET\Framework\v4.0.30319\RegAsm.exe /codebase ComInterop.dll
+```
+
+per deregistrare
+
+```
+C:\Windows\Microsoft.NET\Framework\v4.0.30319\RegAsm.exe /unregister ComInterop.dll
 ```
 
 Per vedere le chiavi di registry generate
@@ -52,11 +58,7 @@ Per vedere le chiavi di registry generate
 C:\Windows\Microsoft.NET\Framework\v4.0.30319\RegAsm.exe /regfile /codebase ComInterop.dll
 ```
 
-per deregistrare
-
-```
-C:\Windows\Microsoft.NET\Framework\v4.0.30319\RegAsm.exe /tlb /codebase /unregister ComInterop.dll
-```
+__Early bound/type library__: per poter vedere la DLL nelle references di VB6/VBA e' necessario generare e registrare la typelib. Per fare questo basta aggiungere l'opzione `/tlb` ai comandi sopra. Se il late bound e' sufficiente non serve la typelibrary.
 
 
 [LINK](http://stackoverflow.com/a/6049554/66629)
