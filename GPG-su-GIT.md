@@ -4,7 +4,7 @@ mkdir .gnupg
 gpg --gen-key
 ````
 
-* RSA
+* RSA (sign only)
 * key does not expire
 * Real name: FirstName LastName
 * Email address: firstname.lastname@gmail.com
