@@ -23,6 +23,8 @@ gpg --output firstname.lastname.pub.gpg --armor --export 6EE1350B
 gpg --output firstname.lastname.sec.gpg --armor --export-secret-keys 6EE1350B
 ````
 
+`6EE1350B` e' il codice che si legge nella lista delle chiavi
+
 #### Per importare la chiave
 
 ````
