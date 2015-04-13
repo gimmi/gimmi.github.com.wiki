@@ -32,19 +32,21 @@ gpg --import firstname.lastname.pub.gpg
 gpg --allow-secret-key-import --import firstname.lastname.sec.gpg
 ````
 
-#### Per firmare un tag
-
-`git tag --sign TagName -m "Your Message Here"`
-
-#### Per verificare un tag
-
-`git tag --verify TagName`
-
 #### Impostare la chiave utilizzata in GIT
 
 ```
 cd local-git-repo
 git config user.signingkey 6EE1350B
 ```
+
+#### Firmate tag GIT
+
+Creare il tag in questo modo: `git tag --sign TagName -m "Your Message Here"`
+
+Verificare un tag: `git tag --verify TagName`
+
+#### Firmare commits
+
+Vedi [QUI](http://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work)
 
 [LINK](http://irtfweb.ifa.hawaii.edu/~lockhart/gpg/gpg-cs.html)
