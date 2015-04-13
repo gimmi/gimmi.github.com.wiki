@@ -42,6 +42,9 @@ gpg --allow-secret-key-import --import firstname.lastname.sec.gpg
 
 #### Impostare la chiave utilizzata in GIT
 
-`git config --global user.signingkey 6EE1350B`
+```
+cd local-git-repo
+git config user.signingkey 6EE1350B
+```
 
 [LINK](http://irtfweb.ifa.hawaii.edu/~lockhart/gpg/gpg-cs.html)
