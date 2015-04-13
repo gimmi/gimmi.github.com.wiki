@@ -39,3 +39,6 @@ gpg --allow-secret-key-import --import firstname.lastname.sec.gpg
 #### Per verificare un tag
 
 `git tag --verify TagName`
+
+
+[LINK](http://irtfweb.ifa.hawaii.edu/~lockhart/gpg/gpg-cs.html)
