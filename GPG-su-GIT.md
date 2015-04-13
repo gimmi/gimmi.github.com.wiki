@@ -40,5 +40,8 @@ gpg --allow-secret-key-import --import firstname.lastname.sec.gpg
 
 `git tag --verify TagName`
 
+#### Impostare la chiave utilizzata in GIT
+
+`git config --global user.signingkey 6EE1350B`
 
 [LINK](http://irtfweb.ifa.hawaii.edu/~lockhart/gpg/gpg-cs.html)
