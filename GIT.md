@@ -1,3 +1,9 @@
+#### Cercare i commit che contengono un testo
+
+````
+git log -G"regex" --all --pretty=oneline
+````
+
 GPG su GIT
 ==========
 
