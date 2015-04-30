@@ -1,9 +1,23 @@
-#### Cercare i commit che contengono un testo
+#### Cercare testo nella storia
+
+tutti i commit con cambiamenti che matchano una regex
 
 ````
 git log -G"regex" --regexp-ignore-case --all --pretty=oneline
+````
+
+Cercare all'interno di un commit le righe che matchano una regex
+
+````
 git grep --ignore-case --line-number --context 2 -G "regex" 1f31016dfca22920d20fe944932d13d92bc2b93c
 ````
+
+Cercare i commit con commenti che matchano una regex
+
+```
+git log --grep="regex" --pretty=oneline --regexp-ignore-case
+```
+
 
 GPG su GIT
 ==========
