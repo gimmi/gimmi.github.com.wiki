@@ -1,3 +1,6 @@
+GPG su GIT
+==========
+
 ````
 cd ~
 mkdir .gnupg
