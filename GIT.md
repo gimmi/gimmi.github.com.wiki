@@ -1,7 +1,7 @@
 #### Cercare i commit che contengono un testo
 
 ````
-git log -G"regex" --all --pretty=oneline
+git log -G"regex" --regexp-ignore-case --all --pretty=oneline
 ````
 
 GPG su GIT
