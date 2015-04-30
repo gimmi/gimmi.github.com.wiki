@@ -2,6 +2,7 @@
 
 ````
 git log -G"regex" --regexp-ignore-case --all --pretty=oneline
+git grep --ignore-case --line-number --context 2 -G "regex" 1f31016dfca22920d20fe944932d13d92bc2b93c
 ````
 
 GPG su GIT
