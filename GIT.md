@@ -3,7 +3,7 @@
 tutti i commit con cambiamenti che matchano una regex
 
 ````
-git log -G"regex" --regexp-ignore-case --all --pretty=oneline
+git log -G "regex" --regexp-ignore-case --all --pretty=oneline
 ````
 
 Cercare all'interno di un commit le righe che matchano una regex
