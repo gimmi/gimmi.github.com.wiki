@@ -71,6 +71,8 @@ Creare il tag in questo modo: `git tag --sign TagName -m "Your Message Here"`
 
 Verificare un tag: `git tag --verify TagName`
 
+Visualizzare le info sulla firma del tag `git cat-file tag TagName`
+
 #### Firmare commits
 
 Vedi [QUI](http://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work)
