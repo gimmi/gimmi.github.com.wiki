@@ -56,6 +56,8 @@ gpg --import firstname.lastname.pub.gpg
 gpg --allow-secret-key-import --import firstname.lastname.sec.gpg
 ````
 
+Le chiavi vengono salvate in `C:\Users\<username>\AppData\Roaming\gnupg`
+
 #### Impostare la chiave utilizzata in GIT
 
 ```
