@@ -74,7 +74,7 @@ File => View TypeLib... => Point to a .tlb file
 Per creare gli oggetti COM da WSH e' necessario registrarli con il `RegAsm.exe` del `Framework64`:
 
 ```
-C:\Windows\Microsoft.NET\Framework64\v4.0.30319\RegAsm.exe /tlb /codebase ComInterop.dll
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\RegAsm.exe /codebase ComInterop.dll
 ```
 
 Crea il file `test.vbs`
