@@ -18,3 +18,9 @@ keytool -keystore "%JAVA_HOME%\jre\lib\security\cacerts" -storepass changeit -im
 ```
 
 [unable to find valid certification path to requested target](http://magicmonster.com/kb/prg/java/ssl/pkix_path_building_failed.html)
+
+### Eliminare un keystore alias
+
+```
+keytool -keystore "%JAVA_HOME%\jre\lib\security\cacerts" -storepass changeit -delete -alias mycert
+```
