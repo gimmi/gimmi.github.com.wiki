@@ -1,3 +1,11 @@
+#### Salvare la password in Windows
+
+```
+git config --global credential.helper wincred
+```
+
+[LINK](https://help.github.com/articles/caching-your-github-password-in-git/)
+
 #### Cercare testo nella storia
 
 tutti i commit con cambiamenti che matchano una regex
