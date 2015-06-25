@@ -1,5 +1,7 @@
 ### svn+ssh on Windows
 
+Esegui da Git Bash
+
 ```
 $ ssh-keygen -t rsa -f /c/Users/gimmi/.ssh/svn_id
 $ scp -p ~/.ssh/svn_id.pub ggherardi@svnsrv.com:~/
