@@ -17,6 +17,7 @@ Edit `~/.ssh/config`
 
 ```
 Host svnsrv.com
+	User ggherardi
 	IdentityFile ~/.ssh/svn_id
 ```
 
