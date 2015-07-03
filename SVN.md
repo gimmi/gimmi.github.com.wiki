@@ -1,4 +1,4 @@
-### svn+ssh on Windows
+### Commandline svn+ssh on Windows
 
 Esegui da Git Bash
 
@@ -31,6 +31,14 @@ Edit `C:\Documents and Settings\gimmi\Application Data\Subversion\config`
 
 ```
 ssh = C:/Program Files (x86)/Git/bin/ssh.exe
+```
+
+### TortoiseSVN svn+ssh
+
+TortoiseSVN -> Settings -> Network -> SSH Client
+
+```
+C:\Program Files\TortoiseSVN\bin\TortoisePlink.exe -l username -pw password
 ```
 
 * [Implement RSA Authentication Under SSH](http://betweengo.com/2006/02/22/howto-implement-rsa-authentication-under-ssh/)
