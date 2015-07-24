@@ -6,3 +6,55 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 ```
 
 [LINK](http://stackoverflow.com/a/16394882/66629)
+
+### Shortcuts
+
+Ctrl+3 Focus quick access
+
+##### Navigate IDE
+
+* `F12` Focus editor
+* `Ctrl+M` Maximize editor
+
+##### Navigate code
+
+* `Ctrl+Q` Goto las edit location
+* `Ctrl+[.,]` Goto next/prev error
+* `Ctrl+Shift+P` Goto matching brackets
+* `Ctrl+F` Search/replace in file
+* `Ctrl+J` Ctrl+Shift+J Incremental search
+* `Ctrl+K` Ctrl+Shift+K Find next/prev
+* `Ctrl+H` Search/replace everywhere
+* `Ctrl+O` Open current file outline
+* `F2` Open definition tooltip
+* `Ctrl+T` open type hierarchi tooltip
+* `F3` Goto declaration
+* `Ctrl+Shift+T` Search Type
+
+##### Edit
+
+* `Alt+/` Complete word
+* `Alt+Shift+[Up Down]` Expand selection
+* `Alt+[Up Down]` move selection up/down
+* `Shift+Ctrl+[XY]` Switch case
+* `Ctrl+Shift+O` Add required 'import' statements
+* `Ctrl+I` Indent selected code
+* `Ctrl+Shift+F` Reformat selected code/all file
+
+##### Refactoring
+
+* `Alt+Sh+R` Rename
+* `Alt+Sh+M` Extract method
+* `Alt+Sh+L` Extract variable
+* `Alt+Sh+I` Inline variable
+
+##### Run
+
+* `Ctrl+F11` Run
+* `F11` Debug
+* `F5` step into
+* `F6` Step over
+* `F7` Step out
+* `F8` Continue run
+
+
