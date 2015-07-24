@@ -9,7 +9,7 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 
 ### Shortcuts
 
-Ctrl+3 Focus quick access
+`Ctrl+3` Focus quick access
 
 ##### Navigate IDE
 
