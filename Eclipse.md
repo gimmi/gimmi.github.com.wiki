@@ -9,7 +9,8 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 
 ### Shortcuts
 
-`Ctrl+3` Focus quick access
+* `Ctrl+3` Focus quick access
+* <kbd>Ctrl</kbd>-<kbd>Shift</kbd>-<kbd>L</kbd>: brings up a List of shortcut keys
 
 ##### Navigate IDE
 
@@ -44,6 +45,7 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 * `Ctrl+I` Indent selected code
 * `Ctrl+Shift+F` Reformat selected code/all file
 * `Ctrl+Shift+M` Add import statement
+* <kbd>Ctrl</kbd>-<kbd>Alt</kbd>-<kbd>Down</kbd>: copies current line or selected lines to below
 
 ##### Refactoring
 
