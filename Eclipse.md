@@ -42,6 +42,7 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 * `Ctrl+Shift+O` Add required 'import' statements
 * `Ctrl+I` Indent selected code
 * `Ctrl+Shift+F` Reformat selected code/all file
+* `Ctrl+Shift+M` Add import statement
 
 ##### Refactoring
 
@@ -62,4 +63,3 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 ##### Debug
 
 * `Ctrl+Shift+B` Toggle breakpoint
-
