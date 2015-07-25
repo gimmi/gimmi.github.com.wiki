@@ -18,6 +18,7 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 
 ##### Navigate code
 
+* `Alt+[Left Right]` Navigate cursor position
 * `Ctrl+Q` Goto las edit location
 * `Ctrl+[.,]` Goto next/prev error
 * `Ctrl+Shift+P` Goto matching brackets
@@ -29,7 +30,8 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 * `F2` Open definition tooltip
 * `Ctrl+T` open type hierarchi tooltip
 * `F3` Goto declaration
-* `Ctrl+Shift+T` Search Type
+* `Ctrl+Shift+T` Open type
+* `Ctrl+Shift+R` Open file
 
 ##### Edit
 
@@ -60,5 +62,4 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 ##### Debug
 
 * `Ctrl+Shift+B` Toggle breakpoint
-
 
