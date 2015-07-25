@@ -57,4 +57,8 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 * `F7` Step out
 * `F8` Continue run
 
+##### Debug
+
+* `Ctrl+Shift+B` Toggle breakpoint
+
 
