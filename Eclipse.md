@@ -22,6 +22,7 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 * `Ctrl+Q` Goto las edit location
 * `Ctrl+[.,]` Goto next/prev error
 * `Ctrl+Shift+P` Goto matching brackets
+* `Ctrl+Sh+G` Find usages
 * `Ctrl+F` Search/replace in file
 * `Ctrl+J` Ctrl+Shift+J Incremental search
 * `Ctrl+K` Ctrl+Shift+K Find next/prev
