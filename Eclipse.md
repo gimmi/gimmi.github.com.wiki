@@ -39,7 +39,7 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 * `Alt+Shift+[Up Down]` Expand selection
 * `Alt+[Up Down]` move selection up/down
 * `Shift+Ctrl+[XY]` Switch case
-* `Ctrl+Shift+O` Add required 'import' statements
+* `Ctrl+Shift+O` Organize 'import'
 * `Ctrl+I` Indent selected code
 * `Ctrl+Shift+F` Reformat selected code/all file
 * `Ctrl+Shift+M` Add import statement
