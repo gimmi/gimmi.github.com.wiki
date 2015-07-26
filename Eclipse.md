@@ -54,6 +54,7 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 * `Alt+Sh+L` Extract variable
 * `Alt+Sh+I` Inline variable
 * <kbd>Alt</kbd>-<kbd>Shift</kbd>-<kbd>Z</kbd> surround with
+* <kbd>Alt</kbd>-<kbd>Shift</kbd>-<kbd>C</kbd> change method signature
 
 ##### Run
 
