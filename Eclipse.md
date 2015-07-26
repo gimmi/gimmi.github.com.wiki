@@ -53,6 +53,7 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 * `Alt+Sh+M` Extract method
 * `Alt+Sh+L` Extract variable
 * `Alt+Sh+I` Inline variable
+* <kbd>Alt</kbd>-<kbd>Shift</kbd>-<kbd>Z</kbd> surround with
 
 ##### Run
 
