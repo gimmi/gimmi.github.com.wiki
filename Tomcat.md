@@ -4,6 +4,23 @@
 %TOMCAT_HOME%\bin\startup.bat
 ```
 
+### Self signed HTTPS
+
+```
+$JAVA_HOME/bin/keytool -genkey -alias tomcatssl -keyalg RSA -storepass secret -keystore $CATALINA_HOME/conf/tomcatssl.jks
+nano $CATALINA_HOME/conf/server.xml
+	<!-- <Connector port="80" URIEncoding="UTF-8" redirectPort="443" /> -->
+	<Connector port="443" 
+	           URIEncoding="UTF-8"
+	           SSLEnabled="true"
+	           scheme="https"
+	           secure="true"
+	           clientAuth="false"
+	           sslProtocol="TLS"
+	           keystoreFile="$CATALINA_HOME/conf/tomcatssl.jks"
+	           keystorePass="secret" />
+```
+
 ### Impostare il logging JULI (java.util.logging)
 
 * edit `%TOMCAT_HOME%\conf\logging.properties`
