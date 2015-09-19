@@ -4,6 +4,21 @@
 %TOMCAT_HOME%\bin\startup.bat
 ```
 
+### Attivare la management UI
+
+Edit `%TOMCAT_HOME%\conf\tomcat-users.xml`
+
+```
+<?xml version='1.0' encoding='utf-8'?>
+<tomcat-users>
+  <role rolename="manager-gui" />
+  <role rolename="manager-script" />
+  <role rolename="manager-jmx" />
+  <role rolename="manager-status" />
+  <user username="admin" password="admin" roles="manager-gui, manager-script, manager-jmx, manager-status" />
+</tomcat-users>
+```
+
 ### Self signed HTTPS
 
 ```
