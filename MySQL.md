@@ -1,6 +1,15 @@
 ### Installazione manuale in Windows
 
 * Scarica `mysql-5.6.26-winx64.zip` da http://dev.mysql.com/
+* Crea il file `mysql.cmd`
+
+```
+SET MYSQL_HOME=C:\Users\gimmi\Tools\mysql
+copy "%MYSQL_HOME%\my-default.ini" "%MYSQL_HOME%\my.ini"
+"%MYSQL_HOME%\bin\mysqld" --defaults-file=%MYSQL_HOME%\my.ini --bind-address=127.0.0.1 --console
+```
+
+### Installazione di MySQL Workbench
 * scarica `mysql-workbench-community-6.3.4-winx64-noinstall.zip`
   * Verificare l'installazione dei prerequisiti nel file `_README_FOR_ZIP_PACKAGE.txt`
 
