@@ -19,3 +19,7 @@ start "MySQL Server" %MYSQL_HOME%\bin\mysqld --defaults-file=%MYSQL_HOME%\my.ini
   * Verificare l'installazione dei prerequisiti nel file `_README_FOR_ZIP_PACKAGE.txt`
 
 [LINK](http://mysqlbugs.blogspot.it/2014/08/basic-windows-mysql-installation.html)
+
+### Case senitivity per gli identificatori
+
+[LINK](http://dev.mysql.com/doc/refman/5.0/en/identifier-case-sensitivity.html)
