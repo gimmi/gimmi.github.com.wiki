@@ -11,3 +11,10 @@
 ```
 
 [LINK](http://maven.apache.org/plugins/maven-compiler-plugin/compile-mojo.html)
+
+### Dipendenze di una libreria
+
+```
+mvn dependency:get -Dartifact=groupId:artifactId:version:pom -Dtransitive=false -Ddest=pom.xml
+mvn dependency:tree
+```
