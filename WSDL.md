@@ -7,7 +7,7 @@
   * `wsdl:binding` <- quello col nome del `wsdl:port`
     * `wsdl:operation` <- quello col nome metodo che si intende chiamare
       * `soap:operation/@soapAction` <- SOAPAction da impostare
-  * `wsdl:portType` <- quello col nome del `wsdl:port`
+  * `wsdl:portType` <- quello col nome del `wsdl:binding/@type`
     * `wsdl:operation` <- quello col nome metodo che si intende chiamare
       * `wsdl:input`
       * `wsdl:output`
