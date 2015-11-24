@@ -6,6 +6,18 @@ Cancellare branch locali e remoti
 git push origin --delete mybranch
 ```
 
+revert di un commit
+
+```
+git revert dd61ab32
+```
+
+Padre comune di 2 branch
+
+```
+git merge-base A B
+```
+
 #### Salvare la password in Windows
 
 ```
