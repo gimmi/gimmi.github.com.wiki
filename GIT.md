@@ -1,3 +1,11 @@
+#### Comandi utili
+
+Cancellare branch locali e remoti
+
+```
+git push origin --delete mybranch
+```
+
 #### Salvare la password in Windows
 
 ```
