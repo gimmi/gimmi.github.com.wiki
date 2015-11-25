@@ -11,3 +11,9 @@ rs.next();
 System.out.println(rs.getDate(1));
 con.close();
 ```
+
+### Analizza le dipendenze statiche in .class e .jar
+
+```
+jdeps -R -cp "my\jar\dir\*;my\other\jar\dir\*" my\classes\dir
+```
