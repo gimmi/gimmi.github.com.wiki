@@ -1,3 +1,5 @@
+Installato insieme a GIT `C:\Program Files\Git\usr\bin\gpg.exe`
+
 ````
 cd ~
 mkdir .gnupg
