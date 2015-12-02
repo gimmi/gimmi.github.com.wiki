@@ -31,12 +31,6 @@ Real name: Gian Marco Gherardi
 Email address: gianmarco.gherardi@gmail.com
 Comment:
 ````
-
-* RSA (sign only)
-* key does not expire
-* Real name: FirstName LastName
-* Email address: firstname.lastname@gmail.com
-
 #### Per ottenere l'ID, e' una roba tipo '6EE1350B'
 
 ````
