@@ -54,8 +54,12 @@ gpg --import firstname.lastname.pub.gpg
 gpg --allow-secret-key-import --import firstname.lastname.sec.gpg
 ````
 
-Le chiavi vengono salvate in `C:\Users\<username>\AppData\Roaming\gnupg` oppure `C:\Users\<username>\.gnupg`
+Le chiavi vengono salvate in `%HOME%\.gnupg`
 
 #### Pubblicare una chiave pubblica
 
-https://sks-keyservers.net/
+Le chiavi vengono pubblicate di default su hkp://keys.gnupg.net (configurato in `%HOME%\.gnupg\gpg.conf`)
+
+```
+gpg --send-key 6EE1350B
+```
