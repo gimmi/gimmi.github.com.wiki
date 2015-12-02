@@ -58,8 +58,14 @@ Le chiavi vengono salvate in `%HOME%\.gnupg`
 
 #### Pubblicare una chiave pubblica
 
-Le chiavi vengono pubblicate di default su hkp://keys.gnupg.net (configurato in `%HOME%\.gnupg\gpg.conf`)
+Le chiavi vengono pubblicate di default su hkp://keys.gnupg.net (configurato in `%HOME%\.gnupg\gpg.conf`). Questi comandi richiedono che `C:\Program Files\Git\usr\bin` sia nel PATH
 
 ```
 gpg --send-key 6EE1350B
+```
+
+Per verificare la pubblicazione (funziona solo da GIT Bash)
+
+```
+gpg --search-keys firstname.lastname@gmail.com
 ```
