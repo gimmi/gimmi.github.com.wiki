@@ -11,7 +11,7 @@ Verra creata la dir `C:\Users\<username>\.gnupg`
 #### Generazione di una chiave
 
 ````
-C:\Users\gimmi>gpg --gen-key
+C:\>gpg --gen-key
 Please select what kind of key you want:
    (1) RSA and RSA (default)
    (2) DSA and Elgamal
