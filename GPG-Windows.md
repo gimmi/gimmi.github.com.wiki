@@ -27,8 +27,8 @@ Please specify how long the key should be valid.
       <n>m = key expires in n months
       <n>y = key expires in n years
 Key is valid for? (0) 1y
-Real name: Gian Marco Gherardi
-Email address: gianmarco.gherardi@gmail.com
+Real name: Firstname Lastname
+Email address: firstname.lastname@gmail.com
 Comment:
 ````
 #### Per ottenere l'ID, e' una roba tipo '6EE1350B'
