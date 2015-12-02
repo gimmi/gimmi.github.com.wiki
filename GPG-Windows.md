@@ -11,9 +11,25 @@ Verra creata la dir `C:\Users\<username>\.gnupg`
 #### Generazione di una chiave
 
 ````
-cd ~
-mkdir .gnupg
-gpg --gen-key
+C:\Users\gimmi>gpg --gen-key
+Please select what kind of key you want:
+   (1) RSA and RSA (default)
+   (2) DSA and Elgamal
+   (3) DSA (sign only)
+   (4) RSA (sign only)
+Your selection? 1
+RSA keys may be between 1024 and 4096 bits long.
+What keysize do you want? (2048) 4096
+Please specify how long the key should be valid.
+         0 = key does not expire
+      <n>  = key expires in n days
+      <n>w = key expires in n weeks
+      <n>m = key expires in n months
+      <n>y = key expires in n years
+Key is valid for? (0) 1y
+Real name: Gian Marco Gherardi
+Email address: gianmarco.gherardi@gmail.com
+Comment:
 ````
 
 * RSA (sign only)
