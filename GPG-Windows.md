@@ -1,4 +1,14 @@
-Installato insieme a GIT `C:\Program Files\Git\usr\bin\gpg.exe`
+#### Installazione
+
+```
+doskey gpg="%ProgramFiles%\Git\usr\bin\gpg" $*
+SET HOME=%USERPROFILE%
+gpg
+```
+
+Verra creata la dir `C:\Users\<username>\.gnupg`
+
+#### Generazione di una chiave
 
 ````
 cd ~
