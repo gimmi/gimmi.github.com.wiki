@@ -18,3 +18,7 @@
 mvn dependency:get -Dartifact=groupId:artifactId:version:pom -Dtransitive=false -Ddest=pom.xml
 mvn dependency:tree
 ```
+
+### Pubblicare su maven central
+
+[LINK](http://central.sonatype.org/pages/apache-maven.html)
