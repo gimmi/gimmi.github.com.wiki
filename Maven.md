@@ -21,4 +21,5 @@ mvn dependency:tree
 
 ### Pubblicare su maven central
 
+[OSSRH Guide](http://central.sonatype.org/pages/ossrh-guide.html)
 [LINK](http://central.sonatype.org/pages/apache-maven.html)
