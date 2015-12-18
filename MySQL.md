@@ -23,3 +23,34 @@ start "MySQL Server" %MYSQL_HOME%\bin\mysqld --defaults-file=%MYSQL_HOME%\my.ini
 ### Case senitivity per gli identificatori
 
 [LINK](http://dev.mysql.com/doc/refman/5.0/en/identifier-case-sensitivity.html)
+
+### Estrarre dipendenze dalle tabelle
+
+```sql
+drop table if exists DEPS;
+
+create table DEPS(
+	name varchar(300), 
+    DEP_PATH varchar(1000), 
+    LVL int
+);
+
+insert into DEPS(name, DEP_PATH, LVL)
+values('ROOT_TABLE', '', 0);
+
+-- Da eseguire piu volte
+insert into DEPS(name, LVL, DEP_PATH)
+select
+  kcu.TABLE_NAME,
+  d.LVL + 1,
+  CONCAT(' -> ', kcu.TABLE_NAME, '.', kcu.COLUMN_NAME, ' -> ', kcu.REFERENCED_TABLE_NAME, '.', kcu.REFERENCED_COLUMN_NAME, d.DEP_PATH)
+from INFORMATION_SCHEMA.KEY_COLUMN_USAGE kcu
+-- inner join INFORMATION_SCHEMA.tables t on(kcu.table_schema = t.table_schema and kcu.table_name = t.table_name and t.table_rows > 0)
+inner join DEPS d on(kcu.referenced_table_name = d.name)
+where 1=1
+and kcu.table_schema = 'my_db'
+and kcu.table_name not in(select name from DEPS)
+;
+
+select distinct * from DEPS order by lvl;
+```
