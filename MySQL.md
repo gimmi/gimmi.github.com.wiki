@@ -5,7 +5,12 @@
 
 ```
 copy "%MYSQL_HOME%\my-default.ini" "%MYSQL_HOME%\my.ini"
-"%MYSQL_HOME%\bin\mysqld" --initialize
+```
+
+* Inizializza i dati e crea l'utente `root` con password vuota
+
+```
+"%MYSQL_HOME%\bin\mysqld" --initialize-insecure
 ```
 
 * Crea il file `mysql.cmd`
