@@ -11,8 +11,8 @@ copy "%MYSQL_HOME%\my-default.ini" "%MYSQL_HOME%\my.ini"
 * Crea il file `mysql.cmd`
 
 ```
-SET MYSQL_HOME=C:\Users\gimmi\Tools\mysql
-start "MySQL Server" %MYSQL_HOME%\bin\mysqld --defaults-file=%MYSQL_HOME%\my.ini --bind-address=127.0.0.1 --console --log_syslog=0
+SET MYSQL_HOME=C:\Users\gimmi\Tools\mysql-5.7
+start "MySQL Server" %MYSQL_HOME%\bin\mysqld --defaults-file=%MYSQL_HOME%\my.ini --bind-address=127.0.0.1 --console --log_syslog=0 --explicit_defaults_for_timestamp
 ```
 
 ### Installazione di MySQL Workbench
