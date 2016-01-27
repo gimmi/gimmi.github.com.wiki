@@ -20,6 +20,14 @@ pure-pw userdel testuser -m
 service pure-ftpd restart
 ```
 
+### Abilitazione SSL di test
+
+```
+apt-get -y install ssl-cert
+cat /etc/ssl/private/ssl-cert-snakeoil.key > /etc/ssl/private/pure-ftpd.pem
+cat /etc/ssl/certs/ssl-cert-snakeoil.pem >> /etc/ssl/private/pure-ftpd.pem
+```
+
 ### Esecuzione da riga di comando (per test)
 
 ```
