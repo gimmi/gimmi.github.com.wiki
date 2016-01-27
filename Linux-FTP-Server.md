@@ -6,10 +6,18 @@ apt-get -y install pure-ftpd
 adduser --system --group ftp
 mkdir /home/ftp/testuser
 chown -R ftp:ftp /home/ftp/testuser
+echo 'yes' > /etc/pure-ftpd/conf/NoAnonymous
+echo 'yes' > /etc/pure-ftpd/conf/NoTruncate
+echo '/etc/pure-ftpd/pureftpd.pdb' > /etc/pure-ftpd/conf/PureDB
+rm /etc/pure-ftpd/auth/*
+ln -sr /etc/pure-ftpd/conf/PureDB /etc/pure-ftpd/auth/50pure
+
 pure-pw useradd testuser -u ftp -g ftp -d /home/ftp/testuser -m
 pure-pw list
 pure-pw show testuser
 pure-pw userdel testuser -m
+
+service pure-ftpd restart
 ```
 
 ### Esecuzione da riga di comando (per test)
