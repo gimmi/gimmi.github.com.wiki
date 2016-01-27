@@ -5,7 +5,7 @@ apt-get update
 apt-get -y install pure-ftpd
 adduser --system --group ftp
 mkdir /home/ftp/testuser
-chown ftp:ftp /home/ftp/testuser
+chown -R ftp:ftp /home/ftp/testuser
 pure-pw useradd testuser -u ftp -g ftp -d /home/ftp/testuser -m
 pure-pw list
 pure-pw show testuser
