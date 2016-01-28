@@ -28,6 +28,12 @@ cat /etc/ssl/private/ssl-cert-snakeoil.key > /etc/ssl/private/pure-ftpd.pem
 cat /etc/ssl/certs/ssl-cert-snakeoil.pem >> /etc/ssl/private/pure-ftpd.pem
 ```
 
+### Visualizzazione log di accesso
+
+```
+more /var/log/messages | grep pure-ftpd
+```
+
 ### Esecuzione da riga di comando (per test)
 
 ```
