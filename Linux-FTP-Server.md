@@ -8,6 +8,9 @@ mkdir /home/ftp/testuser
 chown -R ftp:ftp /home/ftp/testuser
 echo 'yes' > /etc/pure-ftpd/conf/NoAnonymous
 echo 'yes' > /etc/pure-ftpd/conf/NoTruncate
+rm /etc/pure-ftpd/conf/MinUID
+rm /etc/pure-ftpd/conf/PAMAuthentication
+rm /etc/pure-ftpd/conf/UnixAuthentication
 echo '/etc/pure-ftpd/pureftpd.pdb' > /etc/pure-ftpd/conf/PureDB
 rm /etc/pure-ftpd/auth/*
 ln -sr /etc/pure-ftpd/conf/PureDB /etc/pure-ftpd/auth/50pure
