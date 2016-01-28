@@ -29,6 +29,8 @@ service pure-ftpd restart
 apt-get -y install ssl-cert
 cat /etc/ssl/private/ssl-cert-snakeoil.key > /etc/ssl/private/pure-ftpd.pem
 cat /etc/ssl/certs/ssl-cert-snakeoil.pem >> /etc/ssl/private/pure-ftpd.pem
+echo '2' > /etc/pure-ftpd/conf/TLS
+service pure-ftpd restart
 ```
 
 ### Visualizzazione log di accesso
@@ -49,6 +51,7 @@ more /var/log/messages | grep pure-ftpd
 * [Pure-FTPd on Ubuntu](http://wiki.ggis.biz/index.php/Pure-FTPd_on_Ubuntu)
 * [pure-ftpd-wrapper](http://manpages.ubuntu.com/manpages/wily/man8/pure-ftpd-wrapper.8.html)
 * [Use temporary filename during upload in PureFTP](http://serverfault.com/a/608396)
+* [Test your FTP server. Quick and easy](https://ftptest.net/)
 
 ### Insallation from sources (WIP)
 
