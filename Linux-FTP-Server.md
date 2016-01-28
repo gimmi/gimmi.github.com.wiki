@@ -63,6 +63,18 @@ cd /tmp/pure-ftpd-1.0.42
 ./configure --help
 ./configure --with-altlog --with-tls --with-ftpwho --with-puredb --with-quotas --with-virtualchroot --with-rfc2640
 make install-strip
+```
 
-/usr/local/sbin/pure-ftpd --notruncate --noanonymous --login puredb:/etc/pureftpd.pdb --tls 2
+`/etc/systemd/system/pure-ftpd.service`
+
+```
+[Unit]
+Description=Pure-FTPd
+
+[Service]
+Type=simple
+ExecStart=/usr/local/sbin/pure-ftpd --tls 2 --notruncate --noanonymous --login puredb:/etc/pureftpd.pdb
+
+[Install]
+WantedBy=multi-user.target
 ```
