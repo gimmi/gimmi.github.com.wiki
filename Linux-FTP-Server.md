@@ -5,7 +5,7 @@ apt-get update
 apt-get -y install pure-ftpd
 adduser --system --group ftp
 mkdir /home/ftp/testuser
-chown -R ftp:ftp /home/ftp/testuser
+chown -R ftp:ftp /home/ftp
 rm /etc/pure-ftpd/conf/MinUID
 rm /etc/pure-ftpd/conf/PAMAuthentication
 rm /etc/pure-ftpd/conf/UnixAuthentication
