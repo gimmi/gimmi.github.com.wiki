@@ -60,7 +60,8 @@ wget https://download.pureftpd.org/pub/pure-ftpd/releases/pure-ftpd-1.0.42.tar.g
 tar zxvf /tmp/pure-ftpd-1.0.42.tar.gz -C /tmp
 apt-get -y install build-essential libssl-dev
 cd /tmp/pure-ftpd-1.0.42
-./configure --with-altlog --with-tls --with-ftpwho --with-puredb --with-virtualchroot --with-rfc2640
+./configure --help
+./configure --with-altlog --with-tls --with-ftpwho --with-puredb --with-quotas --with-virtualchroot --with-rfc2640
 make install-strip
 
 /usr/local/sbin/pure-ftpd --notruncate --noanonymous --login puredb:/etc/pureftpd.pdb --tls 2
