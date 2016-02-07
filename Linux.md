@@ -16,3 +16,8 @@ systemctl enable activemq.service
 systemctl start activemq.service
 journalctl
 ```
+
+### Disgnosi di rete
+
+* Visualizzare le connessioni ative: `netstat -natp`
+* Visualizzare i processi bindati alle porte IP: `netstat -tulpn`
