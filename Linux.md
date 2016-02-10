@@ -21,3 +21,9 @@ journalctl
 
 * Visualizzare le connessioni ative: `netstat -natp`
 * Visualizzare i processi bindati alle porte IP: `netstat -tulpn`
+
+### Tail di file multipli
+
+```
+tail -F -q /path/to/file1.log /path/to/file2.log
+```
