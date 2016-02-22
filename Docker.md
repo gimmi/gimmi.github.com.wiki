@@ -24,3 +24,7 @@ docker run debian:8 /bin/echo 'Hello world!'
 ```
 docker-machine rm default
 ```
+
+* Links
+  * [Docker for Windows not working](http://stackoverflow.com/a/32059408)
+  * [Hello world in a container](https://docs.docker.com/engine/userguide/containers/dockerizing/)
