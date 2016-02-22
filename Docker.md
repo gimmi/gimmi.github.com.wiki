@@ -16,7 +16,7 @@ docker-machine ls
 * Verifica il funzionamento di Docker lanciando `hello-world`
 
 ```
-docker run hello-world
+docker run debian:8 /bin/echo 'Hello world!'
 ```
 
 * Spegni e rimuovi la VM
