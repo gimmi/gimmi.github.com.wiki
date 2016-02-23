@@ -10,7 +10,7 @@ docker-machine ls
 * Inizializza la shell corrente in modo che il comando `docker` utilizzi la VM appena creata
 
 ```
-"C:\Program Files\Docker Toolbox\docker-machine" env default
+docker-machine env default
 ```
 
 * Verifica il funzionamento di Docker lanciando `hello-world`
