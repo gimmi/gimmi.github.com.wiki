@@ -94,3 +94,5 @@ org.apache.catalina.startup.Bootstrap start
 [Install]
 WantedBy=multi-user.target
 ```
+
+[LINK](http://homepage.ntlworld.com/jonathan.deboynepollard/FGA/systemd-house-of-horror/tomcat.html)
