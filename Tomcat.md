@@ -70,3 +70,27 @@ log.info("SLF4J info => JUL INFO");
 log.warn("SLF4J warn => JUL WARNING");
 log.error("SLF4J error => JUL SEVERE");
 ```
+
+### Installazione in Linux con systemd (debian 7+)
+
+```
+[Unit]
+Description=Apache Tomcat
+
+[Service]
+Type=simple
+User=tomcat
+ExecStart=/opt/jdk/bin/java \
+-Djava.util.logging.config.file=/opt/tomcat/conf/logging.properties \
+-Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager \
+-Djava.endorsed.dirs=/opt/tomcat/endorsed \
+-Djava.io.tmpdir=/opt/tomcat/temp \
+-Djava.security.egd=file:/dev/urandom \
+-Dcatalina.base=/opt/tomcat \
+-Dcatalina.home=/opt/tomcat \
+-classpath /opt/tomcat/bin/bootstrap.jar:/opt/tomcat/bin/tomcat-juli.jar \
+org.apache.catalina.startup.Bootstrap start
+
+[Install]
+WantedBy=multi-user.target
+```
