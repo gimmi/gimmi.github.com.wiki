@@ -45,6 +45,7 @@ killall deluged
 
 deluged # Start deluge in the background, running with the current user
 deluge-console
+config --set max_upload_speed 10
 help
 ```
 
