@@ -1,3 +1,8 @@
+### Installazione Raspbian Lite
+
+* [Differences between Raspbian Jessie and Raspbian Jessie Lite](http://raspberrypi.stackexchange.com/questions/39932)
+* [installing operating system images using windows](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
+
 ### Prima connesione
 
 La scheda di rete e' impostata per utilizzare il DHCP, connettersi via SSH con PuTTY. Per identificare l'indirizzo assegnato dalla interfaccia di amministrazione del router: 192.168.1.1 => Status => Local Network => DHCP Client Table => raspberrypi
