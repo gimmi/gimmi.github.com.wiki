@@ -39,6 +39,10 @@ sudo reboot
 ### Installazione BitTorrent client
 
 ```
+sudo mkdir /var/downloads
+sudo chown -R root:users /var/downloads
+sudo chmod 775 /var/downloads
+
 sudo apt-get install deluged deluge-console
 deluged # Will create config files in ~/.config/deluge/
 killall deluged
@@ -46,6 +50,8 @@ killall deluged
 deluged # Start deluge in the background, running with the current user
 deluge-console
 config --set max_upload_speed 10
+config --set torrentfiles_location /var/downloads
+config --set move_completed_path /var/downloads
 help
 ```
 
@@ -59,9 +65,9 @@ help
 ```
 sudo apt-get -y install minidlna
 sudo nano /etc/minidlna.conf
-
-TODO
-
+    media_dir=/var/downloads
+    friendly_name=RaspberryPI
+sudo service minidlna force-reload
 ```
 
 ### Assegnazione IP statico
