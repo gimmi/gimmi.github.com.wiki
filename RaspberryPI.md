@@ -25,12 +25,6 @@ Eseguire i seguenti settaggi:
 
 Riavvia con `sudo reboot`
 
-### Impostazione timezone
-
-```
-sudo dpkg-reconfigure tzdata
-```
-
 ### Aggiornamento OS/FW
 
 ```
