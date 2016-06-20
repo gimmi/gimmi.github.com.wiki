@@ -19,7 +19,9 @@ Eseguire i seguenti settaggi:
 * Change User Password
 * Change locale to en_US.UTF8
 * Change timezone to Europe/Rome
+* Change Wi-fi Country to IT
 * Advanced Options -> Memory Split -> 16
+  * It is how much of your RAM is available for running program's and how much is used by the GPU (Graphics Processor Unit).
 
 Riavvia con `sudo reboot`
 
