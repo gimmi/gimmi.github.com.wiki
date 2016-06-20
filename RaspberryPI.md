@@ -54,6 +54,16 @@ help
 * [Deluge ThinClient](http://dev.deluge-torrent.org/wiki/UserGuide/ThinClient)
 * [Deluge Console Documentation](https://whatbox.ca/wiki/Deluge_Console_Documentation)
 
+### Server DLNA
+
+```
+sudo apt-get -y install minidlna
+sudo nano /etc/minidlna.conf
+
+TODO
+
+```
+
 ### Assegnazione IP statico
 
 Sostituisci
