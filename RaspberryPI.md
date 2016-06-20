@@ -48,10 +48,10 @@ deluge-console
 help
 ```
 
-[is there bittorrent software that runs in a terminal](http://askubuntu.com/questions/65387)
-[how to turn a raspberry pi into an always on bittorrent box](http://www.howtogeek.com/142044)
-[Deluge ThinClient](http://dev.deluge-torrent.org/wiki/UserGuide/ThinClient)
-[Deluge Console Documentation](https://whatbox.ca/wiki/Deluge_Console_Documentation)
+* [is there bittorrent software that runs in a terminal](http://askubuntu.com/questions/65387)
+* [how to turn a raspberry pi into an always on bittorrent box](http://www.howtogeek.com/142044)
+* [Deluge ThinClient](http://dev.deluge-torrent.org/wiki/UserGuide/ThinClient)
+* [Deluge Console Documentation](https://whatbox.ca/wiki/Deluge_Console_Documentation)
 
 ### Assegnazione IP statico
 
