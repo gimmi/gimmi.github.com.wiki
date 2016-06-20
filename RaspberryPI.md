@@ -5,7 +5,7 @@
 
 ### Prima connesione
 
-La scheda di rete e' impostata per utilizzare il DHCP, connettersi via SSH con PuTTY. Per identificare l'indirizzo assegnato dalla interfaccia di amministrazione del router: 192.168.1.1 => Status => Local Network => DHCP Client Table => raspberrypi
+La scheda di rete e' impostata per utilizzare il DHCP, connettersi via SSH con PuTTY. Per identificare l'indirizzo assegnato cercare nella interfaccia di amministrazione del router `raspberrypi`
 
 * Username: pi
 * Password: raspberry
@@ -31,11 +31,27 @@ Riavvia con `sudo reboot`
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get dist-upgrade
-sudo rpi-update
 sudo reboot
 ```
 
 [LINK](http://www.raspberrypi.org/documentation/raspbian/updating.md)
+
+### Installazione BitTorrent client
+
+```
+sudo apt-get install deluged deluge-console
+deluged # Will create config files in ~/.config/deluge/
+killall deluged
+
+deluged # Start deluge in the background, running with the current user
+deluge-console
+help
+```
+
+[is there bittorrent software that runs in a terminal](http://askubuntu.com/questions/65387)
+[how to turn a raspberry pi into an always on bittorrent box](http://www.howtogeek.com/142044)
+[Deluge ThinClient](http://dev.deluge-torrent.org/wiki/UserGuide/ThinClient)
+[Deluge Console Documentation](https://whatbox.ca/wiki/Deluge_Console_Documentation)
 
 ### Assegnazione IP statico
 
