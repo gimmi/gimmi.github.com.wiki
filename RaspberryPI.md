@@ -43,22 +43,15 @@ sudo mkdir /var/downloads
 sudo chown -R root:users /var/downloads
 sudo chmod 775 /var/downloads
 
-sudo apt-get install deluged deluge-console
-deluged # Will create config files in ~/.config/deluge/
-killall deluged
-
-deluged # Start deluge in the background, running with the current user
-deluge-console
-config --set max_upload_speed 10
-config --set torrentfiles_location /var/downloads
-config --set move_completed_path /var/downloads
-help
+sudo apt-get -y install transmission-daemon
+sudo nano /etc/transmission-daemon/settings.json
+    "rpc-password": "secret",
+    "rpc-whitelist-enabled": false,
+    "speed-limit-up": 10,
+    "speed-limit-up-enabled": true,
+sudo service transmission-daemon reload
+sudo service transmission-daemon restart
 ```
-
-* [is there bittorrent software that runs in a terminal](http://askubuntu.com/questions/65387)
-* [how to turn a raspberry pi into an always on bittorrent box](http://www.howtogeek.com/142044)
-* [Deluge ThinClient](http://dev.deluge-torrent.org/wiki/UserGuide/ThinClient)
-* [Deluge Console Documentation](https://whatbox.ca/wiki/Deluge_Console_Documentation)
 
 ### Server DLNA
 
