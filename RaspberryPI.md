@@ -49,9 +49,12 @@ sudo nano /etc/transmission-daemon/settings.json
     "rpc-whitelist-enabled": false,
     "speed-limit-up": 10,
     "speed-limit-up-enabled": true,
+    "umask": 0,
 sudo service transmission-daemon reload
 sudo service transmission-daemon restart
 ```
+
+Web interface: http://192.168.178.26:9091
 
 ### Server DLNA
 
