@@ -61,7 +61,7 @@ Web interface: http://192.168.178.26:9091
 ```
 sudo apt-get -y install minidlna
 sudo nano /etc/minidlna.conf
-    media_dir=/var/downloads
+    media_dir=/var/lib/transmission-daemon/downloads
     friendly_name=RaspberryPI
 sudo service minidlna force-reload
 ```
