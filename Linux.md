@@ -38,5 +38,6 @@ sudo usermod --append --groups debian-transmission pi # add group 'debian-transm
 ### Spegnere la macchina
 
 ```
-sudo shutdown -r now
+sudo shutdown -h now # spegne
+sudo reboot # riavvia
 ```
