@@ -41,3 +41,11 @@ sudo usermod --append --groups debian-transmission pi # add group 'debian-transm
 sudo shutdown -h now # spegne
 sudo reboot # riavvia
 ```
+
+### SystemD
+
+```
+systemctl # Visualizza l'elenco dei servizi
+systemctl daemon-reload # ricarica i servizi, da usare dopo la modifica dei file .service
+systemctl status service.status # Visualizza lo stato del servizio
+```
