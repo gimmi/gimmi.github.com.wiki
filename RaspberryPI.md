@@ -10,6 +10,17 @@ La scheda di rete e' impostata per utilizzare il DHCP, connettersi via SSH con P
 * Username: pi
 * Password: raspberry
 
+Cambiare password all'utente `pi` e abilitare il login come `root`
+
+```
+passwd # assegna una nuova password all'ultente 'pi'
+sudo passwd root # Imposta una password per 'root'
+sudo nano /etc/ssh/sshd_config
+    PermitRootLogin yes
+sudo reboot
+# esegui il login come 'root'
+```
+
 ```
 sudo raspi-config
 ```
