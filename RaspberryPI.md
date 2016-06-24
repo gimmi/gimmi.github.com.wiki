@@ -50,18 +50,19 @@ sudo reboot
 ### Installazione BitTorrent client
 
 ```
-sudo apt-get -y install transmission-daemon
-sudo nano /etc/transmission-daemon/settings.json
+apt-get -y install transmission-daemon
+nano /etc/transmission-daemon/settings.json
     "rpc-password": "secret",
     "rpc-whitelist-enabled": false,
     "speed-limit-up": 10,
     "speed-limit-up-enabled": true,
     "umask": 2,
-sudo service transmission-daemon reload
-sudo service transmission-daemon restart
+systemctl reload transmission-daemon.service
+systemctl restart transmission-daemon.service
+systemctl status transmission-daemon.service
 
 groups pi # show groupd for user 'pi'.
-sudo usermod --append --groups debian-transmission pi # add group 'debian-transmission' to user 'pi'
+usermod --append --groups debian-transmission pi # add group 'debian-transmission' to user 'pi'
 ```
 
 Web interface: http://192.168.178.26:9091
