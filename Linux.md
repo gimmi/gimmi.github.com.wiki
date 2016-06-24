@@ -34,3 +34,9 @@ tail -F -q /path/to/file1.log /path/to/file2.log
 groups pi # show groupd for user 'pi'.
 sudo usermod --append --groups debian-transmission pi # add group 'debian-transmission' to user 'pi'
 ```
+
+### Spegnere la macchina
+
+```
+sudo shutdown -r now
+```
