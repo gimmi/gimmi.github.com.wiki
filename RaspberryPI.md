@@ -39,19 +39,18 @@ sudo reboot
 ### Installazione BitTorrent client
 
 ```
-sudo mkdir /var/downloads
-sudo chown -R root:users /var/downloads
-sudo chmod 775 /var/downloads
-
 sudo apt-get -y install transmission-daemon
 sudo nano /etc/transmission-daemon/settings.json
     "rpc-password": "secret",
     "rpc-whitelist-enabled": false,
     "speed-limit-up": 10,
     "speed-limit-up-enabled": true,
-    "umask": 0,
+    "umask": 2,
 sudo service transmission-daemon reload
 sudo service transmission-daemon restart
+
+groups pi # show groupd for user 'pi'.
+sudo usermod --append --groups debian-transmission pi # add group 'debian-transmission' to user 'pi'
 ```
 
 Web interface: http://192.168.178.26:9091
@@ -64,6 +63,9 @@ sudo nano /etc/minidlna.conf
     media_dir=/var/lib/transmission-daemon/downloads
     friendly_name=RaspberryPI
 sudo service minidlna force-reload
+
+groups minidlna
+sudo usermod --append --groups debian-transmission minidlna
 ```
 
 ### Assegnazione IP statico
