@@ -17,6 +17,15 @@ systemctl start activemq.service
 journalctl
 ```
 
+Comandi utili
+
+```
+systemctl # Visualizza l'elenco dei servizi
+systemctl daemon-reload # ricarica i servizi, da usare dopo la modifica dei file .service
+systemctl status service.status # Visualizza lo stato del servizio
+systemd-analyze critical-chain --fuzz 1h # visuallizzazione ad albero dei servizi avviati
+```
+
 ### Disgnosi di rete
 
 * Visualizzare le connessioni ative: `netstat -natp`
@@ -40,13 +49,4 @@ sudo usermod --append --groups debian-transmission pi # add group 'debian-transm
 ```
 sudo shutdown -h now # spegne
 sudo reboot # riavvia
-```
-
-### SystemD
-
-```
-systemctl # Visualizza l'elenco dei servizi
-systemctl daemon-reload # ricarica i servizi, da usare dopo la modifica dei file .service
-systemctl status service.status # Visualizza lo stato del servizio
-systemd-analyze critical-chain --fuzz 1h # visuallizzazione ad albero dei servizi avviati
 ```
