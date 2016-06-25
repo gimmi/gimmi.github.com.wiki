@@ -50,3 +50,10 @@ sudo usermod --append --groups debian-transmission pi # add group 'debian-transm
 sudo shutdown -h now # spegne
 sudo reboot # riavvia
 ```
+
+### APT
+
+```
+apt-get -y purge packagename # Rimuove pacchetti e file di configurazione
+apt-get -y autoremove # Rimuove i pacchett orfani
+```
