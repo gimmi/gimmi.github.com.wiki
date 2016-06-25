@@ -78,8 +78,6 @@ deluge-console --config=/opt/deluged/config
 config --set max_upload_speed 10
 ```
 
-Web interface: http://192.168.178.26:9091
-
 ### Server DLNA
 
 ```
