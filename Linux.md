@@ -23,7 +23,7 @@ Comandi utili
 systemctl # Visualizza l'elenco dei servizi
 systemctl daemon-reload # ricarica i servizi, da usare dopo la modifica dei file .service
 systemctl status service.status # Visualizza lo stato del servizio
-systemd-analyze critical-chain --fuzz 1h # visuallizzazione ad albero dei servizi avviati
+systemctl list-dependencies sshd.service # visuallizzazione ad albero delle dipendenze
 ```
 
 ### Disgnosi di rete
