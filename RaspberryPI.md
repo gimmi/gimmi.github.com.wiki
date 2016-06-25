@@ -22,7 +22,7 @@ sudo reboot
 ```
 
 ```
-sudo raspi-config
+raspi-config
 ```
 
 Eseguire i seguenti settaggi:
@@ -34,15 +34,15 @@ Eseguire i seguenti settaggi:
 * Advanced Options -> Memory Split -> 16
   * It is how much of your RAM is available for running program's and how much is used by the GPU (Graphics Processor Unit).
 
-Riavvia con `sudo reboot`
+Riavvia con `reboot`
 
 ### Aggiornamento OS/FW
 
 ```
-sudo apt-get update
-sudo apt-get upgrade
-sudo apt-get dist-upgrade
-sudo reboot
+apt-get update
+apt-get upgrade
+apt-get dist-upgrade
+reboot
 ```
 
 [LINK](http://www.raspberrypi.org/documentation/raspbian/updating.md)
@@ -50,19 +50,32 @@ sudo reboot
 ### Installazione BitTorrent client
 
 ```
-apt-get -y install transmission-daemon
-nano /etc/transmission-daemon/settings.json
-    "rpc-password": "secret",
-    "rpc-whitelist-enabled": false,
-    "speed-limit-up": 10,
-    "speed-limit-up-enabled": true,
-    "umask": 2,
-systemctl reload transmission-daemon.service
-systemctl restart transmission-daemon.service
-systemctl status transmission-daemon.service
+apt-get install deluged deluge-console
+adduser --system --gecos "Deluge Bittorrent Client User" --disabled-password --group --home /opt/deluged deluged
 
-groups pi # show groupd for user 'pi'.
-usermod --append --groups debian-transmission pi # add group 'debian-transmission' to user 'pi'
+rm /etc/init.d/deluged
+rm /etc/default/deluged
+nano /etc/systemd/system/deluged.service
+    [Unit]
+    Description=Deluge Bittorrent Client Service
+    After=network-online.target
+    
+    [Service]
+    Type=simple
+    User=deluged
+    Group=deluged
+    ExecStart=/usr/bin/deluged --do-not-daemonize --config=/opt/deluged/config
+    Restart=on-failure
+    TimeoutStopSec=300
+    
+    [Install]
+    WantedBy=multi-user.target
+
+systemctl enable /etc/systemd/system/deluged.service
+systemctl start deluged.service
+systemctl status deluged.service
+deluge-console --config=/opt/deluged/config
+config --set max_upload_speed 10
 ```
 
 Web interface: http://192.168.178.26:9091
@@ -70,14 +83,11 @@ Web interface: http://192.168.178.26:9091
 ### Server DLNA
 
 ```
-sudo apt-get -y install minidlna
-sudo nano /etc/minidlna.conf
-    media_dir=/var/lib/transmission-daemon/downloads
-    friendly_name=RaspberryPI
-sudo service minidlna force-reload
-
-groups minidlna
-sudo usermod --append --groups debian-transmission minidlna
+apt-get -y install minidlna
+nano /etc/minidlna.conf
+    media_dir=/opt/deluged/Downloads
+    friendly_name=RasPI
+service minidlna force-reload
 ```
 
 ### Assegnazione IP statico
