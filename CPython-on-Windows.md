@@ -12,6 +12,8 @@ SET https_proxy=http://ggherardi:secret@proxy.domain.it:8090
 
 ### Installazione dei pacchetti nativi
 
+Vedi [Microsoft Visual C++ Compiler for Python 2.7](https://www.microsoft.com/en-us/download/details.aspx?id=44266) e [pythonwheels](http://pythonwheels.com/)
+
 Per la compilazione e' necessario lo stesso compilatore utilizzato per buildare Python. Il compilatore viene cercato nel sistema tramite l'environment var ricavata da questo script:
 
 ``` python
