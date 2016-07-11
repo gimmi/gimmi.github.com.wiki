@@ -7,6 +7,10 @@ SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_45
 
 [LINK](http://stackoverflow.com/a/16394882/66629)
 
+### Java Decompiler
+
+[A Java Decompiler Eclipse plugin](https://github.com/java-decompiler/jd-eclipse)
+
 ### Shortcuts
 
 * `Ctrl+3` Focus quick access
