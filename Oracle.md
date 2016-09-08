@@ -2,6 +2,16 @@
 
 TODO
 
+### Setup Oracle Developer VM
+
+* Da [QUESTA](http://www.oracle.com/technetwork/community/developer-vm/index.html) pagina scarica "Database App Development VM"
+* Configura la rete della VM come "Host-only adapter"
+
+```
+ssh oracle@192.168.56.101 # pwd: oracle
+sqlplus # usr: SYSTEM pwd: oracle
+```
+
 ### Setup SQL Developer
 
 Scarica `Windows 32-bit/64-bit`, la versione senza la JDK.
