@@ -1,6 +1,6 @@
 ### Setup Oracle XE
 
-
+TODO
 
 ### Setup SQL Developer
 
@@ -11,3 +11,11 @@ Per cambiare la lingua in inglese appendi al file `ide\bin\ide.conf`:
 ```
 AddVMOption -Duser.language=en
 ```
+
+Per la connessione alla istanza locale di Oracle XE:
+
+* Usr: SYSTEM
+* Pwd: secret
+* Hostname: localhost
+* Port: 1521
+* SID: xe
