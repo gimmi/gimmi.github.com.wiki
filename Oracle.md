@@ -29,3 +29,11 @@ Per la connessione alla istanza locale di Oracle XE:
 * Hostname: localhost
 * Port: 1521
 * SID: xe
+
+### Creazione user/schema
+
+```
+DROP USER UNIT_TESTS CASCADE;
+CREATE USER UNIT_TESTS IDENTIFIED BY secret;
+GRANT CREATE SESSION, RESOURCE TO UNIT_TESTS;
+```
