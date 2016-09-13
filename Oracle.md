@@ -13,22 +13,12 @@
 * Install OracleXE in Windows VM
   * Set SYSTEM password to "secret"
 * Install [SQLDeveloper](http://www.oracle.com/technetwork/developer-tools/sql-developer/overview/index-097090.html) on the host
-* Connect to OracleXE with the following parameters
+* Connect to OracleXE from SQLDeveloper on host with the following parameters
   * Username: SYSTEM
   * Password: secret
   * Hostname: 127.0.0.1
   * Port: 1521
   * SID: xe
-
-### Setup Oracle Developer VM
-
-* Da [QUESTA](http://www.oracle.com/technetwork/community/developer-vm/index.html) pagina scarica "Database App Development VM"
-* Configura la rete della VM come "Host-only adapter"
-
-```
-ssh oracle@192.168.56.101 # pwd: oracle
-sqlplus # usr: SYSTEM pwd: oracle
-```
 
 ### Setup SQL Developer
 
