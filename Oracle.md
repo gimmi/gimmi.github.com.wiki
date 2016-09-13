@@ -1,6 +1,24 @@
-### Setup Oracle XE
+### Setup Oracle XE in una VM Windows
 
-TODO
+* Download [Windows VM image](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/)
+* Download [Oracle XE 32bit](http://www.oracle.com/technetwork/database/database-technologies/express-edition/overview/index.html)
+* Install Windows VM on Virtualbox, 
+	* Use NAT networking (that is the default)
+	* Find Windows VM IP with `ipconfig`
+* Setup port forwarding
+  * TCP
+  * 127.0.0.1:1521
+  * <VM IP>:1521
+* Disable windows firewall on Windows VM
+* Install OracleXE in Windows VM
+  * Set SYSTEM password to "secret"
+* Install [SQLDeveloper](http://www.oracle.com/technetwork/developer-tools/sql-developer/overview/index-097090.html) on the host
+* Connect to OracleXE with the following parameters
+  * Username: SYSTEM
+  * Password: secret
+  * Hostname: 127.0.0.1
+  * Port: 1521
+  * SID: xe
 
 ### Setup Oracle Developer VM
 
