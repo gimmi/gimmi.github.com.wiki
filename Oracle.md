@@ -8,7 +8,7 @@
 * Setup port forwarding
   * TCP
   * 127.0.0.1:1521
-  * <VM IP>:1521
+  * _guest ip_:1521
 * Disable windows firewall on Windows VM
 * Install OracleXE in Windows VM
   * Set SYSTEM password to "secret"
