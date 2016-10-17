@@ -16,7 +16,7 @@
 
 ```
 mvn dependency:get -Dartifact=groupId:artifactId:version:pom -Dtransitive=false -Ddest=pom.xml
-mvn dependency:tree
+mvn dependency:tree -Dverbose
 ```
 
 ### Pubblicare su maven central
