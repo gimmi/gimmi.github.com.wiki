@@ -32,7 +32,12 @@
   * Host port: 1521
   * Guest IP: _inserisci l'IP della VM, dovrebbe essere 10.0.2.15_
   * GUEST port: 1521
-
+* Lancia SQLDeveloper nella macchina host, e connettiti con queste credenziali
+  * Username: SYSTEM
+  * Password: oracle
+  * Hostname: localhost
+  * Port: 1521
+  * SID: orcl
 * [Fonte](http://stackoverflow.com/a/23825490/66629)
 
 ### Setup SQL Developer
