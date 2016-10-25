@@ -20,6 +20,11 @@
   * Port: 1521
   * SID: xe
 
+### Oracle developer VM with Oracle 11g
+
+* http://download.oracle.com/otn/other/virtualbox/dd/Oracle_Developer_Day.ova
+* [Fonte](http://stackoverflow.com/a/23825490/66629)
+
 ### Setup SQL Developer
 
 Scarica `Windows 32-bit/64-bit`, la versione senza la JDK.
