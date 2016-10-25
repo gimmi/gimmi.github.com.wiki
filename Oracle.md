@@ -22,7 +22,17 @@
 
 ### Oracle developer VM with Oracle 11g
 
-* http://download.oracle.com/otn/other/virtualbox/dd/Oracle_Developer_Day.ova
+* Scarica l'immagine da [QUI](http://download.oracle.com/otn/other/virtualbox/dd/Oracle_Developer_Day.ova)
+* Importa l'immagine in VirtualBox, selezionando "Reinitialize MAC Address"
+* Esegui la VM, fai login con usr: **oracle**, pwd: **oracle**
+* Setup port forwarding
+  * Assicurati che `Network adapter 1` sia impostato in modalita `NAT`
+  * Protocol: TCP
+  * Host IP: 127.0.0.1
+  * Host port: 1521
+  * Guest IP: _inserisci l'IP della VM, dovrebbe essere 10.0.2.15_
+  * GUEST port: 1521
+
 * [Fonte](http://stackoverflow.com/a/23825490/66629)
 
 ### Setup SQL Developer
