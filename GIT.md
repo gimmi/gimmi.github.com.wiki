@@ -1,3 +1,11 @@
+#### Alias utili
+
+```
+git config --global alias.tree "log --graph --decorate --pretty=oneline --abbrev-commit"
+```
+
+[LINK](http://stackoverflow.com/a/5354644/66629)
+
 #### Comandi utili
 
 Cancellare branch locali e remoti
