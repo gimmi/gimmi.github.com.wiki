@@ -6,6 +6,15 @@ git config --global alias.tree "log --graph --decorate --pretty=oneline --abbrev
 
 [LINK](http://stackoverflow.com/a/5354644/66629)
 
+#### Configurazione
+
+```
+git config --global core.autocrlf false
+git config --global user.name "Gian Marco Gherardi"
+git config --global user.email "YOUR EMAIL ADDRESS"
+git config --global credential.helper wincred
+```
+
 #### Comandi utili
 
 Cancellare branch locali e remoti
@@ -24,12 +33,6 @@ Padre comune di 2 branch
 
 ```
 git merge-base A B
-```
-
-#### Salvare la password in Windows
-
-```
-git config --global credential.helper wincred
 ```
 
 [LINK](https://help.github.com/articles/caching-your-github-password-in-git/)
