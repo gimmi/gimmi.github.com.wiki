@@ -1,3 +1,10 @@
+### Errore al deploy
+
+`FAIL - Unable to delete [F:\apache-tomcat-7.0.33\webapps\balaji]. The continued presence of this file may cause problems.`
+
+[SOLUZIONE](http://stackoverflow.com/a/14899508/66629)
+
+
 ### Lanciare tomcat da commandline
 
 ```
