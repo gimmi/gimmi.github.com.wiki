@@ -19,6 +19,12 @@ mvn dependency:get -Dartifact=groupId:artifactId:version:pom -Dtransitive=false 
 mvn dependency:tree -Dverbose
 ```
 
+### Visualizzare gli aggiornamenti alle dipendenze
+
+```
+mvn versions:display-dependency-updates
+```
+
 ### Pubblicare su maven central
 
 [OSSRH Guide](http://central.sonatype.org/pages/ossrh-guide.html)
