@@ -30,3 +30,7 @@ mvn versions:display-dependency-updates
 [OSSRH Guide](http://central.sonatype.org/pages/ossrh-guide.html)
 
 [LINK](http://central.sonatype.org/pages/apache-maven.html)
+
+### Creare applicazioni standalone
+
+Vedi come hanno fatto [JMeld](https://github.com/albfan/jmeld)
