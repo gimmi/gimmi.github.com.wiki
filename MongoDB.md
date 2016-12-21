@@ -1,3 +1,15 @@
+## Esecuzione sulla macchina di sviluppo
+
+* Scarica `mongodb-win32-x86_64-2008plus-2.6.4.zip`
+* Unzip in `%USERPROFILE%\Tools\mongodb`
+* `mkdir %USERPROFILE%\Tools\mongodb\data`
+* crea il file `mkdir %USERPROFILE%\Tools\mongodb.cmd`
+
+```
+SET MONGODB_HOME=%~dp0mongodb
+start /MAX /D %MONGODB_HOME% bin\mongod.exe --dbpath data --nojournal
+```
+
 ## Installazione in Windows
 
 * Scarica `mongodb-win32-x86_64-2008plus-2.6.4.zip`
