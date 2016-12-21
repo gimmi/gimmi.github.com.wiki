@@ -62,3 +62,9 @@ db.setProfilingLevel(2);
 db.system.profile.find({ op: 'query', ns: 'logfaces.log' }).limit(1).sort( { ts : -1 } ).pretty();
 db.setProfilingLevel(0);
 ```
+
+### Restore di dump
+
+```
+bin\mongorestore.exe --db db_name --archive=C:\path\to\db_name.dump
+```
