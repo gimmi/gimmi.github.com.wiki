@@ -10,7 +10,7 @@ SET MONGODB_HOME=%~dp0mongodb
 start /MAX /D %MONGODB_HOME% bin\mongod.exe --dbpath data --nojournal
 ```
 
-## Installazione in Windows
+## Installazione come servizio Windows
 
 * Scarica `mongodb-win32-x86_64-2008plus-2.6.4.zip`
 * Unzip in `C:\mongodb`
