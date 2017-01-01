@@ -1,3 +1,7 @@
+## Installazione dei commandline tools di NuGet
+
+[Windows x86 Commandline](https://dist.nuget.org/index.html)
+
 ## Scaricare un pacchetto
 
 `GET http://nuget.org/api/v2/package/name/version`
