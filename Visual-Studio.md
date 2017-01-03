@@ -11,3 +11,15 @@ Aggiungi https://nuget.smbsrc.net/  in Visual Studio `Tools -> Options -> Debugg
 
 [Moving to the new SymbolSource engine](https://tripleemcoder.com/2015/10/04/moving-to-the-new-symbolsource-engine)
 [Symbol Packages](http://docs.nuget.org/ndocs/create-packages/symbol-packages)
+
+### Keyboard shortcut
+
+* `Ctrl + ,` Navigate To
+* `F12` Goto definition
+* `Ctrl + .` Open light bulb (when visible)
+* `Ctrl + K, Ctrl + C` Comment, `Ctrl + K, Ctrl + U` Uncomment
+* `Ctrl + ]` Goto matching brackets, `Ctrl + Shift + ]` Select text in brackets
+* `Shift+F12` Find Usages. `F8` / `Shift + F8` move next/previous
+* `Ctrl + -` / `Ctrl + Shift + -` Navigate backward/forward
+* `Ctrl + I` Incremental search current file, `F3` to find next, `Esc` to cancel
+* `Shift + Alt + Enter` Full screen code
