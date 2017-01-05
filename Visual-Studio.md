@@ -23,3 +23,5 @@ Aggiungi https://nuget.smbsrc.net/  in Visual Studio `Tools -> Options -> Debugg
 * `Ctrl + -` / `Ctrl + Shift + -` Navigate backward/forward
 * `Ctrl + I` Incremental search current file, `F3` to find next, `Esc` to cancel
 * `Shift + Alt + Enter` Full screen code
+* `CTRL + K, CTRL + I` Display quick info
+
