@@ -1,6 +1,6 @@
 ### Installazione manuale in Windows
 
-* Scarica `mysql-5.6.26-winx64.zip` da http://dev.mysql.com/
+* Scarica http://dev.mysql.com/get/Downloads/MySQL-5.7/mysql-5.7.17-winx64.zip
 * Crea il file `my.ini`
 
 ```
