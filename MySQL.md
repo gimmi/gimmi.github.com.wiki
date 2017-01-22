@@ -10,7 +10,7 @@ copy "%MYSQL_HOME%\my-default.ini" "%MYSQL_HOME%\my.ini"
 * Inizializza i dati e crea l'utente `root` con password vuota
 
 ```
-"%MYSQL_HOME%\bin\mysqld" --initialize-insecure
+"%MYSQL_HOME%\bin\mysqld" --initialize-insecure --log_syslog=0
 ```
 
 * Crea il file `mysql.cmd`
