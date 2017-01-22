@@ -21,7 +21,7 @@ start "MySQL Server" %MYSQL_HOME%\bin\mysqld --defaults-file=%MYSQL_HOME%\my.ini
 ```
 
 ### Installazione di MySQL Workbench
-* scarica `mysql-workbench-community-6.3.6-winx64-noinstall.zip`
+* scarica https://dev.mysql.com/get/Downloads/MySQLGUITools/mysql-workbench-community-6.3.8-winx64-noinstall.zip
   * Verificare l'installazione dei prerequisiti nel file `_README_FOR_ZIP_PACKAGE.txt`
 
 [LINK](http://mysqlbugs.blogspot.it/2014/08/basic-windows-mysql-installation.html)
