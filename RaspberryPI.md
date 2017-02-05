@@ -1,3 +1,16 @@
+### Installazione Raspbian with PIXEL ed accesso VNC
+
+* Scarica [Image with PIXEL desktop based on Debian Jessie](https://downloads.raspberrypi.org/raspbian_latest)
+* Scarica [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/files/Archive/Win32DiskImager-0.9.5-binary.zip/download)
+* Scarica [RealVNC Viewer Win x64 zip](https://www.realvnc.com/download/file/viewer.files/VNC-Viewer-6.0.1-Windows-64bit.zip)
+* Crea un file vuoto `ssh` nella root della SDCard per attivare l'accesso SSH [LINK](https://www.raspberrypi.org/blog/a-security-update-for-raspbian-pixel)
+* Fai il boot e accedi tramite `ssh pi@raspberrypi` password `raspberry`
+* Lanciare `sudo raspi-config`, eseguire queste configurazioni oltre a quelle relative a Raspbian Lite
+  * Interfacing options -> VNC: ON
+  * Boot options -> Splashscreen: OFF
+  * Boot options -> Desktop/CLI -> Desktop Autologin
+  * Advanced options -> Resolution: 1280x720@60Hz
+
 ### Installazione Raspbian Lite
 
 * [Differences between Raspbian Jessie and Raspbian Jessie Lite](http://raspberrypi.stackexchange.com/questions/39932)
