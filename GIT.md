@@ -15,6 +15,23 @@ git config --global user.email "YOUR EMAIL ADDRESS"
 git config --global credential.helper wincred
 ```
 
+### Uso di SourceGear DiffMerge
+
+Modificare `~/.gitconfig` nel modo seguente
+
+```
+[merge]
+	tool = sgdm
+[mergetool "sgdm"]
+	path = C:/Program Files/SourceGear/Common/DiffMerge/sgdm.exe
+	cmd = --merge --result=$MERGED --title1=Mine --title2=Merged --title3=Theirs $LOCAL $BASE $REMOTE
+[diff]
+	guitool = sgdm
+[difftool "sgdm"]
+	path = C:/Program Files/SourceGear/Common/DiffMerge/sgdm.exe
+	cmd = $LOCAL $REMOTE --title1=Mine --title2=Theirs
+```
+
 #### Comandi utili
 
 Cancellare branch locali e remoti
