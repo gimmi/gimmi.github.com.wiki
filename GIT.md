@@ -34,6 +34,13 @@ Modificare `~/.gitconfig` nel modo seguente
 
 #### Comandi utili
 
+Reimpostare un branch alla versione di un commit precedente
+
+```
+git checkout 7c8688eb5c51eb1fa0b0e7f3ab09425aa7e7ae85
+git symbolic-ref HEAD refs/heads/master
+```
+
 Cancellare branch locali e remoti
 
 ```
