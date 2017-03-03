@@ -45,6 +45,7 @@ Cancellare branch locali e remoti
 
 ```
 git push origin --delete mybranch
+git branch -d mybranch
 ```
 
 revert di un commit
