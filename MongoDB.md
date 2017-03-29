@@ -63,15 +63,30 @@ db.system.profile.find({ op: 'query', ns: 'logfaces.log' }).limit(1).sort( { ts 
 db.setProfilingLevel(0);
 ```
 
-### Restore di dump
+### Restore
+
+`mongodump` puo creare backup su singolo file tramite il parametro `--archive`. Gli archivi cosi creati pero possono essere restorati soltanto in DB con lo stesso nome in questo modo:
 
 ```
 bin\mongorestore.exe --archive=C:\path\to\db_name.archive
 ```
 
+Per creare backup piu flessibili su file multipli si puo usare questo comando:
+
+```
+bin\mongodump.exe /db:source_db_name /gzip /out:source_db_name_YYYY-MM-DD
+```
+
+per il restore:
+
+```
+bin\mongorestore.exe /db:destination_db_name /gzip /dir:source_db_name_YYYY-MM-DD/source_db_name
+```
 
 ### Estrazione di una collection in un file JSON
 
 ```
 bin\mongoexport.exe --db db_name --collection collection_name --out collection_name.json
 ```
+
+[Maggiori Info](https://www.mongodb.com/blog/post/archiving-and-compression-in-mongodb-tools)
