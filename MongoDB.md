@@ -66,5 +66,12 @@ db.setProfilingLevel(0);
 ### Restore di dump
 
 ```
-bin\mongorestore.exe --db db_name --archive=C:\path\to\db_name.dump
+bin\mongorestore.exe --archive=C:\path\to\db_name.archive
+```
+
+
+### Estrazione di una collection in un file JSON
+
+```
+bin\mongoexport.exe --db db_name --collection collection_name --out collection_name.json
 ```
