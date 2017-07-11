@@ -18,10 +18,14 @@ body {
     font-family: sans-serif;
     padding: 45px;
 }
-pre {
+
+code {
     font-family: monospace;
+}
+
+pre {
+    padding: .5em;
     background-color: #f7f7f7;
-    padding: 16px;
 }
 ```
 
