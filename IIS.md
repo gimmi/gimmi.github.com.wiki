@@ -64,3 +64,7 @@ Edita il file `%UserProfile%\Documents\IISExpress\config\applicationhost.config`
       ...
       <mimeMap fileExtension=".woff2" mimeType="application/font-woff2" />
 ```
+
+### Accesso remoto ad IISExpress
+
+[LINK](http://johan.driessen.se/posts/Accessing-an-IIS-Express-site-from-a-remote-computer)
