@@ -1,6 +1,6 @@
 ## Esecuzione sulla macchina di sviluppo
 
-* Scarica `mongodb-win32-x86_64-2008plus-2.6.4.zip`
+* Scarica [mongodb-win32-x86_64-2008plus-ssl-latest.zip](http://downloads.mongodb.org/win32/mongodb-win32-x86_64-2008plus-ssl-latest.zip)
 * Unzip in `%USERPROFILE%\Tools\mongodb`
 * `mkdir %USERPROFILE%\Tools\mongodb\data`
 * crea il file `mkdir %USERPROFILE%\Tools\mongodb.cmd`
