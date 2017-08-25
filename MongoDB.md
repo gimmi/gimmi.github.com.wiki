@@ -86,7 +86,7 @@ bin\mongorestore.exe /db:destination_db_name /gzip /dir:source_db_name_YYYY-MM-D
 ### Estrazione di una collection in un file JSON
 
 ```
-bin\mongoexport.exe --db db_name --collection collection_name --out collection_name.json
+bin\mongoexport.exe --db db_name --collection collection_name --jsonArray --pretty --out file.json
 ```
 
 [Maggiori Info](https://www.mongodb.com/blog/post/archiving-and-compression-in-mongodb-tools)
