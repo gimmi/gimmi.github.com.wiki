@@ -38,7 +38,7 @@ pre {
 }
 ```
 
-* Explorer context menu "Open with Sublime Text" per directory
+### Explorer context menu "Open with Sublime Text" per directory
 
 ```
 Windows Registry Editor Version 5.00
