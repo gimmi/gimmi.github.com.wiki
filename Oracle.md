@@ -9,7 +9,11 @@
   * TCP
   * 127.0.0.1:1521
   * _guest ip_:1521
-* Disable windows firewall on Windows VM
+* Add inbound rule on Windows firewall
+  * Name: OracleXE 1521
+  * Protocol: TCP
+  * Local port: 1521
+  * remote port: *
 * Install OracleXE in Windows VM
   * Set SYSTEM password to "secret"
 * Install [SQLDeveloper](http://www.oracle.com/technetwork/developer-tools/sql-developer/overview/index-097090.html) on the host
