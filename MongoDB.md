@@ -90,3 +90,10 @@ bin\mongoexport.exe --db db_name --collection collection_name --jsonArray --pret
 ```
 
 [Maggiori Info](https://www.mongodb.com/blog/post/archiving-and-compression-in-mongodb-tools)
+
+### Dump/restore di una singola collection
+
+```
+bin\mongodump.exe --port 27017 --db db_name --collection collection_name
+bin\mongorestore.exe --port 27017 --db db_name --collection collection_name dump\db_name\collection_name.bson
+```
