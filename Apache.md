@@ -1,5 +1,6 @@
 ### Windows DEV installation
 
+* Prerequisite: [Microsoft Visual C++ 2015 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=52685)
 * Unzip [httpd-2.4.27-Win64-VC15.zip](https://www.apachelounge.com/download/VC15/binaries/httpd-2.4.27-Win64-VC15.zip) in `C:\Users\gimmi\tools\Apache24`
 * edit `C:\Users\gimmi\tools\Apache24\conf\httpd.conf`
   * Replace `c:/Apache24` with `c:/Users/gimmi/tools/Apache24`
