@@ -6,6 +6,7 @@
   * Replace `c:/Apache24` with `c:/Users/gimmi/tools/Apache24`
   * Change `Listen 80` to `Listen 127.0.0.1:80` to only allow local connections
 * Lancia con il comando
+  * Per installare come servizio: `httpd.exe -k install`
 
 ```
 C:\Users\gimmi\tools\Apache24\bin\httpd.exe
