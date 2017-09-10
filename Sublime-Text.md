@@ -48,3 +48,16 @@ Windows Registry Editor Version 5.00
 [HKEY_CLASSES_ROOT\Folder\shell\Open with Sublime Text\command]
 @="C:\\Program Files\\Sublime Text 3\\sublime_text.exe \"%1\""
 ```
+
+### Reset configurazione
+
+Chiudi ST ed elimina la dir `%AppData%\Sublime Text 3`
+
+### Installazione package manager
+
+Segui la [procedura ufficiale](https://packagecontrol.io/installation). Se serve la configurazione del proxy lanciare ST in questo modo:
+
+```
+SET HTTP_PROXY=http://127.0.0.1:8099
+subl
+```
