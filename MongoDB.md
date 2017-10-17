@@ -68,7 +68,7 @@ db.setProfilingLevel(0);
 `mongodump` puo creare backup su singolo file tramite il parametro `--archive`. Gli archivi cosi creati pero possono essere restorati soltanto in DB con lo stesso nome in questo modo:
 
 ```
-bin\mongorestore.exe --gzip --drop --archive=C:\path\to\db_name.archive
+bin\mongorestore.exe --gzip --drop --nsFrom=srcdb.* --nsTo=destdb.* --archive=C:\path\to\db_name.archive
 ```
 
 Per creare backup piu flessibili su file multipli si puo usare questo comando:
