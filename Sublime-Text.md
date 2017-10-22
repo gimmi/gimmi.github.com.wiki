@@ -8,6 +8,14 @@
 }
 ```
 
+### Pacchetti da installare
+
+* Package Control
+* SideBarEnhancements
+* Markdown Preview
+* HTML-CSS-JS Prettify
+
+
 ### Markdown Preview
 
 * Installa "Markdown Preview"
