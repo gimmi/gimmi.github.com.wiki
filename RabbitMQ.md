@@ -33,9 +33,9 @@ _Nota_: l'interfaccia web di amministrazione e' disponibile all'indirizzo `http:
 Crea il file `rabbitmq.cmd` con il seguente contenuto
 
 ```
-SET ERLANG_HOME=C:\Program Files\erl8.2
+SET ERLANG_HOME=C:\Program Files\erl6.2
 SET RABBITMQ_BASE=%~dp0rabbitmq-data
-%~dp0rabbitmq\sbin\rabbitmq-server.bat
+start /MAX /D %~dp0 rabbitmq\sbin\rabbitmq-server.bat
 ```
 
 ### rabbitmqctl
