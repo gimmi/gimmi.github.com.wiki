@@ -1,4 +1,4 @@
-### Installazione server
+### Setup iniziale
 
 * Installa ErLang `otp_win64_17.3.exe` ([Quale?](https://www.rabbitmq.com/which-erlang.html))
 * Unzip `rabbitmq-server-windows-3.4.0.zip` in `C:\rabbitmq`
@@ -9,10 +9,16 @@ SET ERLANG_HOME=C:\Program Files\erl6.2
 SET RABBITMQ_BASE=C:\rabbitmq-data
 MD C:\rabbitmq-data
 ECHO []. > C:\rabbitmq-data\rabbitmq.config
-C:\rabbitmq\sbin\rabbitmq-service.bat install
 C:\rabbitmq\sbin\rabbitmq-plugins.bat enable rabbitmq_management
+```
+
+### Installazione come servizio Windows
+
+```
+C:\rabbitmq\sbin\rabbitmq-service.bat install
 C:\rabbitmq\sbin\rabbitmq-service.bat start
 ```
+
 _Nota_: la configurazione del servizio windows risiede nelle seguenti chiavi di registry
 
 ```
@@ -27,7 +33,7 @@ _Nota_: l'interfaccia web di amministrazione e' disponibile all'indirizzo `http:
 Crea il file `rabbitmq.cmd` con il seguente contenuto
 
 ```
-SET ERLANG_HOME=C:\Program Files\erl6.2
+SET ERLANG_HOME=C:\Program Files\erl8.2
 SET RABBITMQ_BASE=%~dp0rabbitmq-data
 %~dp0rabbitmq\sbin\rabbitmq-server.bat
 ```
