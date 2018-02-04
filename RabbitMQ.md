@@ -2,15 +2,15 @@
 
 * Installa [ErLang](http://erlang.org/download/otp_win64_20.2.exe) ([Quale versione?](https://www.rabbitmq.com/which-erlang.html))
 * Download [RabbitMQ Windows binaries](https://dl.bintray.com/rabbitmq/all/rabbitmq-server/3.7.3/rabbitmq-server-windows-3.7.3.zip)
-* Unzip `rabbitmq-server-windows-3.7.3.zip` in `C:\rabbitmq`
+* Unzip `rabbitmq-server-windows-3.7.3.zip` in `C:\rabbitmq\app`
 * Configura
 
 ```
-SET ERLANG_HOME=C:\Program Files\erl6.2
-SET RABBITMQ_BASE=C:\rabbitmq-data
-MD C:\rabbitmq-data
-ECHO []. > C:\rabbitmq-data\rabbitmq.config
-C:\rabbitmq\sbin\rabbitmq-plugins.bat enable rabbitmq_management
+SET ERLANG_HOME=C:\Program Files\erl9.2
+SET RABBITMQ_BASE=C:\rabbitmq\data
+MD C:\rabbitmq\data
+ECHO []. > C:\rabbitmq\data\rabbitmq.config
+C:\rabbitmq\app\sbin\rabbitmq-plugins.bat enable rabbitmq_management
 ```
 
 ### Installazione come servizio Windows
