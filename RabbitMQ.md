@@ -1,8 +1,9 @@
 ### Setup iniziale
 
-* Installa ErLang `otp_win64_17.3.exe` ([Quale?](https://www.rabbitmq.com/which-erlang.html))
-* Unzip `rabbitmq-server-windows-3.4.0.zip` in `C:\rabbitmq`
-* Installa Rabbit come servizio, configurando la directory dati ([docs](http://www.rabbitmq.com/man/rabbitmq-service.man.html))
+* Installa [ErLang](http://erlang.org/download/otp_win64_20.2.exe) ([Quale versione?](https://www.rabbitmq.com/which-erlang.html))
+* Download [RabbitMQ Windows binaries](https://dl.bintray.com/rabbitmq/all/rabbitmq-server/3.7.3/rabbitmq-server-windows-3.7.3.zip)
+* Unzip `rabbitmq-server-windows-3.7.3.zip` in `C:\rabbitmq`
+* Configura
 
 ```
 SET ERLANG_HOME=C:\Program Files\erl6.2
@@ -18,6 +19,8 @@ C:\rabbitmq\sbin\rabbitmq-plugins.bat enable rabbitmq_management
 C:\rabbitmq\sbin\rabbitmq-service.bat install
 C:\rabbitmq\sbin\rabbitmq-service.bat start
 ```
+
+[docs](http://www.rabbitmq.com/man/rabbitmq-service.man.html)
 
 _Nota_: la configurazione del servizio windows risiede nelle seguenti chiavi di registry
 
