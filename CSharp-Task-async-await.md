@@ -56,3 +56,4 @@ Run
 * [Implicit Async Context ("AsyncLocal")](http://blog.stephencleary.com/2013/04/implicit-async-context-asynclocal.html)
 * [Async and Await, All the Things Your Mother Never Told You – James Clancey](https://youtu.be/jgxJbshvCXQ)
 * [Async Programming - Brownfield Async Development](https://msdn.microsoft.com/en-us/magazine/mt238404.aspx)
+* [Task-based Asynchronous Pattern (TAP)](https://docs.microsoft.com/en-us/dotnet/standard/asynchronous-programming-patterns/task-based-asynchronous-pattern-tap)
