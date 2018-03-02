@@ -1,3 +1,20 @@
+### Debug sln
+
+```
+Set MSBuildEmitSolution=1
+msbuild MySolution.sln
+```
+
+will crate a file `MySolution.sln.metaproj` that is the solution converted to msbuild
+
+### Debug proj files
+
+```
+msbuild MyProj.csproj /preprocess:MyProj.proj
+```
+
+
+
 ### PostBuild events moderni
 
 ```xml
@@ -10,3 +27,8 @@
 ```
 
 [MSBuild 4.0 BeforeTargets and AfterTargets](http://mikefourie.wordpress.com/2009/06/24/msbuild-4-0-beforetargets-and-aftertargets/)
+
+### Links
+
+* [MSBuild Docs](https://docs.microsoft.com/en-us/visualstudio/msbuild/msbuild)
+* [NuGet pack and restore as MSBuild targets](https://docs.microsoft.com/en-us/nuget/reference/msbuild-targets)
