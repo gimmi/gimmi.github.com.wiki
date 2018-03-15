@@ -52,6 +52,10 @@ Run
 
 * `ConfigureAwait` only makes sense when there is an `await`; otherwise, it does nothing. [LINK](https://stackoverflow.com/a/40344759/66629)
 
+### AsyncLocal
+
+[LINK](https://docs.microsoft.com/en-us/dotnet/api/system.threading.asynclocal-1)
+
 * [ExecutionContext vs SynchronizationContext](https://blogs.msdn.microsoft.com/pfxteam/2012/06/15/executioncontext-vs-synchronizationcontext/)
 * [Implicit Async Context ("AsyncLocal")](http://blog.stephencleary.com/2013/04/implicit-async-context-asynclocal.html)
 * [Async and Await, All the Things Your Mother Never Told You – James Clancey](https://youtu.be/jgxJbshvCXQ)
