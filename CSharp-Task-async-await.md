@@ -41,6 +41,12 @@ Run
 5
 ```
 
+### Deadlock
+
+* Vedi [Esempio](https://github.com/gimmi/randomhacking/blob/master/dotnet/SpikeAsync/AsyncDeadlockTest.cs)
+* Altro [Esempio](https://github.com/nunit/nunit/issues/2123)
+
+
 #### Gestione eccezioni
 
 * `Task.Result` / `Task.Wait()` tira `AggregateException`
