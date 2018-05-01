@@ -7,7 +7,7 @@
     * Si possono memorizzare dati custom tramite `LogicalSetData` / `LogicalGetData`
 * Contiene il `System.Threading.SynchronizationContext` se presente
     * `SynchronizationContext.Current` puo essere `null` (es. console apps)
-* La chiamata `ConfigureAwait(false)` **non** influisce sulla cattura dell' `ExecutionContext`
+* La chiamata `ConfigureAwait(continueOnCapturedContext: false)` **non** influisce sulla cattura dell' `ExecutionContext`
 
 ```
 // ExecutionContext #1
