@@ -5,6 +5,8 @@
 * Viene memorizzato nel `System.Threading.Task` che si sta creando
 * Contiene il `System.Runtime.Remoting.Messaging.CallContext`
     * Si possono memorizzare dati custom tramite `LogicalSetData` / `LogicalGetData`
+* Contiene il `System.Threading.SynchronizationContext` se presente
+    * `SynchronizationContext.Current` puo essere `null` (es. console apps)
 * La chiamata `ConfigureAwait(false)` non influisce sulla cattura dell' `ExecutionContext`
 
 ```
