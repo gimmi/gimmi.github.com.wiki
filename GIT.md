@@ -62,6 +62,23 @@ git merge-base A B
 
 [LINK](https://help.github.com/articles/caching-your-github-password-in-git/)
 
+#### Configurare HTTPS custom
+
+* Verificare che [QUESTO](https://github.com/desktop/desktop/issues/3326) problema non sia ancora stato risolto
+* Verificare che `sslBackend` sia impostato su `openssl`
+* Prendere il percorso di `sslCAInfo`
+
+```
+git config --show-origin http.sslBackend
+git config --show-origin http.sslcainfo
+```
+
+* Aggiungere `miocert.cer`
+
+```
+type miocert.cer >> "C:\Program Files\Git\mingw64\ssl\certs\ca-bundle.crt"
+```
+
 #### Cercare testo nella storia
 
 tutti i commit con cambiamenti che matchano una regex
