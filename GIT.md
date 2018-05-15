@@ -62,6 +62,12 @@ git merge-base A B
 
 [LINK](https://help.github.com/articles/caching-your-github-password-in-git/)
 
+Visualizzare la configurazione
+
+```
+git config --list --show-origin
+```
+
 #### Configurare HTTPS custom con sslBackend=schannel
 
 * Verificare che `sslBackend` sia impostato su `schannel`
