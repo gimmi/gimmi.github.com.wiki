@@ -62,7 +62,29 @@ git merge-base A B
 
 [LINK](https://help.github.com/articles/caching-your-github-password-in-git/)
 
-#### Configurare HTTPS custom
+#### Configurare HTTPS custom con sslBackend=schannel
+
+* Verificare che `sslBackend` sia impostato su `schannel`
+
+```
+git config --show-origin http.sslBackend
+```
+
+* Installare il certificato appropriato nello store di windows
+
+Se si verifica il seguente problema
+
+```
+The revocation function was unable to check revocation for the certificate.
+```
+
+Verificare che [QUESTO](https://github.com/git-for-windows/git/issues/1531) sia stato risolto, quindi configurare:
+
+```
+git config --system http.schannel.checkRevoke false
+```
+
+#### Configurare HTTPS custom con sslBackend=openssl
 
 * Verificare che [QUESTO](https://github.com/desktop/desktop/issues/3326) problema non sia ancora stato risolto
 * Verificare che `sslBackend` sia impostato su `openssl`
