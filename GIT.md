@@ -31,6 +31,14 @@ Modificare `~/.gitconfig` nel modo seguente
 	cmd = $LOCAL $REMOTE --title1=Mine --title2=Theirs
 ```
 
+#### Problema "Path too long" in Windows
+
+```
+git config --global core.longpaths true
+```
+
+* [LINK](https://stackoverflow.com/a/22575737/66629)
+
 #### Comandi utili
 
 Reimpostare un branch alla versione di un commit precedente
