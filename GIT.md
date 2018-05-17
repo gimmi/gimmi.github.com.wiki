@@ -12,7 +12,6 @@ git config --global alias.tree "log --graph --decorate --pretty=oneline --abbrev
 git config --global core.autocrlf false
 git config --global user.name "Gian Marco Gherardi"
 git config --global user.email "YOUR EMAIL ADDRESS"
-git config --global credential.helper wincred
 ```
 
 ### Uso di SourceGear DiffMerge
