@@ -1,17 +1,3 @@
-### Aggiunta di un root certificate per TLS/HTTPS
-
-Show stored certificates
-
-```
-"%JAVA_HOME%\bin\keytool.exe" -list -keystore "%JAVA_HOME%\jre\lib\security\cacerts" -storepass changeit
-```
-
-Add a certificates 
-
-```
-"%JAVA_HOME%\bin\keytool.exe" -importcert -keystore "%JAVA_HOME%\jre\lib\security\cacerts" -storepass changeit -alias "Cloud Services Root CA" -file "Cloud Services Root CA.cer"
-```
-
 ### Connessione a SQLServer
 
 * e' necessario abilitare il TCPIP e la SQL autentication
