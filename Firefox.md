@@ -15,3 +15,11 @@ Per fare in modo che Firefox utilizzi i certificati di windows impostare il para
 ```
 security.enterprise_roots.enabled=true
 ```
+
+### ActiveDirectory/NTLM login
+
+```
+network.automatic-ntlm-auth.trusted-uris=http://site1:8080,https://site2
+```
+
+[LINK](https://superuser.com/a/664673/165108)
