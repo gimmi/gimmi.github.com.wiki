@@ -1,6 +1,6 @@
 ### Run with elevated privileges (no UAC)
 
-Crea il file `run.reg`
+Crea il file `run.reg` ed eseguilo
 
 ```
 Windows Registry Editor Version 5.00
