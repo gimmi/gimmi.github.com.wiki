@@ -1,3 +1,14 @@
+### Run with elevated privileges (no UAC)
+
+Crea il file `run.reg`
+
+```
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Layers]
+"C:\\Program Files (x86)\\Microsoft Visual Studio\\2017\\Professional\\Common7\\IDE\\devenv.exe"="^ RUNASADMIN"
+```
+
 ### Navigare i sorgenti del .NET Framework
 
 [Configure Visual Studio 2013 for debugging .NET framework](https://referencesource.microsoft.com/setup.html)
