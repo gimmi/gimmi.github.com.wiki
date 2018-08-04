@@ -4,10 +4,12 @@ Rimuove tutti i container spenti [REF](https://docs.docker.com/engine/reference/
 
 ```
 docker container prune --force
+docker container ls --all
 ```
 
 Rimuove tutte le immagini non utilizzate [REF](https://docs.docker.com/engine/reference/commandline/image_prune/)
 
 ```
 docker image prune --all --force
+docker image ls
 ```
