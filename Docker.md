@@ -1,30 +1,13 @@
-### Setup in windows
+### Cleanup
 
-* Crea la VM Virtualbox che ospite le istanze docker
-
-```
-docker-machine create --driver virtualbox default
-docker-machine ls
-```
-
-* Inizializza la shell corrente in modo che il comando `docker` utilizzi la VM appena creata
+Rimuove tutti i container spenti [REF](https://docs.docker.com/engine/reference/commandline/container_prune/)
 
 ```
-docker-machine env default
+docker container prune --force
 ```
 
-* Verifica il funzionamento di Docker lanciando `hello-world`
+Rimuove tutte le immagini non utilizzate [REF](https://docs.docker.com/engine/reference/commandline/image_prune/)
 
 ```
-docker run debian:8 /bin/echo 'Hello world!'
+docker image prune --all
 ```
-
-* Spegni e rimuovi la VM
-
-```
-docker-machine rm default
-```
-
-* Links
-  * [Docker for Windows not working](http://stackoverflow.com/a/32059408)
-  * [Hello world in a container](https://docs.docker.com/engine/userguide/containers/dockerizing/)
