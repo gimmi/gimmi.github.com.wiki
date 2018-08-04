@@ -9,5 +9,5 @@ docker container prune --force
 Rimuove tutte le immagini non utilizzate [REF](https://docs.docker.com/engine/reference/commandline/image_prune/)
 
 ```
-docker image prune --all
+docker image prune --all --force
 ```
