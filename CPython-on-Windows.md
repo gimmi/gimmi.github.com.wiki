@@ -4,6 +4,14 @@
 * <del>Installa setuptools e pip [guida](http://www.pip-installer.org/en/latest/installing.html)</del> Non piu necessario da Python 3.4+ o 2.7.9+
 * <del>Aggiungere C:\Python27;C:\Python27\Scripts al PATH</del> Non piu necessario, vedi [LINK](http://stackoverflow.com/a/17245543/66629)
 
+### Utilizzo di PIP
+
+```
+py -m pip
+```
+
+[REF](https://stackoverflow.com/a/48364163/66629)
+
 ### Utilizzo di PIP dietro ad un proxy
 
 ```
