@@ -1,3 +1,11 @@
+### Run from Docker
+
+```
+docker run --hostname myrabbit --name myrabbit --detach --rm --publish 5672:5672 --publish 15672:15672 rabbitmq:3.7-management
+docker logs myrabbit
+docker container stop myrabbit
+```
+
 ### Setup iniziale
 
 * Installa [ErLang](http://erlang.org/download/otp_win64_20.2.exe) ([Quale versione?](https://www.rabbitmq.com/which-erlang.html))
