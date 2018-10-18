@@ -25,14 +25,24 @@ Aggiungi https://nuget.smbsrc.net/  in Visual Studio `Tools -> Options -> Debugg
 
 ### Keyboard shortcut
 
-* `Ctrl + ,` Navigate To
-* `F12` Goto definition
-* `Ctrl + .` Open light bulb (when visible)
-* `Ctrl + K, Ctrl + C` Comment, `Ctrl + K, Ctrl + U` Uncomment
+* `Ctrl + .` quick context action (lightbulb)
+* `Ctrl + 1` open goto anything bar
+    * `t` type
+* `Alt + Shift + +` / `Alt + Shift + -` expand/shrink selection
+* `Ctrl + e, v` duplicate line
+* `Ctrl + K, C` /`Ctrl + K, U` comment/uncomment
 * `Ctrl + ]` Goto matching brackets, `Ctrl + Shift + ]` Select text in brackets
-* `Shift+F12` Find Usages. `F8` / `Shift + F8` move next/previous
+* `F12` Goto definition
+* `Shift+F12` Find all references
+    * `F8` / `Shift + F8` move next/previous
 * `Ctrl + -` / `Ctrl + Shift + -` Navigate backward/forward
-* `Ctrl + I` Incremental search current file, `F3` to find next, `Esc` to cancel
+* `Ctrl + I` Incremental search current file
+    * `F3` to find next
+    * `Esc` to cancel
+* `CTRL + K, I` Display quick info
+* `Ctrl + Shift + Space` parameter info
 * `Shift + Alt + Enter` Full screen code
-* `CTRL + K, CTRL + I` Display quick info
+* `Ctrl + r, r` rename
+* `Ctrl + m, l` expand all regions
+* `Ctrl, [, s` locate in solution explorer
 
