@@ -2,6 +2,7 @@
 
 * Navigation
     * `F12` Goto definition
+    * `Ctrl + F12` Find all implementations
     * `Shift + F12` Find all references
         * `F8` / `Shift + F8` move next/previous
     * `Ctrl + -` / `Ctrl + Shift + -` Navigate backward/forward
