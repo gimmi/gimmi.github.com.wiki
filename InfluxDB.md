@@ -25,6 +25,6 @@ Some query
 ```
 CREATE DATABASE mydb
 USE mydb
-SELECT * FROM myequipment
 SELECT * FROM myequipment ORDER BY time DESC LIMIT 30
+DROP DATABASE mydb
 ```
