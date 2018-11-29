@@ -11,3 +11,20 @@ SET INFLUXDB_DATA_DIR=%INFLUXDB_HOME%\data
 SET INFLUXDB_DATA_WAL_DIR=%INFLUXDB_HOME%\wal
 start /MAX /D %INFLUXDB_HOME% influxd.exe
 ```
+
+### Queries
+
+Connect via CLI
+
+```
+.\influx.exe -precision rfc3339
+```
+
+Some query
+
+```
+CREATE DATABASE mydb
+USE mydb
+SELECT * FROM myequipment
+SELECT * FROM myequipment ORDER BY time DESC LIMIT 30
+```
