@@ -23,8 +23,11 @@ Connect via CLI
 Some query
 
 ```
+SHOW DATABASES
 CREATE DATABASE mydb
 USE mydb
-SELECT * FROM myequipment ORDER BY time DESC LIMIT 30
+SHOW MEASUREMENTS
+SELECT * FROM myequipment WHERE name = 'MAIN.COUNTER' ORDER BY time DESC LIMIT 30
+DROP MEASUREMENT myequipment
 DROP DATABASE mydb
 ```
