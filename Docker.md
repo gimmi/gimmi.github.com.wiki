@@ -17,5 +17,5 @@ docker image ls
 ### Mount host directory
 
 ```
-docker run --rm --volume=C:/Users/dev/Temp:/data alpine ls /data
+docker run --rm --volume=C:/Users/dev/Temp:/data alpine ls -al /data
 ```
