@@ -19,3 +19,9 @@ docker image ls
 ```
 docker run --rm --volume=C:/Users/dev/Temp:/data alpine ls -al /data
 ```
+
+### Image for .NET Core
+
+```
+docker run --rm microsoft/dotnet:2.1-runtime dotnet --info
+```
