@@ -25,3 +25,10 @@ docker run --rm --volume=C:/Users/dev/Temp:/data alpine ls -al /data
 ```
 docker run --rm microsoft/dotnet:2.1-runtime dotnet --info
 ```
+
+### Setup Alpine Docker Host
+
+* Login with user `root` without password
+* Run `setup-alpine` to install it
+* Enable root ssh access by editing `/etc/ssh/sshd_config` and adding `PermitRootLogin yes` [REF](https://askubuntu.com/a/489034)
+* Setup Docker by following [THIS](https://wiki.alpinelinux.org/wiki/Docker)
