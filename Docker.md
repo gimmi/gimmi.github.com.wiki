@@ -52,4 +52,4 @@ docker run --rm --name=mycontainer alpine echo "Hello from Docker Container"
 tail /var/log/messages
 ```
 
-See [REF](https://stackoverflow.com/a/37012290/66629)
+See [REF](https://docs.docker.com/config/containers/logging/syslog/), [REF](https://stackoverflow.com/a/37012290/66629)
