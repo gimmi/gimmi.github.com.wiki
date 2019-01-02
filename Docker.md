@@ -28,6 +28,7 @@ docker run --rm microsoft/dotnet:2.1-runtime dotnet --info
 
 ### Setup Alpine Docker Host
 
+* Download the "virtual" distribution [HERE](https://alpinelinux.org/downloads/)
 * Login with user `root` without password
 * Run `setup-alpine` to install it
 * Enable root ssh access by editing `/etc/ssh/sshd_config` and adding `PermitRootLogin yes` [REF](https://askubuntu.com/a/489034)
