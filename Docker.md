@@ -34,3 +34,22 @@ docker run --rm microsoft/dotnet:2.1-runtime dotnet --info
 * Enable root ssh access by editing `/etc/ssh/sshd_config` and adding `PermitRootLogin yes` [REF](https://askubuntu.com/a/489034)
 * Setup Docker by following [THIS](https://wiki.alpinelinux.org/wiki/Docker)
 * Comment out the last line in file `/etc/inittab` to avoid log spamming [REF](https://bugs.alpinelinux.org/issues/9324)
+
+### Configure Syslog
+
+```sh
+vi /etc/docker/daemon.json
+{
+    "log-driver": "syslog",
+    "log-opts": {
+        "tag": "{{.DaemonName}}/{{.ImageName}}/{{.Name}}"
+    }
+}
+
+service docker restart
+docker info --format '{{.LoggingDriver}}'
+docker run --rm --name=mycontainer alpine echo "Hello from Docker Container"
+tail /var/log/messages
+```
+
+See [REF](https://stackoverflow.com/a/37012290/66629)
