@@ -20,10 +20,11 @@ docker image ls
 docker run --rm --volume=C:/Users/dev/Temp:/data alpine ls -al /data
 ```
 
-### Image for .NET Core
+### Some runtime environments
 
 ```
 docker run --rm microsoft/dotnet:2.1-runtime dotnet --info
+docker run --rm python:3.7-alpine3.7 python -VV
 ```
 
 ### Setup Alpine Docker Host
