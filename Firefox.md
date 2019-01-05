@@ -7,6 +7,7 @@
 
 * Imposta `extensions.pocket.enabled=false` in `about:config`
 * Imposta `extensions.screenshots.disabled=true` in `about:config`
+* Imposta `reader.parse-on-load.enabled=false` in `about:config`
 
 ### Certificati di Windows
 
