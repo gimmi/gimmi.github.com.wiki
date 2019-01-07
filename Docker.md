@@ -32,6 +32,7 @@ docker run --rm python:3.7-alpine3.7 python -VV
 * Download the "virtual" distribution [HERE](https://alpinelinux.org/downloads/)
 * Login with user `root` without password
 * Run `setup-alpine` to install it
+    * When asked, select `sys` mode
 * Enable root ssh access by editing `/etc/ssh/sshd_config` and adding `PermitRootLogin yes` [REF](https://askubuntu.com/a/489034)
 * Setup Docker by following [THIS](https://wiki.alpinelinux.org/wiki/Docker)
 * Comment out the last line in file `/etc/inittab` to avoid log spamming [REF](https://bugs.alpinelinux.org/issues/9324)
