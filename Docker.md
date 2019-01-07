@@ -36,8 +36,21 @@ docker run --rm python:3.7-alpine3.7 python -VV
 * Enable root ssh access by editing `/etc/ssh/sshd_config` and adding `PermitRootLogin yes` [REF](https://askubuntu.com/a/489034)
 * Setup Docker by following [THIS](https://wiki.alpinelinux.org/wiki/Docker)
 * Comment out the last line in file `/etc/inittab` to avoid log spamming [REF](https://bugs.alpinelinux.org/issues/9324)
+* Setup corporate HTTP/HTTPS proxy if needed
 
-### Configure Syslog
+```sh
+setup-proxy http://my.proxy.com:80
+
+apk update
+apk add ca-certificates
+mv ./MyProxyRootCA.cer /usr/local/share/ca-certificates/
+update-ca-certificates
+
+# To confirm that the certificate has been added
+cat /etc/ssl/certs/ca-certificates.crt
+```
+
+* Configure Syslog
 
 ```sh
 vi /etc/docker/daemon.json
