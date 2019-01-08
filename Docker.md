@@ -14,6 +14,13 @@ docker image prune --all --force
 docker image ls
 ```
 
+### Copia immagini via file
+
+```
+docker image save --output=hello-world.tar hello-world
+docker image load --input=hello-world.tar
+```
+
 ### Mount host directory
 
 ```
