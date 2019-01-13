@@ -3,7 +3,7 @@
 * Scarica [mongodb-win32-x86_64-2008plus-ssl-latest.zip](http://downloads.mongodb.org/win32/mongodb-win32-x86_64-2008plus-ssl-latest.zip)
 * Unzip in `%USERPROFILE%\Tools\mongodb`
 * `mkdir %USERPROFILE%\Tools\mongodb\data`
-* crea il file `mkdir %USERPROFILE%\Tools\mongodb.cmd`
+* crea il file `%USERPROFILE%\Tools\mongodb.cmd`
 
 ```
 SET MONGODB_HOME=%~dp0mongodb
