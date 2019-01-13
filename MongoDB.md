@@ -7,7 +7,7 @@
 
 ```
 SET MONGODB_HOME=%~dp0mongodb
-start /MAX /D %MONGODB_HOME% bin\mongod.exe --dbpath data --nojournal
+start "MongoDB" /MAX /D "%MONGODB_HOME%" "%MONGODB_HOME%\bin\mongod.exe" --dbpath data --nojournal
 ```
 
 ## Installazione come servizio Windows
