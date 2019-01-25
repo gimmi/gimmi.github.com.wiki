@@ -60,6 +60,22 @@ reboot
 
 [LINK](http://www.raspberrypi.org/documentation/raspbian/updating.md)
 
+### Connessione al NAS (SMB share)
+
+```sh
+sudo apt-get update
+sudo apt-get install samba samba-common-bin smbclient cifs-utils
+
+# test connection to SMB share
+sudo mount -t cifs //fritz.nas/FRITZ.NAS/Inateck-Storage-01 /mnt/fritznas -o vers=1.0,username=nasuser,password=***
+sudo umount /mnt/fritznas
+
+# set connection to setup on boot
+sudo nano /etc/fstab
+//fritz.nas/FRITZ.NAS/Inateck-Storage-01 /mnt/fritznas cifs vers=1.0,username=nasuser,password=***,nofail,x-systemd.automount,x-systemd.requires=network-online.target,x-systemd.device-timeout=1 0
+sudo mount -av
+```
+
 ### Installazione BitTorrent client
 
 ```
