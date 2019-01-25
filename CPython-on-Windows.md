@@ -12,10 +12,21 @@ py -m pip
 
 [REF](https://stackoverflow.com/a/48364163/66629)
 
-### Utilizzo di PIP dietro ad un proxy
+### PIP behind corporate proxy
+
+* inspect config file locations and values
 
 ```
-SET https_proxy=http://ggherardi:secret@proxy.domain.it:8090
+pip config --verbose list
+```
+
+* Download [cacert.pem](https://curl.haxx.se/docs/caextract.html)
+* Append the custom certificates to file
+* Setup pip
+
+```
+pip config --user set global.cert C:\my\path\cacert.pem
+pip config --user set global.proxy http://ggherardi:secret@proxy.domain.it:8090
 ```
 
 ### Installazione dei pacchetti nativi
