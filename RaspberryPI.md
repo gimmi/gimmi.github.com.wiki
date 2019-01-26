@@ -78,34 +78,28 @@ sudo mount -av
 
 ### Installazione BitTorrent client
 
-```
-apt-get install deluged deluge-console
-adduser --system --gecos "Deluge Bittorrent Client User" --disabled-password --group --home /opt/deluged deluged
+```sh
+sudo apt-get update
+sudo apt-get install transmission-daemon
+sudo systemctl stop transmission-daemon
 
-rm /etc/init.d/deluged
-rm /etc/default/deluged
-nano /etc/systemd/system/deluged.service
-    [Unit]
-    Description=Deluge Bittorrent Client Service
-    After=network-online.target
-    
-    [Service]
-    Type=simple
-    User=deluged
-    Group=deluged
-    ExecStart=/usr/bin/deluged --do-not-daemonize --config=/opt/deluged/config
-    Restart=on-failure
-    TimeoutStopSec=300
-    
-    [Install]
-    WantedBy=multi-user.target
+sudo nano /etc/transmission-daemon/settings.json
+{
+    "download-dir": "/mnt/fritznas/torrent",
+    "incomplete-dir": "/var/lib/transmission-daemon/downloads",
+    "incomplete-dir-enabled": true,
+    "rpc-username": "transmission",
+    "rpc-password": "***",
+    "rpc-whitelist-enabled": false,
+    "rpc-host-whitelist-enabled": false,
+    "speed-limit-up-enabled": true,
+}
 
-systemctl enable /etc/systemd/system/deluged.service
-systemctl start deluged.service
-systemctl status deluged.service
-deluge-console --config=/opt/deluged/config
-config --set max_upload_speed 10
+sudo systemctl start transmission-daemon
+
 ```
+
+Web interface is available here: http://raspberrypi:9091/transmission
 
 ### Server DLNA
 
