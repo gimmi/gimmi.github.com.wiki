@@ -17,8 +17,8 @@ docker image ls
 ### Copia immagini via file
 
 ```
-docker image save --output=hello-world.tar hello-world
-docker image load --input=hello-world.tar
+docker image save --output=archive.tar image1 image2
+docker image load --input=archive.tar
 ```
 
 ### Mount host directory
