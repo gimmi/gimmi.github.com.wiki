@@ -101,6 +101,17 @@ sudo systemctl start transmission-daemon
 
 Web interface is available here: http://raspberrypi:9091/transmission
 
+### Setup KODI in Raspbian Lite
+
+```
+sudo raspi-config
+# Advanced Options -> Memory Split -> 256
+
+sudo apt-get install -y kodi kodi-pvr-iptvsimple
+```
+
+Per fare in modo che kodi venga avviato al boot, segui [QUESTO](https://raspberrypi.stackexchange.com/a/81796/26996)
+
 ### Server DLNA
 
 ```
