@@ -27,6 +27,12 @@ docker image load --input=archive.tar
 docker run --rm --volume=C:/Users/dev/Temp:/data alpine ls -al /data
 ```
 
+### Check if a image is windows or linux
+
+```
+docker inspect --format "{{.Os}}" microsoft/dotnet:2.2-runtime
+```
+
 ### Some runtime environments
 
 ```
