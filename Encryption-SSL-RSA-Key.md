@@ -18,3 +18,4 @@ openssl rsa -pubout -in private_key.pem -out public_key.pem
 
 * [LINK](https://en.wikibooks.org/wiki/Cryptography/Generate_a_keypair_using_OpenSSL)
 * [Descrizione dei vari formati file (PEM, DER, PKCS, ...)](https://www.sslshopper.com/ssl-converter.html)
+* [Tools to bootstrap CAs, certificate requests, and signed certificates](https://github.com/square/certstrap)
