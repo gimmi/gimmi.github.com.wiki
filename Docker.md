@@ -33,6 +33,14 @@ docker run --rm --volume=C:/Users/dev/Temp:/data alpine ls -al /data
 docker inspect --format "{{.Os}}" microsoft/dotnet:2.2-runtime
 ```
 
+### Inspect image layers
+
+```
+docker run --rm -it -v /var/run/docker.sock:/var/run/docker.sock wagoodman/dive:latest hello-world
+```
+
+See [dive](https://github.com/wagoodman/dive)
+
 ### Some runtime environments
 
 ```
