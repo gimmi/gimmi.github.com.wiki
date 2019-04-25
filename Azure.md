@@ -5,8 +5,8 @@ Create file `az.ps1` in the `PATH`
 ```
 $ErrorActionPreference = "Stop"
 
-$Volume = (New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.azure").FullName
-$Volume += ':/root/.azure'
+$Volume = New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.azure"
+$Volume = $Volume.FullName + ':/root/.azure'
 $Params = @(
     'run',
     '-i',
