@@ -14,3 +14,9 @@ Get location of executable
 > (Get-Command notepad.exe).Path
 C:\WINDOWS\system32\notepad.exe
 ```
+
+Create directory if not exists
+
+```
+New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\MyNewdir"
+```
