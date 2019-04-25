@@ -15,6 +15,32 @@ Get location of executable
 C:\WINDOWS\system32\notepad.exe
 ```
 
+Wrap executables in powershell functions
+
+```
+$ErrorActionPreference = "Stop"
+
+function Install-NuGetTool($Id, $Version) {
+    $OutputDirectory = "$PSScriptRoot\packages"
+    $NuGetApp = (Get-Command -Name nuget -CommandType Application).Source
+    $NuGetArgs = @(
+        "install", $Id,
+        "-Version", $Version,
+        "-Verbosity", "quiet",
+        "-ForceEnglishOutput",
+        "-OutputDirectory", $OutputDirectory
+    )
+    & $NuGetApp $NuGetArgs
+    if ($LASTEXITCODE -ne 0) {
+        throw "NuGet invocation returned $LASTEXITCODE"
+    }
+
+    return "$OutputDirectory\$Id.$Version"
+}
+
+$GrpcTools = Install-NuGetTool -Id "Grpc.Tools" -Version "1.15.0"
+```
+
 Create directory if not exists
 
 ```
