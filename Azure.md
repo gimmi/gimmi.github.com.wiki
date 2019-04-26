@@ -40,15 +40,10 @@ az account show
 
 ### Regioni
 
-To list all available regions
-
-```
-az account list-locations
-```
-
 To set default location for all CLI commands
 
 ```
+az account list-locations
 az configure --defaults location=<location>
 ```
 
