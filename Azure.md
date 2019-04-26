@@ -62,3 +62,11 @@ az group create --name <name>
 az group list
 az configure --defaults group=<name>
 ```
+
+### Create Docker container registry
+
+```
+az acr create --name <name> --sku Basic
+```
+
+The container registry will be available at `<name>.azurecr.io`
