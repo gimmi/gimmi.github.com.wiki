@@ -3,7 +3,7 @@
 * Organization / Tenant / Active Directory entity
   * User
   * Subscription / Account: `az account list` - `az account set --subscription <subs id>`
-    * Resource Group: `az group list` - `az configure --defaults group=<group name>`
+    * Resource Group: `az group list`
       * Resource
 
 ### Run CLI with Docker
@@ -59,9 +59,10 @@ az configure --defaults location=<location>
 
 ### Resource Groups
 
-Create
+Create and set default
 
 ```
+az group create --name <name>
 az group list
-az group create --name <group name>
+az configure --defaults group=<name>
 ```
