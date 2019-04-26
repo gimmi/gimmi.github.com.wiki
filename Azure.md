@@ -69,4 +69,17 @@ az configure --defaults group=<name>
 az acr create --name <name> --sku Basic
 ```
 
-The container registry will be available at `<name>.azurecr.io`
+The container registry will be available at `<name>.azurecr.io`. To login from commandline, create a new "App Registration"
+
+* [Azure Portal](https://portal.azure.com/) > Azure Active Directory > App Registrations > New Registration
+  * Docker username will be the `Application (client) ID` that is a GUID
+* Certificates & secrets > New Client Secret
+  * The generated password is the Docker password
+* Go to container registry resource > Access control (IAM) > Role Assignment > Add > Add Role Assignment
+  * Grant `AclPush` and `AclPull` the the user
+
+```
+docker login --username <application client id> --password <password> <name>.azurecr.io
+docker tag hello-world:latest <name>.azurecr.io/hello-world:latest
+docker push <name>.azurecr.io/hello-world:latest
+```
