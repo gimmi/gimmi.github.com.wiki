@@ -47,10 +47,10 @@ az account list-locations
 az configure --defaults location=<location>
 ```
 
-|Azure Region   |CLI Name| Location (en) | Location (it) |
-|--- |--- |--- |--- |
-|North Europe   | `northeurope` | Ireland       | Irlanda       |
-|West Europe    | `westeurope` |Netherland    | Paesi Bassi   |
+|CLI Name| Location (en) | Location (it) |
+|--- |--- |--- |
+| `northeurope` | Ireland       | Irlanda       |
+| `westeurope` |Netherland    | Paesi Bassi   |
 
 ### Resource Groups
 
