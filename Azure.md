@@ -43,14 +43,15 @@ az account show
 To set default location for all CLI commands
 
 ```
-az account list-locations
+az account list-locations --output table
+
+DisplayName          Latitude    Longitude    Name
+-------------------  ----------  -----------  ------------------
+North Europe         53.3478     -6.2597      northeurope
+West Europe          52.3667     4.9          westeurope
+
 az configure --defaults location=<location>
 ```
-
-|CLI Name| Location (it) |
-|--- |--- |
-| `northeurope` | Irlanda       |
-| `westeurope` | Paesi Bassi   |
 
 ### Resource Groups
 
