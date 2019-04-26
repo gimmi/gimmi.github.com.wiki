@@ -29,3 +29,17 @@ Login
 az login
 az account show
 ```
+
+### Regioni
+
+To list all available regions
+
+```
+az account list-locations
+```
+
+|Azure Region   |CLI Name| Location (en) | Location (it) |
+|--- |--- |--- |--- |
+|North Europe   | northeurope | Ireland       | Irlanda       |
+|West Europe    | westeurope |Netherland    | Paesi Bassi   |
+
