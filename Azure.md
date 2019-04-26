@@ -56,3 +56,12 @@ az configure --defaults location=<location>
 |--- |--- |--- |--- |
 |North Europe   | `northeurope` | Ireland       | Irlanda       |
 |West Europe    | `westeurope` |Netherland    | Paesi Bassi   |
+
+### Resource Groups
+
+Create
+
+```
+az group list
+az group create --name <group name>
+```
