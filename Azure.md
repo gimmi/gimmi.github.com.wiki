@@ -38,6 +38,12 @@ To list all available regions
 az account list-locations
 ```
 
+To set default location for all CLI commands
+
+```
+az configure --defaults location=<location>
+```
+
 |Azure Region   |CLI Name| Location (en) | Location (it) |
 |--- |--- |--- |--- |
 |North Europe   | `northeurope` | Ireland       | Irlanda       |
@@ -47,6 +53,6 @@ az account list-locations
 
 * Organization / Tenant / Active Directory entity
   * User
-  * Subscription / Account: `az account list` - `az account set --subscription SUBS_ID`
+  * Subscription / Account: `az account list` - `az account set --subscription <subs id>`
     * Resource Group
       * Resource
