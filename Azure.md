@@ -1,3 +1,11 @@
+### Resource organization
+
+* Organization / Tenant / Active Directory entity
+  * User
+  * Subscription / Account: `az account list` - `az account set --subscription <subs id>`
+    * Resource Group
+      * Resource
+
 ### Run CLI with Docker
 
 Create file `az.ps1` in the `PATH`
@@ -48,11 +56,3 @@ az configure --defaults location=<location>
 |--- |--- |--- |--- |
 |North Europe   | `northeurope` | Ireland       | Irlanda       |
 |West Europe    | `westeurope` |Netherland    | Paesi Bassi   |
-
-### Resource organization
-
-* Organization / Tenant / Active Directory entity
-  * User
-  * Subscription / Account: `az account list` - `az account set --subscription <subs id>`
-    * Resource Group
-      * Resource
