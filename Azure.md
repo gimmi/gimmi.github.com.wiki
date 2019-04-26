@@ -40,6 +40,6 @@ az account list-locations
 
 |Azure Region   |CLI Name| Location (en) | Location (it) |
 |--- |--- |--- |--- |
-|North Europe   | northeurope | Ireland       | Irlanda       |
-|West Europe    | westeurope |Netherland    | Paesi Bassi   |
+|North Europe   | `northeurope` | Ireland       | Irlanda       |
+|West Europe    | `westeurope` |Netherland    | Paesi Bassi   |
 
