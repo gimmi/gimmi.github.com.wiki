@@ -43,3 +43,10 @@ az account list-locations
 |North Europe   | `northeurope` | Ireland       | Irlanda       |
 |West Europe    | `westeurope` |Netherland    | Paesi Bassi   |
 
+### Resource organization
+
+* Organization / Tenant / Active Directory entity
+  * User
+  * Subscription / Account: `az account list` - `az account set --subscription SUBS_ID`
+    * Resource Group
+      * Resource
