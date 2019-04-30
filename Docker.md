@@ -61,6 +61,7 @@ docker run --rm python:3.7-alpine3.7 python -VV
 * Setup Docker by following [THIS](https://wiki.alpinelinux.org/wiki/Docker)
 * Comment out the last line in file `/etc/inittab` to avoid log spamming [REF](https://bugs.alpinelinux.org/issues/9324)
 * Setup corporate HTTP/HTTPS proxy if needed
+    * Also check [this bug](https://bugs.alpinelinux.org/issues/8726)
 
 ```sh
 setup-proxy http://my.proxy.com:80
