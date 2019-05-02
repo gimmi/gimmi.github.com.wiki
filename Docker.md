@@ -1,7 +1,7 @@
 ### Cleanup
 
 ```
-docker system prune
+docker system prune --volumes
 ```
 
 Rimuove tutti i container spenti [REF](https://docs.docker.com/engine/reference/commandline/container_prune/)
