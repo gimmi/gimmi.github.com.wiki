@@ -46,3 +46,5 @@ Create directory if not exists
 ```
 New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\MyNewdir"
 ```
+
+* [Powershell Git Batch](https://gist.github.com/gimmi/66725adead5c459b0e3c56cce3e48d55)
