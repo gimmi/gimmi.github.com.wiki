@@ -2,6 +2,12 @@
 
 [Equivalent to AssemblyInfo in dotnet core/csproj](https://stackoverflow.com/a/42183749/66629)
 
+AssemblyInfo attributes can be passed via commandline, even via `dotnet publish` (this is an undocumented feature)
+
+```
+dotnet publish .\src\MySolution.sln --configuration Release /property:InformationalVersion=XOXOXOX
+```
+
 ### Debug sln
 
 ```
