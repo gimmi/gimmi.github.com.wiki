@@ -14,7 +14,7 @@ will crate a file `MySolution.sln.metaproj` that is the solution converted to ms
 ### Debug proj files
 
 ```
-msbuild MyProj.csproj /preprocess:MyProj.proj
+msbuild MyProj.csproj /preprocess:Output.proj
 ```
 
 
