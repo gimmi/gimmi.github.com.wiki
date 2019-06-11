@@ -78,6 +78,12 @@ update-ca-certificates
 # To confirm that the certificate has been added
 cat /etc/ssl/certs/ca-certificates.crt
 ```
+* Check and set timer
+
+```
+date --utc -Iseconds
+date --utc --set 11:43:40
+```
 
 * Configure Syslog
 
