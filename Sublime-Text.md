@@ -1,6 +1,6 @@
 ### Settings
 
-```
+```json
 {
     "ignored_packages":[ "Vintage" ],
     "save_on_focus_lost": true,
@@ -22,7 +22,7 @@
 * Installa "Markdown Preview"
 * Imposta i Setting di utente
 
-```
+```json
 {
     "enabled_parsers": ["markdown"],
     "css": "http://gianmarco.gherardi.me/markdown.css",
