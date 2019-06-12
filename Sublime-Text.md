@@ -26,7 +26,10 @@
 {
     "enabled_parsers": ["markdown"],
     "css": "http://gianmarco.gherardi.me/markdown.css",
-    "markdown_extensions": []
+    "markdown_extensions": [
+        "pymdownx.superfences",
+        "markdown.extensions.tables"
+    ]
 }
 ```
 
