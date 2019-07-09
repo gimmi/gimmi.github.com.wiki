@@ -8,10 +8,24 @@ git config --global alias.tree "log --graph --decorate --pretty=oneline --abbrev
 
 #### Configurazione
 
+Visualizzare configurazione
+
+```
+git config --list --show-origin
+```
+
+aggiungere parametri
+
 ```
 git config --global core.autocrlf false
 git config --global user.name "Gian Marco Gherardi"
 git config --global user.email "YOUR EMAIL ADDRESS"
+```
+
+impostare proxy specifico per url [SRC](https://gist.github.com/evantoli/f8c23a37eb3558ab8765)
+
+```
+git config --global http.https://domain.com.proxy http://proxyUsername:proxyPassword@proxy.server.com:port
 ```
 
 ### Uso di SourceGear DiffMerge
