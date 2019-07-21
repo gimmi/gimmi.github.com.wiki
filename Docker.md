@@ -104,3 +104,21 @@ tail /var/log/messages
 ```
 
 See [REF](https://docs.docker.com/config/containers/logging/syslog/), [REF](https://stackoverflow.com/a/37012290/66629)
+
+### Aggregate logging
+
+### fluentd
+
+* Is a logging driver included in docker installation
+
+```sh
+vi /etc/docker/daemon.json
+{
+  "log-driver": "fluentd",
+  "log-opts": {
+    "fluentd-address": "fluentdhost:24224"
+  }
+}
+```
+
+* [Docker Docs](https://docs.docker.com/config/containers/logging/fluentd/)
