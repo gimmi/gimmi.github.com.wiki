@@ -109,16 +109,49 @@ See [REF](https://docs.docker.com/config/containers/logging/syslog/), [REF](http
 
 ### fluentd
 
-* Is a logging driver included in docker installation
+* Create configuration for fluentd
 
-```sh
-vi /etc/docker/daemon.json
-{
-  "log-driver": "fluentd",
-  "log-opts": {
-    "fluentd-address": "fluentdhost:24224"
-  }
-}
+```
+vi /root/experiments/fluent.conf
+
+<source>
+  @type forward
+  port 24224
+  bind 0.0.0.0
+</source>
+
+# Output to stdout
+<match **>
+  @type stdout
+</match>
+
+# forward to another fluentd instance
+<match **>
+  @type forward
+  <server>
+    host 192.168.1.3
+    port 24224
+  </server>
+</match>
 ```
 
-* [Docker Docs](https://docs.docker.com/config/containers/logging/fluentd/)
+* Run fluentd
+
+```
+docker run --rm -it \
+    -p 24224:24224 \
+    -p 24224:24224/udp \
+    -v /root/experiments/fluent.conf:/fluentd/etc/fluent.conf \
+    fluent/fluentd:latest
+```
+
+* Test configuration by sending some `echo something`
+
+```
+docker run --rm -it \
+    --log-driver=fluentd \
+    --log-opt tag="docker.hostname.{{.Name}}" \
+    alpine \
+    sh
+```
+
