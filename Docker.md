@@ -55,6 +55,36 @@ docker run --rm microsoft/dotnet:2.1-runtime dotnet --info
 docker run --rm python:3.7-alpine3.7 python -VV
 ```
 
+### Install portainer
+
+```
+docker volume create portainer_data
+docker run -d \
+    --name=portainer \
+    --restart unless-stopped \
+    -p 9000:9000 \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v portainer_data:/data \
+    portainer/portainer
+```
+
+To manage remote docker hosts:
+
+* Expose docker daemon api to tcp
+
+```
+vi /etc/docker/daemon.json
+{
+  "hosts": ["unix:///var/run/docker.sock", "tcp://0.0.0.0:2375"]
+}
+```
+
+* Add endpoint
+    * Name: remote_dockerhost
+    * Url: 192.168.1.110:2375
+    * Public IP: 192.168.1.110
+
+
 ### Setup Alpine Docker Host
 
 * Download the "virtual" distribution [HERE](https://alpinelinux.org/downloads/)
