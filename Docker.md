@@ -1,3 +1,7 @@
+### Install only client tool on windows
+
+* Download latest zip from [HERE](https://download.docker.com/win/static/stable/x86_64/)
+
 ### Cleanup
 
 ```
