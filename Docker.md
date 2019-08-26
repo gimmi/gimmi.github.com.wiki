@@ -57,6 +57,8 @@ See [dive](https://github.com/wagoodman/dive)
 ```
 docker run --rm microsoft/dotnet:2.1-runtime dotnet --info
 docker run --rm python:3.7-alpine3.7 python -VV
+
+docker run -it --rm --volume=C:/Users/dev/Temp:/data mcr.microsoft.com/dotnet/core/runtime:2.2 bash
 ```
 
 ### Install portainer
