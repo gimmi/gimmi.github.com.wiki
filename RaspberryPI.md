@@ -55,6 +55,7 @@ Riavvia con `reboot`
 apt-get update
 apt-get upgrade
 apt-get dist-upgrade
+apt autoremove
 reboot
 ```
 
