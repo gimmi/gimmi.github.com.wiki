@@ -1,6 +1,30 @@
 ### Install only client tool on windows
 
+* Ensure "Container" windows feature is activate
 * Download latest zip from [HERE](https://download.docker.com/win/static/stable/x86_64/)
+* Unzip in `C:\docker\bin`
+* Create dir `C:\docker\data`
+* Create file `C:\docker\daemon.json`
+
+```json
+{
+  "debug": true
+}
+```
+
+* Run from an **ADMIN** prompt
+
+```
+.\bin\dockerd.exe --config-file C:\docker\daemon.json --data-root C:\docker\data
+```
+
+* Run from another **ADMIN** prompt
+
+```
+.\bin\docker.exe run --isolation=process -it microsoft/nanoserver cmd
+```
+
+See [THIS](https://github.com/docker/for-win/issues/1822#issuecomment-387112406)
 
 ### Cleanup
 
