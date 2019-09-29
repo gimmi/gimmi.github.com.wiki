@@ -1,6 +1,6 @@
 ### Installation on Windows 10, without Hyper-V
 
-See [THIS](https://docs.docker.com/install/windows/docker-ee/#use-a-script-to-install-docker-ee) and [THIS}(https://www.kauffmann.nl/2019/03/04/how-to-install-docker-on-windows-10-without-hyper-v/)
+See [THIS](https://docs.docker.com/install/windows/docker-ee/#use-a-script-to-install-docker-ee) and [THIS](https://www.kauffmann.nl/2019/03/04/how-to-install-docker-on-windows-10-without-hyper-v/)
 * Run from another **ADMIN** prompt
 
 ```
