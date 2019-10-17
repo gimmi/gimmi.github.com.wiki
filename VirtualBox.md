@@ -1,3 +1,9 @@
+### Convert VirtualBox to Hyper-V
+
+```
+"C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" clonemedium --format VHD "C:\temp\virtualbox.vdi" "C:\temp\hyperv.vhd"
+```
+
 ### Ubuntu guest additions
 
 ```
