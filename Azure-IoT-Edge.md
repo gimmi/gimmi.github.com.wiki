@@ -1,8 +1,11 @@
-### Install on HyperV
+### Install on Hyper-V
 
 * Download Ubuntu Server 18.04
-* Create new Generation2 VM on HyperV
+* Create new Gen 2 VM on Hyper-V
   * Once created go to Settings => Security => Secure Boot => Microsoft UEFI Certificate Authority
+* Install Ubuntu
+  * Enable `ssh` when asked
+* Login with SSH
 * Follow [THIS](https://docs.microsoft.com/it-it/azure/iot-edge/how-to-install-iot-edge-linux)
 * To set HTTP proxy follow [THIS](https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-configure-proxy-on-ubuntu-18-04/)
 * To add CA cert follow [THIS](https://www.techrepublic.com/article/how-to-install-ca-certificates-in-ubuntu-server/)
