@@ -1,3 +1,24 @@
+### Setup docker registry proxy
+
+**still not working**
+
+* See [THIS](https://github.com/docker/distribution/issues/3038) bug
+* See [THIS](https://docs.docker.com/registry/recipes/mirror/)
+* See [THIS](https://stackoverflow.com/questions/29900351/) and [THIS](https://stackoverflow.com/questions/30930847)
+
+```
+docker volume create registry
+docker run -d \
+    --name registry \
+    --restart unless-stopped \
+    -p 5000:5000 \
+    -v registry:/var/lib/registry \
+    -e REGISTRY_PROXY_REMOTEURL=https://my.azurecr.io \
+    -e REGISTRY_PROXY_USERNAME=me \
+    -e REGISTRY_PROXY_PASSWORD=secret \
+     registry:2
+```
+
 ### Installation on Windows 10, without Hyper-V
 
 See [THIS](https://docs.docker.com/install/windows/docker-ee/#use-a-script-to-install-docker-ee) and [THIS](https://www.kauffmann.nl/2019/03/04/how-to-install-docker-on-windows-10-without-hyper-v/)
