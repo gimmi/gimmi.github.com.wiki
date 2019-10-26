@@ -1,10 +1,10 @@
-### Setup docker registry proxy
-
-**still not working**
+### Setup docker registry as proxy
 
 * See [THIS](https://github.com/docker/distribution/issues/3038) bug
 * See [THIS](https://docs.docker.com/registry/recipes/mirror/)
 * See [THIS](https://stackoverflow.com/questions/29900351/) and [THIS](https://stackoverflow.com/questions/30930847)
+
+Run the registry on `host1`
 
 ```
 docker volume create registry
@@ -18,6 +18,28 @@ docker run -d \
     -e REGISTRY_PROXY_PASSWORD=secret \
      registry:2
 ```
+
+Configure the insecure registry on the host that need to use the registry:
+
+```
+vi /etc/docker/daemon.json
+{
+  "insecure-registries" : ["host1:5000"]
+}
+```
+
+To pull the image `my.azurecr.io/foo/bar:latest` use the following command
+
+```
+docker pull host1:5000/foo/bar:latest
+```
+
+Verify that the image is cached with the following command
+
+```
+curl http://localhost:5000/v2/_catalog
+```
+
 
 ### Installation on Windows 10, without Hyper-V
 
