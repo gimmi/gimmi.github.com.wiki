@@ -13,6 +13,7 @@ docker run -d \
     --restart unless-stopped \
     -p 5000:5000 \
     -v registry:/var/lib/registry \
+    -e HTTPS_PROXY=http://corporate.proxy.if.needed.com:80 \
     -e REGISTRY_PROXY_REMOTEURL=https://my.azurecr.io \
     -e REGISTRY_PROXY_USERNAME=me \
     -e REGISTRY_PROXY_PASSWORD=secret \
