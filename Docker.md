@@ -69,6 +69,11 @@ Rimuove tutte le immagini non utilizzate [REF](https://docs.docker.com/engine/re
 docker image prune --all --force
 docker image ls
 ```
+### Get log file location
+
+```
+docker inspect --format='{{.LogPath}}' $INSTANCE_ID
+```
 
 ### Copia immagini via file
 
