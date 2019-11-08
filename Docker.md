@@ -91,7 +91,7 @@ docker run --rm --volume=C:/Users/dev/Temp:/data alpine ls -al /data
 ### Check if a image is windows or linux
 
 ```
-docker inspect --format "{{.Os}}" microsoft/dotnet:2.2-runtime
+docker inspect --format "{{.Os}}" mcr.microsoft.com/dotnet/core/runtime:2.2
 ```
 
 ### Inspect image layers
