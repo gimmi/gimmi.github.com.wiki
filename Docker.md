@@ -231,7 +231,7 @@ docker run --rm -it \
     -p 24224:24224 \
     -p 24224:24224/udp \
     -v /root/experiments/fluent.conf:/fluentd/etc/fluent.conf \
-    fluent/fluentd:latest
+    fluent/fluentd:v1.7-1
 ```
 
 * Test configuration by sending some `echo something`
