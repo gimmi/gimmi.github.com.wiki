@@ -205,8 +205,6 @@ vi /root/experiments/fluent.conf
 
 <source>
   @type forward
-  port 24224
-  bind 0.0.0.0
 </source>
 
 # Output to stdout
@@ -234,13 +232,14 @@ docker run --rm -it \
     fluent/fluentd:v1.7-1
 ```
 
-* Test configuration by sending some `echo something`
+* Test configuration
 
 ```
 docker run --rm -it \
+    --name mycontainer \
     --log-driver=fluentd \
     --log-opt tag="docker.hostname.{{.Name}}" \
     alpine \
-    sh
+    echo 'Some thing'
 ```
 
