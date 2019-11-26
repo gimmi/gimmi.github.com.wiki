@@ -53,6 +53,12 @@ docker run --isolation=process --rm hello-world
 ### Cleanup
 
 ```
+docker system df --verbose
+```
+
+Visualizza informazioni relative allo spazio occupato
+
+```
 docker system prune -a --volumes
 ```
 
