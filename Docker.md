@@ -41,6 +41,11 @@ Verify that the image is cached with the following command
 curl http://localhost:5000/v2/_catalog
 ```
 
+### Inspect Docker registry
+
+```
+curl -u 'username:password' https://myrepo.azurecr.io/v2/_catalog
+```
 
 ### Installation on Windows 10, without Hyper-V
 
