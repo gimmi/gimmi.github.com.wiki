@@ -218,6 +218,7 @@ vi /root/experiments/fluent.conf
   @type forward
 </source>
 
+# for tag=json parse log entry as JSON
 <filter json>
   @type parser
   key_name log
