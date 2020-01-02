@@ -218,18 +218,20 @@ vi /root/experiments/fluent.conf
   @type forward
 </source>
 
-# Output to stdout
+<filter json>
+  @type parser
+  key_name log
+  reserve_data true
+  remove_key_name_field true
+  <parse>
+    @type json
+    # time_key t
+    # time_format %iso8601
+  </parse>
+</filter>
+
 <match **>
   @type stdout
-</match>
-
-# forward to another fluentd instance
-<match **>
-  @type forward
-  <server>
-    host 192.168.1.3
-    port 24224
-  </server>
 </match>
 ```
 
