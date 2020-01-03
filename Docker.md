@@ -205,9 +205,7 @@ tail /var/log/messages
 
 See [REF](https://docs.docker.com/config/containers/logging/syslog/), [REF](https://stackoverflow.com/a/37012290/66629)
 
-### Aggregate logging
-
-### fluentd
+### Aggregate container loggingwith fluentd
 
 * Create configuration for fluentd
 
