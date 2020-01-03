@@ -246,14 +246,25 @@ docker run --rm -it \
     fluent/fluentd:v1.7-1
 ```
 
-* Test configuration
+* Test raw log entry
 
 ```
 docker run --rm -it \
-    --name mycontainer \
-    --log-driver=fluentd \
-    --log-opt tag="docker.hostname.{{.Name}}" \
+    --name container_with_raw_logs \
+    --log-driver fluentd \
+    --log-opt tag=raw \
     alpine \
     echo 'Some thing'
+```
+
+* Test JSON log entry
+
+```
+docker run --rm -it \
+    --name container_with_json_logs \
+    --log-driver fluentd \
+    --log-opt tag=json \
+    alpine \
+    echo '{\"t\":\"2020-01-03T08:48:34.5328711Z\",\"m\":\"Hello World\"}'
 ```
 
