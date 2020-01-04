@@ -231,6 +231,9 @@ vi /root/experiments/fluent.conf
 
 <match **>
   @type stdout
+  # <format>
+  #   @type json
+  # </format>
 </match>
 ```
 
