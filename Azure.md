@@ -13,14 +13,18 @@ Create file `az.ps1` in the `PATH`
 ```
 $ErrorActionPreference = "Stop"
 
-$Volume = New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.azure"
-$Volume = $Volume.FullName + ':/root/.azure'
+$SettingsVol = New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.azure"
+$SettingsVol = $SettingsVol.FullName + ':/root/.azure'
+$TmpVol = New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\Temp\azdata"
+$TmpVol = $TmpVol.FullName + ':/data'
 $Params = @(
     'run',
     '-i',
     '-t',
     '--rm',
-    '--volume', $Volume,
+    '--volume', $SettingsVol,
+    '--volume', $TmpVol,
+    '--env', 'HTTPS_PROXY=http://my.proxy.com:80',
     'mcr.microsoft.com/azure-cli'
 )
 if ($args.Count -gt 0) {
