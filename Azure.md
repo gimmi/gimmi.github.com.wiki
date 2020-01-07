@@ -25,6 +25,7 @@ $Params = @(
     '--volume', $SettingsVol,
     '--volume', $TmpVol,
     '--env', 'HTTPS_PROXY=http://my.proxy.com:80',
+    '--env', 'REQUESTS_CA_BUNDLE=/data/ca-certificates.crt',
     'mcr.microsoft.com/azure-cli'
 )
 if ($args.Count -gt 0) {
