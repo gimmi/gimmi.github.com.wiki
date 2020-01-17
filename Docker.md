@@ -269,3 +269,17 @@ docker run --rm -it \
     echo '{\"t\":\"2020-01-03T08:48:34.5328711Z\",\"m\":\"Hello World\"}'
 ```
 
+* Use Fluent-Bit
+
+```
+docker run --rm -it \
+  -p 24224:24224 -p 24224:24224/udp \
+  fluent/fluent-bit \
+  /fluent-bit/bin/fluent-bit -i forward -o stdout
+
+docker run --rm -it \
+  --log-driver fluentd --log-opt tag=raw --log-opt fluentd-address=127.0.0.1:24224 \
+  alpine \
+  echo 'Some thing'
+```
+
