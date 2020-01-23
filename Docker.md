@@ -221,6 +221,7 @@ vi /root/experiments/fluent.conf
   @type parser
   key_name log
   reserve_data true
+  reserve_time true
   remove_key_name_field true
   <parse>
     @type json
@@ -254,6 +255,7 @@ docker run --rm -it \
     --name container_with_raw_logs \
     --log-driver fluentd \
     --log-opt tag=raw \
+    --log-opt fluentd-sub-second-precision=true \
     alpine \
     echo 'Some thing'
 ```
@@ -265,6 +267,7 @@ docker run --rm -it \
     --name container_with_json_logs \
     --log-driver fluentd \
     --log-opt tag=json \
+    --log-opt fluentd-sub-second-precision=true \
     alpine \
     echo '{\"t\":\"2020-01-03T08:48:34.5328711Z\",\"m\":\"Hello World\"}'
 ```
@@ -278,7 +281,7 @@ docker run --rm -it \
   /fluent-bit/bin/fluent-bit -i forward -o stdout
 
 docker run --rm -it \
-  --log-driver fluentd --log-opt tag=raw --log-opt fluentd-address=127.0.0.1:24224 \
+  --log-driver fluentd --log-opt tag=raw --log-opt fluentd-address=127.0.0.1:24224 --log-opt fluentd-sub-second-precision=true \
   alpine \
   echo 'Some thing'
 ```
