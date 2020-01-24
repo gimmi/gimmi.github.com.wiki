@@ -227,6 +227,7 @@ vi /root/experiments/fluent.conf
     @type json
     # time_key t
     # time_format %iso8601
+    # utc
   </parse>
 </filter>
 
