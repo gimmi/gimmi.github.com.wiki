@@ -24,7 +24,7 @@ will crate a file `MySolution.sln.metaproj` that is the solution converted to ms
 With `dotnet` tool
 
 ```
-dotnet msbuild -preprocess > ./Output.proj
+dotnet msbuild -preprocess > msbuild.xml
 ```
 
 With plain `msbuild`
