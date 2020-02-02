@@ -21,6 +21,14 @@ will crate a file `MySolution.sln.metaproj` that is the solution converted to ms
 
 ### Debug proj files
 
+With `dotnet` tool
+
+```
+dotnet msbuild -preprocess > ./Output.proj
+```
+
+With plain `msbuild`
+
 ```
 msbuild MyProj.csproj /preprocess:Output.proj
 ```
