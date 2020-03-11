@@ -1,7 +1,7 @@
 ### Setup VirtualBox as a service
 
 * Install [VBoxVmService](https://github.com/onlyfang/VBoxVmService) in `C:\VMs\VBoxVmService`
-* Add system wide env var VBOX_USER_HOME=C:\VMs\.VirtualBox
+* Add system wide env var `VBOX_USER_HOME=C:\VMs\.VirtualBox`
 * Move the content of `%HOME%\.VirtualBox` in `VBOX_USER_HOME`
 * Edit the window service `VBoxVmService` to run at startup with user `hil-dspace`
 * Edit `C:\VMs\VBoxVmService\VBoxVmService.ini`
