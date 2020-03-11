@@ -1,3 +1,25 @@
+### Setup VirtualBox as a service
+
+* Install [VBoxVmService](https://github.com/onlyfang/VBoxVmService) in `C:\VMs\VBoxVmService`
+* Add system wide env var VBOX_USER_HOME=C:\VMs\.VirtualBox
+* Move the content of `%HOME%\.VirtualBox` in `VBOX_USER_HOME`
+* Edit the window service `VBoxVmService` to run at startup with user `hil-dspace`
+* Edit `C:\VMs\VBoxVmService\VBoxVmService.ini`
+
+```
+[Settings]
+VBOX_USER_HOME=C:\VMs\.VirtualBox
+RunWebService=no
+PauseShutdown=5000
+
+[Vm0]
+VmName=dockerhost
+ShutdownMethod=acpipowerbutton
+AutoStart=yes
+```
+
+* Create a link to `C:\VMs\VBoxVmService\VmServiceTray.exe` in `shell:common startup`
+
 ### Convert VirtualBox to Hyper-V
 
 ```
