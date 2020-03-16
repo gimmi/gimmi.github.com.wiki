@@ -17,7 +17,7 @@ py -m pip
 * inspect config file locations and values
 
 ```
-pip config --verbose list
+py -mpip config --verbose list
 ```
 
 * Download [cacert.pem](https://curl.haxx.se/docs/caextract.html)
@@ -25,8 +25,8 @@ pip config --verbose list
 * Setup pip
 
 ```
-pip config --user set global.cert C:\my\path\cacert.pem
-pip config --user set global.proxy http://ggherardi:secret@proxy.domain.it:8090
+py -mpip config --user set global.cert "C:\my\path\cacert.pem"
+py -mpip config --user set global.proxy "http://ggherardi:secret@proxy.domain.it:8090"
 ```
 
 ### Installazione dei pacchetti nativi
