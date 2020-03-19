@@ -1,6 +1,7 @@
-### Abilitare ping
+### Useful network settings
 
-See [THIS](https://kb.iu.edu/d/aopy)
+* Make network adapter a "Private" network: [LINK](https://www.sevenforums.com/tutorials/71408-unidentified-networks-set-private-public.html)
+* Enable ping: [LINK](https://kb.iu.edu/d/aopy)
 
 ### Port forwarding
 
