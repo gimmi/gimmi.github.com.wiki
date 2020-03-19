@@ -1,3 +1,7 @@
+### Abilitare ping
+
+See [THIS](https://kb.iu.edu/d/aopy)
+
 ### Port forwarding
 
 ```
