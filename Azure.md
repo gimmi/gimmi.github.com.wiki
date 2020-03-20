@@ -2,7 +2,7 @@
 
 * Organization / Tenant / Active Directory entity
   * User
-  * Subscription / Account: `az account show` - `az account list` - `az account set --subscription <subs id>`
+  * Subscription / Account: `az account show` - `az account list` - `az account set -s <subs id or name>`
     * Resource Group: `az group list`
       * Resource
 
