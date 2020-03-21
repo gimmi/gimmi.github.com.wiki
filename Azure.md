@@ -81,6 +81,14 @@ az storage account create \
     --sku Standard_LRS
 ```
 
+create storage container
+
+```
+az storage container create \
+    --name my-storage-container \
+    --account-name my_storageaccount
+```
+
 ### Create Docker container registry
 
 ```
