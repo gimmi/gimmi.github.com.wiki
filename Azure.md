@@ -45,6 +45,8 @@ az account show
 
 ### Regioni
 
+Per valutare la latenza: [LINK](http://azurespeedtest.azurewebsites.net/)
+
 To set default location for all CLI commands
 
 ```
