@@ -77,6 +77,12 @@ az configure --defaults group=my_group
 az storage account create --name my_storageaccount --resource-group my_group --location northeurope --sku Standard_LRS
 ```
 
+Per creare uno storage share (serve per cloud shell)
+
+```
+az storage share create --account-name my_storageaccount --name my_storageshare --quota 1
+```
+
 ### Create Docker container registry
 
 ```
