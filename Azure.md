@@ -70,7 +70,8 @@ az configure --defaults group=my_group
 
 ### Storage Accounts
 
-`Standard_LRS` is the least expensive replication option
+* `Standard_LRS` is the least expensive replication option
+* Name must be globally unique
 
 ```
 az storage account create --name my_storageaccount --resource-group my_group --location northeurope --sku Standard_LRS
