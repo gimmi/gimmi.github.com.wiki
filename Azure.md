@@ -89,6 +89,35 @@ az storage container create \
     --account-name my_storageaccount
 ```
 
+### Service Principal (Azure AD)
+
+Service principal are Azure AD entities that represent applications rather than users
+
+```
+az ad sp create-for-rbac --name http://my_serviceprincipal --skip-assignment
+
+{
+  "appId": "XXX", // Application (client) ID, client_id
+  "password": "XXX", // client_secret, save it for later use
+  "tenant": "XXX"
+}
+```
+
+Assign role to service principal
+
+```
+az role assignment list --all --assignee http://my_serviceprincipal
+
+az role assignment create \
+    --role 'Storage Blob Data Reader' \
+    --assignee http://my_serviceprincipal \
+    --scope /subscriptions/d0e4c69b-380b-47a2-82d0-1e6a0334d94f/resourceGroups/my_group/providers/Microsoft.Storage/storageAccounts/mysa4
+```
+
+`--scope` is the "resource ID" found in "Properties" of the resource (e.g. Storage account)
+
+See [HERE](https://github.com/gimmi/randomhacking/tree/master/dotnet/SpikeAzureStorageRest) for an example of how to use it in C#
+
 ### Create Docker container registry
 
 ```
