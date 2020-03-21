@@ -63,9 +63,9 @@ az configure --defaults location=northeurope
 Create and set default
 
 ```
-az group create --name <name> --location northeurope
+az group create --name my_group --location northeurope
 az group list
-az configure --defaults group=<name>
+az configure --defaults group=my_group
 ```
 
 ### Create Docker container registry
