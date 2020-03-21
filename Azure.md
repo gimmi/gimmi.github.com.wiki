@@ -68,6 +68,14 @@ az group list
 az configure --defaults group=my_group
 ```
 
+### Storage Accounts
+
+`Standard_LRS` is the least expensive replication option
+
+```
+az storage account create --name my_storageaccount --resource-group my_group --location northeurope --sku Standard_LRS
+```
+
 ### Create Docker container registry
 
 ```
