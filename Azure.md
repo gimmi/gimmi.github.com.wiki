@@ -63,7 +63,7 @@ az configure --defaults location=northeurope
 Create and set default
 
 ```
-az group create --name <name>
+az group create --name <name> --location northeurope
 az group list
 az configure --defaults group=<name>
 ```
