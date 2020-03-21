@@ -47,17 +47,15 @@ az account show
 
 Per valutare la latenza: [LINK](http://azurespeedtest.azurewebsites.net/)
 
+| Id          | Prices | Location                                         |
+|-------------|--------|--------------------------------------------------|
+| northeurope | Low    | [LINK](http://www.google.com/maps/place/53.3478,-6.2597) |
+| westeurope  | Hight  | [LINK](http://www.google.com/maps/place/52.3667,4.9)     |
+
 To set default location for all CLI commands
 
 ```
-az account list-locations --output table
-
-DisplayName          Latitude    Longitude    Name
--------------------  ----------  -----------  ------------------
-North Europe         53.3478     -6.2597      northeurope
-West Europe          52.3667     4.9          westeurope
-
-az configure --defaults location=<location>
+az configure --defaults location=northeurope
 ```
 
 ### Resource Groups
