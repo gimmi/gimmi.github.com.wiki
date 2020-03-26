@@ -1,3 +1,9 @@
+### Access host from docker container
+
+Use `host.docker.internal`
+
+[REF](https://stackoverflow.com/a/43541732/66629)
+
 ### Setup docker registry as proxy
 
 * See [THIS](https://github.com/docker/distribution/issues/3038) bug
