@@ -15,7 +15,21 @@ Get location of executable
 C:\WINDOWS\system32\notepad.exe
 ```
 
-Wrap executables in powershell functions
+### Download, unzip and run file
+
+```
+$ErrorActionPreference = "Stop"
+
+$ZipPath = Join-Path -Path $PSScriptRoot -ChildPath 'azcopy.zip'
+Invoke-WebRequest -Uri https://aka.ms/downloadazcopy-v10-windows -OutFile $ZipPath
+Expand-Archive -Path $ZipPath -DestinationPath $PSScriptRoot -Force
+$dirs = Get-ChildItem -Directory -Path $PSScriptRoot -Filter 'azcopy_windows_amd64_*'
+$AzCopyPath = Join-Path -Path $dirs[-1] -ChildPath 'azcopy.exe'
+echo $AzCopyPath
+& $AzCopyPath
+```
+
+### Wrap executables in powershell functions
 
 ```
 $ErrorActionPreference = "Stop"
