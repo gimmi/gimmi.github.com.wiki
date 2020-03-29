@@ -25,7 +25,6 @@ Invoke-WebRequest -Uri https://aka.ms/downloadazcopy-v10-windows -OutFile $ZipPa
 Expand-Archive -Path $ZipPath -DestinationPath $PSScriptRoot -Force
 $dirs = Get-ChildItem -Directory -Path $PSScriptRoot -Filter 'azcopy_windows_amd64_*'
 $AzCopyPath = Join-Path -Path $dirs[-1] -ChildPath 'azcopy.exe'
-echo $AzCopyPath
 & $AzCopyPath
 ```
 
