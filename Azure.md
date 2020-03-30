@@ -118,6 +118,17 @@ az role assignment create \
 
 See [HERE](https://github.com/gimmi/randomhacking/tree/master/dotnet/SpikeAzureStorageRest) for an example of how to use it in C#
 
+### Use AzCopy
+
+```
+$env:AZCOPY_SPA_CLIENT_SECRET='SERVICE_PRINCIPAL_CLIENT_SECRET'
+azcopy login --service-principal `
+  --application-id SERVICE_PRINCIPAL_APP_ID `
+  --tenant-id SERVICE_PRINCIPAL_TENANT_ID
+azcopy list https://mysa4.blob.core.windows.net/my_storageaccount
+azcopy logout
+```
+
 ### Create Docker container registry
 
 ```
