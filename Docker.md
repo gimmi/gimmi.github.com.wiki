@@ -1,3 +1,7 @@
+### Install just the CLI on windows
+
+See [HERE](https://stackoverflow.com/a/60998495/66629)
+
 ### Access host from docker container
 
 Use `host.docker.internal`
