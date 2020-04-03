@@ -1,3 +1,11 @@
+Work with env vars
+
+```
+$env:DOCKER_HOST = 'XOXOXO'
+ls env:\
+rm env:\DOCKER_HOST
+```
+
 File for storing profile settings
 
 ```
