@@ -19,3 +19,10 @@ cat /etc/ssl/certs/ca-certificates.crt
 reboot
 ```
 Apply the following patch to make Docker Daemon use the configured proxy: [openrc docker init does not use system proxy](https://gitlab.alpinelinux.org/alpine/aports/issues/8726)
+
+### Check and set timer
+
+```
+date --utc -Iseconds
+date --utc --set 11:43:40
+```
