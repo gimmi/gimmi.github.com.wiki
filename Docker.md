@@ -164,7 +164,6 @@ vi /etc/docker/daemon.json
     * Url: 192.168.1.110:2375
     * Public IP: 192.168.1.110
 
-
 ### Setup Alpine Docker Host
 
 * Download the "virtual" distribution [HERE](https://alpinelinux.org/downloads/)
@@ -174,27 +173,7 @@ vi /etc/docker/daemon.json
 * Enable root ssh access by editing `/etc/ssh/sshd_config` and adding `PermitRootLogin yes` [REF](https://askubuntu.com/a/489034)
 * Setup Docker by following [THIS](https://wiki.alpinelinux.org/wiki/Docker)
 * Comment out the last line in file `/etc/inittab` to avoid log spamming [REF](https://bugs.alpinelinux.org/issues/9324)
-* Setup corporate HTTP/HTTPS proxy if needed
-    * Apply the following patch to make Docker Daemon use the configured proxy: [openrc docker init does not use system proxy](https://gitlab.alpinelinux.org/alpine/aports/issues/8726)
-
-
-```sh
-setup-proxy http://my.proxy.com:80
-
-apk update
-apk add ca-certificates
-mv ./MyProxyRootCA.cer /usr/local/share/ca-certificates/
-update-ca-certificates
-
-# To confirm that the certificate has been added
-cat /etc/ssl/certs/ca-certificates.crt
-```
-* Check and set timer
-
-```
-date --utc -Iseconds
-date --utc --set 11:43:40
-```
+* See [Alpine Linux](https://github.com/gimmi/gimmi.github.com/wiki/Alpine-Linux) page
 
 * Configure Syslog
 
