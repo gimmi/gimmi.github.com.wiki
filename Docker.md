@@ -271,7 +271,10 @@ docker run --rm -it \
   /fluent-bit/bin/fluent-bit -i forward -o stdout
 
 docker run --rm -it \
-  --log-driver fluentd --log-opt tag=raw --log-opt fluentd-address=127.0.0.1:24224 --log-opt fluentd-sub-second-precision=true \
+  --log-driver fluentd \
+  --log-opt tag=raw \
+  --log-opt fluentd-address=127.0.0.1:24224 \
+  --log-opt fluentd-sub-second-precision=true \
   alpine \
   echo 'Some thing'
 ```
