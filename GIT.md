@@ -1,3 +1,9 @@
+### Change last commit date
+
+```
+LC_ALL=C GIT_COMMITTER_DATE="$(date -d '+5 hours')" git commit --amend --no-edit --date "$(date -d '+5 hours')"
+```
+
 #### Alias utili
 
 ```
