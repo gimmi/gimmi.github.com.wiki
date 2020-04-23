@@ -11,6 +11,8 @@ npm config set https-proxy http://proxy.com:80/
 
 ### Install native packages
 
+If Visual Studio is available, install the "Visual Studio C++ core features"
+
 ```
 npm config set python C:\WINDOWS\py.exe
 ```
