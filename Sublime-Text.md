@@ -11,13 +11,15 @@
 }
 ```
 
+### Package Control installation
+
+Follow [THIS](https://packagecontrol.io/installation). Sublime uses env `HTTP_PROXY` if available
+
 ### Pacchetti da installare
 
-* Package Control
 * SideBarEnhancements
 * Markdown Preview
 * HTML-CSS-JS Prettify
-
 
 ### Markdown Preview
 
@@ -49,12 +51,3 @@ Windows Registry Editor Version 5.00
 ### Reset configurazione
 
 Chiudi ST ed elimina la dir `%AppData%\Sublime Text 3`
-
-### Installazione package manager
-
-Segui la [procedura ufficiale](https://packagecontrol.io/installation). Se serve la configurazione del proxy lanciare ST in questo modo:
-
-```
-SET HTTP_PROXY=http://127.0.0.1:8099
-subl
-```
