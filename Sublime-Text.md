@@ -7,7 +7,8 @@
     "save_on_focus_lost": true,
     "highlight_line": true,
     "translate_tabs_to_spaces": true,
-    "word_wrap": false
+    "word_wrap": false,
+    "index_exclude_patterns": ["*.log", "node_modules/**"]
 }
 ```
 
