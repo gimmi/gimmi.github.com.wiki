@@ -2,10 +2,12 @@
 
 ```json
 {
+    "font_face": "JetBrains Mono",
     "ignored_packages":[ "Vintage" ],
     "save_on_focus_lost": true,
     "highlight_line": true,
-    "translate_tabs_to_spaces": true
+    "translate_tabs_to_spaces": true,
+    "word_wrap": false
 }
 ```
 
