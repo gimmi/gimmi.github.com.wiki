@@ -201,10 +201,12 @@ See [REF](https://docs.docker.com/config/containers/logging/syslog/), [REF](http
 ```
 vi /root/experiments/fluent.conf
 
+<system>
+  log_level warn # trace
+</system>
 <source>
   @type forward
 </source>
-
 # for tag=json parse log entry as JSON
 <filter json>
   @type parser
@@ -219,7 +221,6 @@ vi /root/experiments/fluent.conf
     # utc
   </parse>
 </filter>
-
 <match **>
   @type stdout
   # <format>
