@@ -149,3 +149,24 @@ docker login --username <application client id> --password <password> <name>.azu
 docker tag hello-world:latest <name>.azurecr.io/hello-world:latest
 docker push <name>.azurecr.io/hello-world:latest
 ```
+
+### Create Azure Log Analytics Workspace
+
+```
+az monitor log-analytics workspace create \
+    --resource-group my_group \
+    --location westeurope \
+    --workspace-name my-la-ws
+{
+  "customerId": "***"
+}
+
+az monitor log-analytics workspace get-shared-keys \
+    --resource-group my_group \
+    --workspace-name my-la-ws
+{
+  "primarySharedKey": "***"
+}
+```
+
+You can connect by using `customerId` (AKA WorkspaceId) and `primarySharedKey` (AKA SharedKey)
