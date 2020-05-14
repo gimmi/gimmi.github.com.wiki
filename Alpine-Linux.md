@@ -26,3 +26,10 @@ Apply the following patch to make Docker Daemon use the configured proxy: [openr
 date --utc -Iseconds
 date --utc --set 2020.05.13-06:13:00
 ```
+
+### Change hostname
+
+```
+vi /etc/hostname
+vi /etc/hosts
+```
