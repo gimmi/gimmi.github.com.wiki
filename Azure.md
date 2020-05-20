@@ -170,3 +170,33 @@ az monitor log-analytics workspace get-shared-keys \
 ```
 
 You can connect by using `customerId` (AKA WorkspaceId) and `primarySharedKey` (AKA SharedKey)
+
+### Kubernetes
+
+```
+# Create service principal for k8s
+az ad sp create-for-rbac --name http://my_serviceprincipal --skip-assignment
+{
+  "appId": "XXX",
+  "password": "XXX"
+}
+
+# Create k8s
+az aks create \
+    --resource-group my_group \
+    --name my-k8s \
+    --service-principal <appId> \
+    --client-secret <password>
+
+
+# Grant k8s service principal acrpull on a container registry
+az acr show --name mycontainerregistry
+{
+    "id": "<registryId>"
+}
+
+az role assignment create \
+    --assignee <appId> \
+    --scope <registryId> \
+    --role acrpull
+```
