@@ -1,3 +1,14 @@
+Curl like use
+
+```
+$Headers = @{
+    Accept = 'application/json';
+    Authorization = 'Basic ' + [Convert]::ToBase64String([System.Text.Encoding]::Unicode.GetBytes('user:password'))
+}
+$Response = Invoke-WebRequest -Method Get -Uri https://httpbin.org/get -Headers $Headers -UseBasicParsing
+Write-Output $Response.RawContent
+```
+
 Work with env vars
 
 ```
