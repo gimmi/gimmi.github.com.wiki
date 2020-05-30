@@ -1,3 +1,10 @@
+### Grep
+
+```
+# Search for text in repo files
+git grep -Fin mytext
+```
+
 ### Change last commit date
 
 ```
