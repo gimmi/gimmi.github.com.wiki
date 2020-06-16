@@ -8,10 +8,8 @@ git grep -Fin mytext
 ### Edit last commit (date and author)
 
 ```
-LC_ALL=C GIT_COMMITTER_DATE="$(date -d '+5 hours')" \
-  git commit --amend --no-edit \
-  --date "$(date -d '+5 hours')" \
-  --author="First Last <first.last@gmail.com>"
+LC_ALL=C GIT_COMMITTER_DATE="$(date -d '+5 hours')" git commit --amend --no-edit --date "$(date -d '+5 hours')"
+git commit --amend --no-edit --author="First Last <first.last@gmail.com>"
 ```
 
 #### Alias utili
