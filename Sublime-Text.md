@@ -9,7 +9,11 @@
     "highlight_line": true,
     "translate_tabs_to_spaces": true,
     "word_wrap": false,
-    "index_exclude_patterns": ["*.log", "node_modules/**"]
+    "index_exclude_patterns": ["*.log", "node_modules/**"],
+    "indent_guide_options": ["draw_active"],
+    "trim_trailing_white_space_on_save": true,
+    "show_encoding": true,
+    "show_line_endings": true
 }
 ```
 
