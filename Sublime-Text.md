@@ -3,6 +3,7 @@
 ```json
 {
     "font_face": "JetBrains Mono",
+    "font_size": 12,
     "ignored_packages":[ "Vintage" ],
     "save_on_focus_lost": true,
     "highlight_line": true,
