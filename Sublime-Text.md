@@ -6,7 +6,6 @@
     "font_size": 12,
     "ignored_packages":[ "Vintage" ],
     "save_on_focus_lost": true,
-    "highlight_line": true,
     "translate_tabs_to_spaces": true,
     "word_wrap": false,
     "index_exclude_patterns": ["*.log", "node_modules/**"],
@@ -26,6 +25,21 @@ Follow [THIS](https://packagecontrol.io/installation). Sublime uses env `HTTP_PR
 * SideBarEnhancements
 * Markdown Preview
 * HTML-CSS-JS Prettify
+
+### Javascript IDE
+
+* Install `TypeScript`
+  * Associate to `.js` files: `Syntax` `->` `Open all with current extension as...` `->` `TypeScript`
+* Install `SublimeLinter`, `SublimeLinter-eslint`
+  * To see current file selector: `Tools > Developer > Show Scope Name`
+
+```
+{
+    "linters": {
+        "eslint": { "selector": "source.js, source.ts" }
+    }
+}
+```
 
 ### Markdown Preview
 
