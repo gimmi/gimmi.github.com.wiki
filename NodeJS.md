@@ -5,6 +5,7 @@
 ### NPM behind proxy
 
 ```
+npm config ls
 npm config set proxy http://proxy.com:80/
 npm config set https-proxy http://proxy.com:80/
 ```
