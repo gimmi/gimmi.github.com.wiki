@@ -31,6 +31,7 @@ Follow [THIS](https://packagecontrol.io/installation). Sublime uses env `HTTP_PR
 * Install `TypeScript`
   * Associate to `.js` files: `Syntax` `->` `Open all with current extension as...` `->` `TypeScript`
 * Install `SublimeLinter`, `SublimeLinter-eslint`
+  * eslint need to be available globally: `npm install eslint --global`
   * To see current file selector: `Tools > Developer > Show Scope Name`
 
 ```
