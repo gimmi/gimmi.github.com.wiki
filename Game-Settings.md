@@ -4,7 +4,7 @@ See [HERE](https://www.youtube.com/watch?v=OAFuiBTFo5E)
 
 * Use 144hz refresh rate
 * Set frame rate cap to 138 FPS
-* Set V'Sync on
+* Set V-Sync on
 
 ### Call of Duty Advanced Warfare
 
