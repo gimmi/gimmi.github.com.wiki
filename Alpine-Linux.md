@@ -1,3 +1,10 @@
+---
+tags: [linux]
+title: Alpine-Linux
+created: '2020-07-25T13:20:04.453Z'
+modified: '2020-07-25T14:53:05.372Z'
+---
+
 ### Configure Proxy
 
 Copy `CustomRootCA.cer` to alpine
