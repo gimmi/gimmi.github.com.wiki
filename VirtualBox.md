@@ -25,12 +25,9 @@ AutoStart=yes
 This convert the HDD to be used with Hyper-V (Gen 1), retaining the original UUID (Centos don't work otherwise)
 
 ```
-& 'C:\Program Files\Oracle\VirtualBox\VBoxManage.exe' showhdinfo .\iotedge.vdi
-# Take note of the <THE UUID>
 & 'C:\Program Files\Oracle\VirtualBox\VBoxManage.exe' clonemedium disk .\iotedge.vdi .\iotedge.vhd --format VHD
 & 'C:\Program Files\Oracle\VirtualBox\VBoxManage.exe' modifymedium disk .\iotedge.vhd --compact
 & 'C:\Program Files\Oracle\VirtualBox\VBoxManage.exe' closemedium disk .\iotedge.vhd
-& 'C:\Program Files\Oracle\VirtualBox\VBoxManage.exe' internalcommands sethduuid .\iotedge.vhd '<THE UUID>'
 ```
 
 ### Ubuntu guest additions
