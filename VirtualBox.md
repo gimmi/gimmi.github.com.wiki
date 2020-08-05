@@ -22,7 +22,7 @@ AutoStart=yes
 
 ### Convert VirtualBox to Hyper-V
 
-This convert the HDD to be used with Hyper-V (Gen 1), retaining the original UUID (Centos don't work otherwise)
+This convert the HDD to be used with Hyper-V (Gen 1)
 
 ```
 & 'C:\Program Files\Oracle\VirtualBox\VBoxManage.exe' clonemedium disk .\iotedge.vdi .\iotedge.vhd --format VHD
