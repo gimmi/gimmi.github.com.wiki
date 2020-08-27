@@ -171,6 +171,21 @@ az monitor log-analytics workspace get-shared-keys \
 
 You can connect by using `customerId` (AKA WorkspaceId) and `primarySharedKey` (AKA SharedKey)
 
+### Functions
+
+Create Function App to host multiple NodeJS v12 functions
+
+```
+az functionapp create \
+  --resource-group my_group \
+  --name my_functionapp \
+  --storage-account my_storageaccount \
+  --os-type Linux \
+  --disable-app-insights true \
+  --consumption-plan-location northeurope \
+  --functions-version 3 --runtime node --runtime-version 12
+```
+
 ### Kubernetes
 
 ```
