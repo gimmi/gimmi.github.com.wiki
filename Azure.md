@@ -66,6 +66,8 @@ Create and set default
 az group create --name my_group --location northeurope
 az group list
 az configure --defaults group=my_group
+
+az group delete --name my_group
 ```
 
 ### Storage Accounts
