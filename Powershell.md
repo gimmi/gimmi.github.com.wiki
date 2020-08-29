@@ -7,6 +7,14 @@ $Headers = @{
 }
 $Response = Invoke-WebRequest -Method Get -Uri https://httpbin.org/get -Headers $Headers -UseBasicParsing
 Write-Output $Response.RawContent
+
+Invoke-WebRequest `
+    -UseBasicParsing `
+    -Method Post `
+    -Uri https://httpbin.org/anything `
+    -Headers @{ 'Content-Type' = 'application/json'; Accept = 'application/json' } `
+    -Body '{ "ax": "bx" }' `
+    | Select-Object -ExpandProperty Content
 ```
 
 Work with env vars
