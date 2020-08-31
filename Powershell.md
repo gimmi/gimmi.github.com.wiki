@@ -1,10 +1,12 @@
 Use curl
 
 ```
-curl https://httpbin.org/anything `
+curl.exe https://httpbin.org/anything `
     -H 'Content-Type: application/json' `
     -d '{ "this": "is proper json" }'.Replace('"', '""')
 ```
+
+Please note that [cURL is built into Windows 10](https://devblogs.microsoft.com/commandline/tar-and-curl-come-to-windows/), but [PowerShell shadows it with an alias](https://daniel.haxx.se/blog/2016/08/19/removing-the-powershell-curl-alias/), so you have to use `curl.exe`
 
 Curl like use
 
