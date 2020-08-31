@@ -1,3 +1,11 @@
+Use curl
+
+```
+curl https://httpbin.org/anything `
+    -H 'Content-Type: application/json' `
+    -d '{ "this": "is proper json" }'.Replace('"', '""')
+```
+
 Curl like use
 
 ```
