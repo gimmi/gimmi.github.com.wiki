@@ -10,6 +10,14 @@ openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:2048 -outform PEM -out p
 openssl rsa -text -in private_key.pem
 ```
 
+### Display information on public key
+
+```
+openssl x509 -noout -text -nameopt multiline -in public_key.pem
+```
+
+[REF](https://superuser.com/a/1082178/165108)
+
 ### Extract public key from private key
 
 ```
