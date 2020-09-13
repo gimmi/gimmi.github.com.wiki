@@ -120,6 +120,36 @@ az role assignment create \
 
 See [HERE](https://github.com/gimmi/randomhacking/tree/master/dotnet/SpikeAzureStorageRest) for an example of how to use it in C#
 
+### Event Hub
+
+```
+LOCATION=northeurope
+GROUP=my_evthub_group
+NS=evthubns5246
+HUB=my_evthub
+
+az group create --name $GROUP --location $LOCATION
+
+az eventhubs namespace create \
+    --resource-group $GROUP \
+    --name $NS \
+    --location $LOCATION
+
+az eventhubs eventhub create \
+    --resource-group $GROUP \
+    --namespace-name $NS \
+    --name $HUB \
+    --message-retention 1
+
+az eventhubs namespace authorization-rule keys list \
+    --resource-group $GROUP \
+    --namespace-name $NS \
+    --name RootManageSharedAccessKey
+{
+  "primaryConnectionString": "***"
+}
+```
+
 ### Use AzCopy
 
 ```
