@@ -91,6 +91,17 @@ az storage container create \
     --account-name my_storageaccount
 ```
 
+show connection string (better to use Service Principal)
+
+```
+az storage account show-connection-string \
+    --resource-group my_group \
+    --name my-storage-container
+{
+  "connectionString": "***"
+}
+```
+
 ### Service Principal (Azure AD)
 
 Service principal are Azure AD entities that represent applications rather than users
