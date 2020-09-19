@@ -1,3 +1,9 @@
+### Check if Windows is running in Type1 hypervisor (like HyperV) [REF](https://devblogs.microsoft.com/scripting/use-powershell-to-detect-if-hypervisor-is-present/)
+
+```
+(Get-CimInstance Win32_ComputerSystem).HypervisorPresent
+```
+
 ### Useful network settings
 
 * Make network adapter a "Private" network: [LINK](https://www.sevenforums.com/tutorials/71408-unidentified-networks-set-private-public.html)
