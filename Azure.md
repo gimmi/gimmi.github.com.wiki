@@ -15,17 +15,17 @@ $ErrorActionPreference = "Stop"
 
 $SettingsVol = New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.azure"
 $SettingsVol = $SettingsVol.FullName + ':/root/.azure'
-$TmpVol = New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\Temp\azdata"
-$TmpVol = $TmpVol.FullName + ':/data'
+$WorkDir = (Get-Location).Path + ':/data'
 $Params = @(
     'run',
     '-i',
     '-t',
     '--rm',
     '--volume', $SettingsVol,
-    '--volume', $TmpVol,
-    '--env', 'HTTPS_PROXY=http://my.proxy.com:80',
-    '--env', 'REQUESTS_CA_BUNDLE=/data/cacert.pem',
+    '--volume', $WorkDir,
+    '--workdir', '/data',
+    '--env', 'HTTPS_PROXY', # 'HTTPS_PROXY=http://my.proxy.com:80',
+    '--env', 'REQUESTS_CA_BUNDLE', # 'REQUESTS_CA_BUNDLE=/data/cacert.pem',
     'mcr.microsoft.com/azure-cli'
 )
 if ($args.Count -gt 0) {
@@ -34,6 +34,14 @@ if ($args.Count -gt 0) {
 }
 
 & docker $Params
+```
+
+Run like this
+
+```
+$env:HTTPS_PROXY = 'http://my.proxy.com:80'
+$env:REQUESTS_CA_BUNDLE = '/root/.azure/cacert.pem'
+az --version
 ```
 
 Login
