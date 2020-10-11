@@ -1,6 +1,6 @@
 ### Settings
 
-```json
+```
 {
     "font_face": "JetBrains Mono",
     "font_size": 12,
