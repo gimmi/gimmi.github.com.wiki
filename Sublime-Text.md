@@ -23,6 +23,7 @@ Follow [THIS](https://packagecontrol.io/installation). Sublime uses env `HTTP_PR
 ### Useful packages
 
 * SideBarEnhancements
+* Pretty JSON
 
 ### Javascript IDE
 
