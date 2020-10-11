@@ -1,3 +1,20 @@
+### Keyboard [REF](https://gist.github.com/mrliptontea/4c793ebdf72ed145bcbf)
+
+Go to `Preferences` → `Key Bindings - Default` to explore all default shortcuts and read instructions for packages you installed to find out about their custom key bindings.
+
+| Shortcut | Description |
+| ---------| ----------- |
+| <kbd>Ctrl</kbd>+<kbd>M</kbd> | GoTo matching bracket |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> | Expand selection to brackets |
+| --- | --- |
+| <kbd>Ctrl</kbd>+<kbd>F2</kbd> | toggle bookmark |
+| <kbd>F2</kbd> | next bookmark |
+| <kbd>Shift</kbd>+<kbd>F2</kbd> | previous bookmark |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F2</kbd> | clear bookmarks |
+| --- | --- |
+| <kbd>Ctrl</kbd>+<kbd>K</kbd>+<kbd>V</kbd> | Paste from history |
+
+
 ### Settings
 
 ```
