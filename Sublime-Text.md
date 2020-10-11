@@ -8,20 +8,11 @@
     "save_on_focus_lost": true,
     "translate_tabs_to_spaces": true,
     "word_wrap": false,
-    "index_exclude_patterns": ["*.log", "node_modules/**"],
+    "index_files": true,
     "indent_guide_options": ["draw_active"],
     "trim_trailing_white_space_on_save": true,
     "show_encoding": true,
     "show_line_endings": true,
-
-    // Settings disabled for overlap with BracketHighlighter package
-    // https://facelessuser.github.io/BracketHighlighter/usage/
-    "match_brackets": false,
-    "match_brackets_angle": false,
-    "match_brackets_braces": false,
-    "match_brackets_content": false,
-    "match_brackets_square": false,
-    "match_tags": false
 }
 ```
 
