@@ -18,3 +18,9 @@ az iot hub create --name iotexperiment --resource-group iotexperiment --sku F1
 az iot hub device-identity create --resource-group iotexperiment --device-id edgedevexp --hub-name iotexperiment --edge-enabled
 az iot hub device-identity show-connection-string --resource-group iotexperiment --device-id edgedevexp --hub-name iotexperiment
 ```
+
+### Force update of modules
+
+```
+docker rm edgeAgent edgeHub -f
+```
