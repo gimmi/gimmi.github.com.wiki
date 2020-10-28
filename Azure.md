@@ -202,6 +202,16 @@ docker tag hello-world:latest <name>.azurecr.io/hello-world:latest
 docker push <name>.azurecr.io/hello-world:latest
 ```
 
+to import images from another registry (with all architectures and so on)
+
+```
+az acr import \
+  --force \
+  --name <name> \
+  --source docker.io/library/hello-world:latest \
+  --image hello-world:latest
+```
+
 ### Create Azure Log Analytics Workspace
 
 ```
