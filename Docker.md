@@ -1,3 +1,11 @@
+### Multi arch build
+
+Docker Desktop comes with qemu support already installed, so is able to run arm images
+
+```
+docker run --rm -t mcr.microsoft.com/dotnet/core/runtime:3.1-alpine-arm64v8 uname -m
+```
+
 ### Install just the CLI on windows
 
 See [HERE](https://stackoverflow.com/a/60998495/66629)
