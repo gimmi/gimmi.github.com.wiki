@@ -233,6 +233,20 @@ az monitor log-analytics workspace get-shared-keys \
 
 You can connect by using `customerId` (AKA WorkspaceId) and `primarySharedKey` (AKA SharedKey)
 
+### Create Application Insight
+
+```
+GROUP=my_group
+REGION=northeurope
+
+az extension add -n application-insights
+az monitor app-insights component create \
+  --app my_applicationinsight \
+  --resource-group $GROUP \
+  --location $REGION \
+  --retention-time 30
+```
+
 ### Functions
 
 Create Function App to host multiple NodeJS v12 functions
