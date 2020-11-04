@@ -41,6 +41,7 @@ Follow [THIS](https://packagecontrol.io/installation). Sublime uses env `HTTP_PR
 
 * SideBarEnhancements
 * Pretty JSON
+* Markdown Table Formatter
 
 ### Javascript IDE
 
