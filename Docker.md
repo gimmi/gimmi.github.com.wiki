@@ -6,6 +6,8 @@ Docker Desktop comes with qemu support already installed, so is able to run arm 
 docker run --rm -t mcr.microsoft.com/dotnet/core/runtime:3.1-alpine-arm64v8 uname -m
 ```
 
+More info [HERE](https://github.com/multiarch/qemu-user-static)
+
 ### Install just the CLI on windows
 
 See [HERE](https://stackoverflow.com/a/60998495/66629)
