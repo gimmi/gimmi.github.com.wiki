@@ -1,5 +1,9 @@
 ### NAT Networking
 
+Port forwarding
+
+![](./VMWare-NAT-PortForward.png)
+
 How To Assign A Static IP Address in NAT
 
 See [HERE](https://medium.com/shehuawwal/how-to-assign-a-static-ip-address-to-a-vmware-workstation-vm-de7773f9ef19)
