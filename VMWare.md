@@ -1,3 +1,20 @@
+### VMWare Addins on Linux
+
+```
+[root@iotedge ~]# vmware-toolbox-cmd -v
+10.3.10.10540 (build-12406962)
+[root@iotedge ~]# vmware-toolbox-cmd timesync status
+Disabled
+[root@iotedge ~]# vmware-toolbox-cmd help timesync
+timesync: functions for controlling time synchronization on the guest OS
+Usage: vmware-toolbox-cmd timesync <subcommand>
+
+Subcommands:
+   enable: enable time synchronization
+   disable: disable time synchronization
+   status: print the time synchronization status
+```
+
 ### NAT Networking
 
 Port forwarding
