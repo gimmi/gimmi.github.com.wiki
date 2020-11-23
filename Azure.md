@@ -139,6 +139,12 @@ az role assignment create \
 
 See [HERE](https://github.com/gimmi/randomhacking/tree/master/dotnet/SpikeAzureStorageRest) for an example of how to use it in C#
 
+Use service principal with AzureCli
+
+```
+az login --service-principal --tenant <tenant> --username <appId> --password <password>
+```
+
 ### Event Hub
 
 ```
