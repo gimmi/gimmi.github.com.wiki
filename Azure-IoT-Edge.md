@@ -24,3 +24,7 @@ az iot hub device-identity show-connection-string --resource-group iotexperiment
 ```
 docker rm edgeAgent edgeHub -f
 ```
+
+### CreateOptions
+
+[LINK](https://docs.microsoft.com/en-us/azure/iot-edge/how-to-use-create-options?view=iotedge-2018-06)
