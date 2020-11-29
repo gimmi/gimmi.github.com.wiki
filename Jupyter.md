@@ -10,12 +10,12 @@ Compare with SQL
 
 [Pandas vs SQL](https://pandas.pydata.org/pandas-docs/stable/getting_started/comparison/comparison_with_sql.html)
 
+## Sample
+
 ```python
 import pandas as pd
 import numpy as np
 ```
-
-## Sample
 
 Load [JSON lines](https://jsonlines.org/) file
 
