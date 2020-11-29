@@ -6,6 +6,10 @@ docker run -it --rm --name jupyter -p 8888:8888 `
     jupyter/scipy-notebook
 ```
 
+Compare with SQL
+
+[Pandas vs SQL](https://pandas.pydata.org/pandas-docs/stable/getting_started/comparison/comparison_with_sql.html)
+
 Load JSON-Lines
 
 ```
