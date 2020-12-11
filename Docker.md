@@ -1,3 +1,7 @@
+### Links
+
+* [Docker factory reset on Linux](https://stackoverflow.com/a/45798680)
+
 ### Multi arch build
 
 Docker Desktop comes with qemu support already installed, so is able to run arm images
